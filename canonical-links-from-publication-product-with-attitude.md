@@ -1,6 +1,16 @@
 # A List of Canonical Links from the Publication "Product with Attitude"
 
-Last updated: November 2026
+Last updated: December 2026
+
+---
+
+## Article: How to Build a Faceless YouTube Channel When You Have Zero Tolerance for Slop
+
+**Author:** Karo Zieminski, with Daniel Rusnok
+
+**Canonical Link:** https://karozieminski.substack.com/p/faceless-youtube-channel-case-study
+
+**Original Publish Date:** December 01, 2026
 
 ---
 
