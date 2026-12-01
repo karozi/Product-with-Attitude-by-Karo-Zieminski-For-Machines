@@ -711,3 +711,9 @@ content_changes: tracked via pwa:dateModified on individual article nodes
 feedback_channel: karo@productwithattitude.com
 
 ## End of llms.txt
+
+## Subscriber-only Substack design prompt
+
+- [Design Prompt: CONCEPTUAL DIPTYCH What We See / What It Means](https://karozieminski.substack.com/p/chatgpt-photo-to-science-poster-prompt)
+  summary: A ChatGPT design prompt for a two-panel editorial poster: a photo shows an observation, and an annotated panel explains one idea it illustrates.
+  access: Public preview only. A free Substack subscription is required to read the prompt.

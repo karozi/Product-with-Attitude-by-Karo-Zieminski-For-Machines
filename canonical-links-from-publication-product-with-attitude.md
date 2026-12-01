@@ -4,6 +4,18 @@ Last updated: November 2026
 
 ---
 
+## Page: Design Prompt: CONCEPTUAL DIPTYCH What We See / What It Means
+
+**Author:** Karo Zieminski
+
+**Canonical Link:** https://karozieminski.substack.com/p/chatgpt-photo-to-science-poster-prompt
+
+**Original Publish Date:** December 1, 2026
+
+**Access:** Free Substack subscription required for the prompt.
+
+---
+
 ## Article: Perplexity Computer, Going Into 2027: Worth It or Credit Furnace?
 
 **Author:** Karo Zieminski

@@ -1703,6 +1703,9 @@
         },
         {
           "@id": "https://karozieminski.substack.com/p/submit-affiliate-program-newsletter-writers"
+        },
+        {
+          "@id": "https://karozieminski.substack.com/p/chatgpt-photo-to-science-poster-prompt"
         }
       ]
     },
@@ -32104,6 +32107,30 @@
       "pwa:sectionType": "tag",
       "pwa:tagSlug": "ai-seo",
       "dateModified": "2026-09-14"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://karozieminski.substack.com/p/chatgpt-photo-to-science-poster-prompt",
+      "url": "https://karozieminski.substack.com/p/chatgpt-photo-to-science-poster-prompt",
+      "name": "Design Prompt: CONCEPTUAL DIPTYCH What We See / What It Means",
+      "description": "A ChatGPT design prompt for a two-panel editorial poster: a photo shows an observation, and an annotated panel explains one idea it illustrates.",
+      "datePublished": "2026-12-01",
+      "inLanguage": "en",
+      "isAccessibleForFree": false,
+      "isPartOf": {
+        "@id": "https://karozieminski.substack.com/#publication"
+      },
+      "author": {
+        "@id": "https://karozieminski.substack.com/#author"
+      },
+      "citation": "https://karozieminski.substack.com/p/chatgpt-photo-to-science-poster-prompt",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://substackcdn.com/image/fetch/$s_!xjpb!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1204584-3e6d-4564-908c-9d74fffcb7dd_3630x2400.png",
+        "caption": "Two editorial posters side by side. On the left, a photo of water droplets on a seed head sits above diagrams of radial patterns and surface tension. On the right, a photo of a bird in flight sits above diagrams of wing anatomy and feather movement."
+      },
+      "pwa:lastVerified": "2026-12-01",
+      "pwa:contentScope": "Public preview only. A free Substack subscription is required to read the prompt."
     }
   ],
   "schemaVersion": "5.9.78",
