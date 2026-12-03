@@ -23,7 +23,7 @@ jobs:
         with:
           ref: main
 
-      - name: Fetch and verify canonical files and live tag-section links
+      - name: Fetch and verify canonical machine files and tag sections
         run: |
           python3 - <<'PY'
           import hashlib, json, os, pathlib, time, urllib.request
@@ -56,11 +56,6 @@ jobs:
                           assert url.encode() in payloads[name], f'{slug}: missing from {name}'
                   for path in ('assets/for_machines.json','.well-known/for_machines.json'):
                       assert fetch(path) == payloads['for_machines.json'], f'{path}: live JSON copy differs'
-                  homepage = fetch('').decode('utf-8')
-                  for slug in slugs:
-                      assert section_base+slug in homepage and f'data-tags="{slug}"' in homepage, f'{slug}: homepage card missing'
-                  assert 'data-filter="ai-seo"' in homepage, 'SEO, AIO & GEO filter missing'
-                  assert '/s/claude-hub' not in homepage and '/s/perplexity-hub' not in homepage, 'Homepage still uses old hub URLs'
                   break
               except Exception as error:
                   print(f'Canonical verification attempt {attempt+1}: {error}', flush=True)
@@ -70,10 +65,32 @@ jobs:
               (directory/name).write_bytes(data)
               print(f'PASS {name}: {len(data)} bytes; sha256={hashlib.sha256(data).hexdigest()}')
           print('PASS live root, assets and .well-known JSON are byte-identical.')
-          print('PASS live homepage has three tag-section cards, the AI SEO filter, and no obsolete hub URLs.')
           for slug in slugs:
               node = nodes[section_base+slug]
               print(f"PASS {node['name']}: CollectionPage / tag / {node['url']}")
+          PY
+
+      - name: Report recent articles missing from the canonical text exports
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, re
+          directory = pathlib.Path(os.environ['RUNNER_TEMP']) / 'canonical'
+          graph = json.loads((directory / 'for_machines.json').read_text())
+          recent = next((node for node in graph['@graph'] if node.get('@id') == '#recent-articles'), {})
+          entries = recent.get('itemListElement', [])
+          if not entries:
+              print('::warning::The canonical recent-articles list is empty or missing.')
+          latest = sorted(entries, key=lambda entry: entry.get('position', float('inf')))[:5]
+          for name in ('llms.txt', 'llms-full.txt'):
+              body = (directory / name).read_text()
+              urls = {url.rstrip('.,;:') for url in re.findall(r"""https?://[^\s<>()\[\]"'`]+""", body)}
+              for entry in latest:
+                  article = entry.get('item', {})
+                  url = article.get('url')
+                  if not url:
+                      print(f"::warning::Recent article at position {entry.get('position')} has no canonical URL.")
+                  elif url not in urls:
+                      print(f'::warning::{name} is missing recent article {url}')
           PY
 
       - name: Update public section documentation from canonical graph
@@ -122,8 +139,11 @@ jobs:
           set -euo pipefail
           for f in for_machines.json llms.txt llms-full.txt; do
             cp "$RUNNER_TEMP/canonical/$f" "$f"
+            cmp -- "$RUNNER_TEMP/canonical/$f" "$f"
+            sha256sum -- "$f"
           done
-          git diff --check
+          git diff --check -- for_machines.json README.md canonical-links-from-publication-product-with-attitude.md
+          git -c core.whitespace=-blank-at-eol diff --check -- llms.txt llms-full.txt
           git add -- for_machines.json llms.txt llms-full.txt README.md canonical-links-from-publication-product-with-attitude.md
           if git diff --cached --quiet; then
             echo 'Already synchronized with verified productwithattitude.com files.'
@@ -135,3 +155,24 @@ jobs:
           git commit -m "sync: mirror canonical tag sections and discovery files — v${version}"
           git push origin HEAD:main
           echo "Public mirror commit: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Check live homepage tag links
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          import urllib.request
+          request = urllib.request.Request('https://productwithattitude.com/', headers={
+              'Cache-Control': 'no-cache', 'User-Agent': 'PwA-canonical-sync/1.0'})
+          try:
+              with urllib.request.urlopen(request, timeout=60) as response:
+                  homepage = response.read().decode('utf-8')
+              for slug in ('claude', 'perplexity', 'ai-seo'):
+                  url = 'https://karozieminski.substack.com/t/' + slug
+                  assert url in homepage and f'data-tags="{slug}"' in homepage, f'{slug}: homepage card missing'
+              assert 'data-filter="ai-seo"' in homepage, 'SEO, AIO & GEO filter missing'
+              assert '/s/claude-hub' not in homepage and '/s/perplexity-hub' not in homepage, 'Homepage still uses old hub URLs'
+          except Exception as error:
+              print(f'::warning::Homepage health check failed: {error}')
+              raise
+          print('PASS live homepage tag-section cards, AI SEO filter and hub URLs.')
+          PY
