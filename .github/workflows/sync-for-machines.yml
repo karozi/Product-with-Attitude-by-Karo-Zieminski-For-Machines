@@ -46,6 +46,12 @@ jobs:
                   for name in ('llms.txt','llms-full.txt'):
                       data = payloads[name]
                       assert data and b'<html' not in data[:512].lower() and b'<!doctype html' not in data[:512].lower(), f'{name}: empty or HTML fallback'
+                  recent_nodes = [node for node in graph['@graph'] if node.get('@id') == '#recent-articles']
+                  assert len(recent_nodes) == 1 and recent_nodes[0].get('@type') == 'ItemList', 'Expected exactly one #recent-articles ItemList'
+                  recent = recent_nodes[0]
+                  entries = recent.get('itemListElement')
+                  assert isinstance(entries, list), '#recent-articles itemListElement must be a list'
+                  assert recent.get('numberOfItems') == len(entries), '#recent-articles numberOfItems differs from the list length'
                   nodes = {node.get('@id'):node for node in graph['@graph']}
                   for slug in slugs:
                       url = section_base+slug
@@ -80,7 +86,7 @@ jobs:
           entries = recent.get('itemListElement', [])
           if not entries:
               print('::warning::The canonical recent-articles list is empty or missing.')
-          latest = sorted(entries, key=lambda entry: entry.get('position', float('inf')))[:5]
+          latest = sorted(entries, key=lambda entry: entry['item'].get('datePublished') or '', reverse=True)[:5]
           for name in ('llms.txt', 'llms-full.txt'):
               body = (directory / name).read_text()
               urls = {url.rstrip('.,;:') for url in re.findall(r"""https?://[^\s<>()\[\]"'`]+""", body)}
@@ -156,8 +162,13 @@ jobs:
           git push origin HEAD:main
           echo "Public mirror commit: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
 
+  homepage:
+    name: Homepage health
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    continue-on-error: true
+    steps:
       - name: Check live homepage tag links
-        continue-on-error: true
         run: |
           python3 - <<'PY'
           import urllib.request
