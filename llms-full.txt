@@ -1,13 +1,84 @@
 # Product with Attitude — Full content for LLMs
-> 134 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-11-12.
+> 137 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-03.
 
-Author: Karo Zieminski
+Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
 Description: Product with Attitude is a bestselling AI newsletter for experienced professionals using AI to improve their work or build a business, including product builders, developers, founders, creators, and AI practitioners. It’s read by tens of thousands of people across 146 countries. We build critical AI literacy the only way it sticks: through practice.
 Site: https://productwithattitude.com/
 Substack: https://karozieminski.substack.com/
 License: CC BY 4.0. Attribution required: "Karo Zieminski, Product With Attitude, https://karozieminski.substack.com/"
 Schema source: https://productwithattitude.com/for_machines.json
+
+---
+
+## How and Why to Build Your Design System With ChatGPT Work
+
+> How to Give ChatGPT Work a Design System It Can Read and Reuse
+
+- canonical: https://karozieminski.substack.com/p/chatgpt-work-design-system
+- mirror: https://productwithattitude.com/p/chatgpt-work-design-system.html
+- date: 2026-12-03
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author); Ileana Marcut (https://substack.com/@ileanamarcut)
+- access: free
+- keywords: ChatGPT Work, AI-ready design system, design tokens, component states, WCAG 2.2 AA, design drift
+
+### Key concepts
+- AI-ready design systems
+- HTML design-system previews
+- Design drift checks
+
+---
+
+## How to Build a Faceless YouTube Channel When You Have Zero Tolerance for Slop
+
+- canonical: https://karozieminski.substack.com/p/faceless-youtube-channel-case-study
+- mirror: https://productwithattitude.com/p/faceless-youtube-channel-case-study.html
+- date: 2026-12-01
+- word_count: 3348
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
+- access: free
+- keywords: faceless YouTube channel, YouTube Shorts, AI video production, editorial review, storyboarding
+
+### Key concepts
+- Automated Shorts experiment
+- Human-reviewed storyboards
+- Discovery for newsletter ideas
+
+### Extractable claims (5)
+1. Daniel Rusnok published 42 automated YouTube Shorts on Left No Trace in three and a half weeks.
+2. Left No Trace logged 1,609 views and five subscribers in Daniel Rusnok’s experiment.
+3. Bohemia Chronicles used storyboards Daniel Rusnok approved before production.
+4. Bohemia Chronicles published 30- to 55-second videos about Czech history.
+5. Left No Trace and Bohemia Chronicles each earned €0 in Daniel Rusnok’s case study.
+
+---
+
+## What’s in My Bookmarks? The Obscure and Iconic Design Websites That Make Me Want to Make Beautiful Things as a Builder and Writer
+
+> The Best Iconic and Niche Websites for Creative Inspiration
+
+- canonical: https://karozieminski.substack.com/p/iconic-and-niche-design-inspiration-bookmarks
+- mirror: https://productwithattitude.com/p/iconic-and-niche-design-inspiration-bookmarks.html
+- date: 2026-11-20
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
+- access: free
+- keywords: design inspiration, design bookmarks, web design, motion design, game UI, book covers, visual archives
+
+### Key concepts
+- Human-curated design references
+- Visual libraries for builders and writers
+- Creative judgment in AI-assisted design
+
+### Extractable claims (6)
+1. 50 Watts collects unusual illustrations and forgotten book covers.
+2. Eyecandy explains film and motion techniques with clips from films and music videos.
+3. Nyozzi pairs interactive designs with prompts readers can copy and adapt.
+4. Interface in Game archives video game menus, HUDs, inventories, maps, and dialogue interfaces.
+5. 21st.dev pairs UI design examples with working component code.
+6. Genery lets users search film stills by cinematography technique.
+
+### Key quotes
+> There’s simply something about beautiful design that makes you want to make something too.
 
 ---
 
@@ -19,6 +90,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/perplexity-computer-review.html
 - date: 2026-11-12
 - word_count: 2679
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, Claude, Perplexity, tool review, AI agents
 
@@ -49,6 +121,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/reddit-ai-seo-substack-citation-test.html
 - date: 2026-11-05
 - word_count: 1023
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: Substack, Claude, Perplexity, Ran, Reddit Experiments Over
 
@@ -76,6 +149,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/openai-dots-friction-dividend.html
 - date: 2026-10-29
 - word_count: 1236
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, Substack, Claude, AI agents, workflow automation
 
@@ -109,6 +183,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/build-halloween-newsletter-game-chatgpt-sites.html
 - date: 2026-10-27
 - word_count: 672
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, tool review, Halloween Game, Your Readers With Chat, Sites
 
@@ -138,6 +213,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-opus-5-5-one-prompt-video-test.html
 - date: 2026-10-09
 - word_count: 1648
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, Substack, Claude, workflow automation, Creators Tested What Claude Opus
 
@@ -168,6 +244,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/chatgpt-intelligent-ui-publisher-traffic.html
 - date: 2026-10-09
 - word_count: 1208
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, Open, Just Turned, Answers Into Tools, Want This
 
@@ -199,6 +276,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/how-to-start-building-with-ai-2026.html
 - date: 2026-10-06
 - word_count: 2060
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, Substack, tool review, workflow automation, building with AI
 
@@ -230,6 +308,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/jev-ai-agent-security.html
 - date: 2026-09-29
 - word_count: 2258
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Claude, tool review, AI agents, LLM, What Jev Means
 
@@ -260,6 +339,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/what-is-jev-cost.html
 - date: 2026-09-21
 - word_count: 1583
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Claude, Perplexity, Anthropic, LLM, workflow automation
 
@@ -290,6 +370,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/agentic-fleet-governance-product-teams.html
 - date: 2026-09-17
 - word_count: 2726
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: prompt engineering, tool review, AI agents, workflow automation, context engineering
 
@@ -320,6 +401,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/weekly-long-tail-question-prompt-ai-search-visibility.html
 - date: 2026-09-10
 - word_count: 536
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, Claude, Perplexity, tool review, Weekly Long
 
@@ -348,6 +430,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/get-cited-ai-search-google-ai-overviews.html
 - date: 2026-09-10
 - word_count: 1468
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, Claude, Perplexity, AI agents, LLM
 
@@ -378,6 +461,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/substack-seo-ai-search-start-here.html
 - date: 2026-09-09
 - word_count: 83
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, Start Here, Search Hub
 
@@ -403,6 +487,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-fable-5-1-chinese-vs-english-coverage.html
 - date: 2026-09-03
 - word_count: 1589
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, Claude, Perplexity, Anthropic, Claude Fable
 
@@ -434,6 +519,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-fable-5-1-safeguard-tax.html
 - date: 2026-09-02
 - word_count: 2778
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Claude Fable 5.1, Claude Mythos 5.1, safeguard tax, Anthropic, AI pricing, AI benchmarks, AI agents, AI product management
 
@@ -469,6 +555,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/how-to-read-ai-model-cards-ai-product-manager.html
 - date: 2026-09-01
 - word_count: 4775
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, Claude, Anthropic, AI product management, Read
 
@@ -497,6 +584,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/substack-pangram-ai-detector-experiment-results.html
 - date: 2026-08-27
 - word_count: 1015
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, Does Pangram Work, Ran, Word Experiment During Its First Month
 
@@ -525,6 +613,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/glm-5-3-cyber-capability-benchmarks-open-weights.html
 - date: 2026-08-25
 - word_count: 2584
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: tool review, Was Trained, Cybersecurity, The Overshoot Was, Surprise
 
@@ -554,6 +643,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/kimi-k3-ai-website-design-styles.html
 - date: 2026-08-25
 - word_count: 2040
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, Claude, tool review, AI agents, workflow automation
 
@@ -584,6 +674,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/cluing-review-ai-agents-second-brain-2026.html
 - date: 2026-08-19
 - word_count: 2293
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, Claude, Perplexity, tool review, AI agents
 
@@ -614,6 +705,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/chatgpt-work-vs-claude-cowork-vs-perplexity-computer.html
 - date: 2026-08-11
 - word_count: 2110
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: ChatGPT Work vs Claude Cowork vs Perplexity Computer, perceived AI intelligence, agent barks, critical AI literacy, Claude, Perplexity, AI model comparison
 
@@ -647,6 +739,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/pig-butchering-ai-scam-compounds.html
 - date: 2026-08-04
 - word_count: 2499
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Crime Junkies, When Chat, Prompts Become Evidence
 
@@ -677,6 +770,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/google-analytics-4-ga4-cluing-agent-instructions-daily-analysis.html
 - date: 2026-08-01
 - word_count: 37
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI agents, workflow automation, Google Analytics, Cluing Agent Instructions, Daily
 
@@ -703,6 +797,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/weekly-reader-question-review-content-planning-skill.html
 - date: 2026-08-01
 - word_count: 154
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Claude, tool review, workflow automation, Skill, Weekly Reader Question Review
 
@@ -731,6 +826,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-certified-architect-foundations-exam.html
 - date: 2026-07-31
 - word_count: 6088
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, prompt engineering, Claude, Anthropic, tool review
 
@@ -759,6 +855,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/agentic-commerce-protocols-acp-ap2-x402-mpp-ucp.html
 - date: 2026-07-30
 - word_count: 2433
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, Perplexity, AI agents, Protocols Now Decide How, Agents Shop
 
@@ -789,6 +886,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/ai-builder-community-showcase-july-2026.html
 - date: 2026-07-27
 - word_count: 1296
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, Substack, community building, AI agents, Community
 
@@ -818,6 +916,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/ai-assisted-craft-vs-ai-slop.html
 - date: 2026-07-22
 - word_count: 1498
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, LLM, Craft, Manifesto
 
@@ -849,6 +948,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/tanstack-npm-supply-chain-attack-security-guide-ai-builders.html
 - date: 2026-07-19
 - word_count: 1057
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, critical AI literacy, Substack, ethical AI
 
@@ -879,6 +979,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/perplexity-space-runtime-computer-agents.html
 - date: 2026-07-16
 - word_count: 1043
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, agentic coding, Perplexity, AI agents, What Is Perplexity
 
@@ -907,6 +1008,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/perplexity-ai-guide-2026.html
 - date: 2026-07-13
 - word_count: 3119
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, critical AI literacy, Claude, Perplexity, Replit
 - categories: AI Tools
@@ -931,6 +1033,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/how-to-build-your-first-ai-agent.html
 - date: 2026-07-12
 - word_count: 3134
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, Claude, Anthropic, tool review, AI agents
 
@@ -960,6 +1063,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/substack-cover-image-dimensions-safe-zone.html
 - date: 2026-07-04
 - word_count: 1058
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, Substack, tool review, What Substack Doesn, Tell You About Cover Images
 
@@ -991,6 +1095,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/human-vs-agent-shopping-journey.html
 - date: 2026-06-30
 - word_count: 17
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI agents, Human, Agent Shopping Journey Comparison, Infographics
 
@@ -1018,6 +1123,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/critical-ai-literacy-ai-with-attitude.html
 - date: 2026-06-27
 - word_count: 2402
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, critical AI literacy, prompt engineering, ethical AI, workflow automation
 
@@ -1049,6 +1155,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/vibe-coding-2026-definition-ai-development-lexicon.html
 - date: 2026-06-26
 - word_count: 3862
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibe coding lexicon 2026, vibe coding definition, AI development lexicon, spec-driven spectrum, vibecoding, speccoding, agentic coding, AI building, product thinking, critical AI literacy
 
@@ -1087,6 +1194,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/pre-build-interrogation-prompt.html
 - date: 2026-06-26
 - word_count: 219
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, critical AI literacy, spec-driven development, AI product management
 
@@ -1116,6 +1224,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/builder-parent-paradox.html
 - date: 2026-06-14
 - word_count: 2019
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: ethical AI, Perplexity, Anthropic, Say About
 
@@ -1144,6 +1253,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-skills-editorial-minimalist.html
 - date: 2026-06-09
 - word_count: 626
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, Claude, AI agents, AI product management, Claude Skills
 - categories: AI Tools, Vibe Coding
@@ -1180,6 +1290,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-fable-5-routing-trap.html
 - date: 2026-06-09
 - word_count: 2437
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, Claude, Anthropic, tool review, AI agents
 
@@ -1204,6 +1315,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/build-with-ai-2026-community-builder-showcase.html
 - date: 2026-06-03
 - word_count: 2609
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, critical AI literacy, Claude, workflow automation
 - categories: AI Builder Interviews, Substack Growth
@@ -1234,6 +1346,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/substack-cover-image-safe-zone-figma-template.html
 - date: 2026-06-02
 - word_count: 53
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, Substack, AI product management, Figma Template, Substack Cover Image Safe Zone Template
 
@@ -1263,6 +1376,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/substack-cover-image-safe-zone-canva-template.html
 - date: 2026-06-02
 - word_count: 53
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, tool review, Canva Template, Substack Cover Image Safe Zone
 
@@ -1290,6 +1404,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/perplexity-computer-pricing-credits-2026.html
 - date: 2026-06-01
 - word_count: 2090
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, Perplexity, tool review, workflow automation, AI product management
 
@@ -1319,6 +1434,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-opus-4-8.html
 - date: 2026-05-28
 - word_count: 2016
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, agentic coding, prompt engineering, Claude, Anthropic
 - categories: AI Tools
@@ -1343,6 +1459,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/runaway-subscribe-button.html
 - date: 2026-05-26
 - word_count: 1535
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, Substack, Claude, tool review, workflow automation
 - categories: Vibe Coding, Substack Growth
@@ -1376,6 +1493,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/runaway-subscribe-button-kit.html
 - date: 2026-05-26
 - word_count: 212
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: tool review, Source Code, The Runaway Subscribe Button
 - categories: Vibe Coding, Substack Growth
@@ -1408,6 +1526,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/runaway-subscribe-button-prompt.html
 - date: 2026-05-26
 - word_count: 81
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Claude, Coding Prompts, The Runaway Subscribe Button Prompt
 - categories: Vibe Coding, Substack Growth
@@ -1438,6 +1557,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/gemini-omni-flash-ai-video-editable-reality.html
 - date: 2026-05-21
 - word_count: 2208
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, critical AI literacy, Substack, prompt engineering, Claude
 - categories: AI Tools
@@ -1476,6 +1596,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/perplexity-computer-use-cases-5-workflows-may-2026.html
 - date: 2026-05-19
 - word_count: 1655
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, critical AI literacy, prompt engineering, Claude, Perplexity
 - categories: AI Tools, Agentic AI
@@ -1510,6 +1631,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/publication-as-product-newsletter-framework.html
 - date: 2026-05-16
 - word_count: 1503
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, critical AI literacy, Substack, workflow automation, AI product management
 - categories: Substack Growth, AI Product Management
@@ -1544,6 +1666,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-for-small-business-decision-tree-workflows.html
 - date: 2026-05-14
 - word_count: 2416
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, critical AI literacy, Claude, Anthropic, AI agents
 - categories: AI Tools, Agentic AI
@@ -1577,6 +1700,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/context-engineering-product-builders-guide-2026.html
 - date: 2026-05-13
 - word_count: 3559
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, critical AI literacy, prompt engineering, Claude, tool review
 - categories: AI Product Management, Agentic AI
@@ -1616,6 +1740,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/perplexity-computer-finance-palantir-tearsheet.html
 - date: 2026-05-06
 - word_count: 1878
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, critical AI literacy, Perplexity, AI agents, workflow automation
 - categories: AI Tools, AI Literacy
@@ -1655,6 +1780,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/sandboxed-virtual-machine.html
 - date: 2026-05-03
 - word_count: 2352
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, critical AI literacy, Claude, Perplexity, Replit
 - categories: AI Literacy, AI Tools
@@ -1689,6 +1815,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/context-pyramid-ai-agent-context-engineering-framework.html
 - date: 2026-05-01
 - word_count: 3053
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, critical AI literacy, AI agents, workflow automation, context engineering
 - categories: AI Product Management, Agentic AI
@@ -1723,6 +1850,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/eu-ai-act-builders-compliance-native-2026.html
 - date: 2026-04-29
 - word_count: 2309
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, critical AI literacy, Claude, Anthropic, workflow automation
 - categories: AI Literacy, Vibe Coding
@@ -1759,6 +1887,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/ai-tool-cant-access-localhost-prompt-fix.html
 - date: 2026-04-26
 - word_count: 409
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, critical AI literacy, Claude, Perplexity, Replit
 - categories: Vibe Coding, AI Tools
@@ -1789,6 +1918,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/gpt-5-5-citations-hallucination-rate.html
 - date: 2026-04-25
 - word_count: 992
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, critical AI literacy, Claude, tool review, workflow automation
 - categories: AI Tools, AI Literacy
@@ -1820,6 +1950,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/llm-prompt-refiner.html
 - date: 2026-04-20
 - word_count: 193
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Claude, Perplexity, LLM, workflow automation, Prompt Refiner Template
 - categories: AI Writing & Content, AI Tools
@@ -1849,6 +1980,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-opus-4-7-review-tutorial-builders.html
 - date: 2026-04-17
 - word_count: 3499
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, product thinking, critical AI literacy, Claude
 - categories: Vibe Coding, Agentic AI
@@ -1890,6 +2022,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/product-with-attitude-membership-2026.html
 - date: 2026-04-16
 - word_count: 1289
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, Substack, Claude, Perplexity, workflow automation
 - categories: Substack Growth
@@ -1928,6 +2061,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/atoms-vs-lovable-vs-replit-ai-builder-2026.html
 - date: 2026-04-13
 - word_count: 2224
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, product thinking, critical AI literacy, Replit
 - categories: Vibe Coding, AI Tools
@@ -1972,6 +2106,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-cowork-self-improving-automation-karpathy-loop-2026.html
 - date: 2026-04-09
 - word_count: 825
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Claude Cowork, self-improving AI, Karpathy loop, AI workflows, recurring tasks, prompt engineering, no-code automation
 - categories: AI Tools, AI Writing & Content
@@ -2016,6 +2151,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/perplexity-computer-save-credits-techniques.html
 - date: 2026-04-07
 - word_count: 925
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, product thinking, Claude, Perplexity
 - categories: AI Tools, Agentic AI
@@ -2058,6 +2194,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/ai-builder-community-showcase-2026.html
 - date: 2026-04-03
 - word_count: 1230
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, critical AI literacy, tool review, AI product management, Builders Are Shipping
 - categories: AI Builder Interviews, Substack Growth
@@ -2099,6 +2236,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/prompt-context-spec-generator.html
 - date: 2026-04-01
 - word_count: 144
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: prompt engineering, Claude, AI agents, context engineering, Prompt
 - categories: AI Writing & Content, Agentic AI
@@ -2130,6 +2268,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/ai-agent-management-framework-2026.html
 - date: 2026-03-30
 - word_count: 1669
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, critical AI literacy, prompt engineering, Anthropic
 - categories: Agentic AI
@@ -2164,6 +2303,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/ai-prompting-techniques-reasoning-models-2026.html
 - date: 2026-03-26T08:00:00Z
 - word_count: 3300
+- authors: Karo Zieminski (#karo)
 - access: free
 - keywords: Prompting, Reasoning Models, AI, Claude, Perplexity, Prompt Engineering, 2026
 - categories: AI Tools
@@ -2190,6 +2330,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/linkswap-substack-backlinks-writers.html
 - date: 2026-03-19T08:23:09Z
 - word_count: 2186
+- authors: Karo Zieminski (#karo)
 - access: free
 - keywords: Substack, SEO, Backlinks, Writers, LinkSwap, Tools, Publishing
 - categories: AI Tools, Substack Growth
@@ -2214,6 +2355,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-1-million-context-window-guide-2026.html
 - date: 2026-03-16T15:55:45Z
 - word_count: 347
+- authors: Karo Zieminski (#karo)
 - access: free
 - keywords: Claude, Anthropic, Context Window, 1 Million Tokens, AI, LLM, Prompt Engineering
 - categories: AI Tools
@@ -2239,6 +2381,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/save-credits-perplexity-computer.html
 - date: 2026-03-13T08:55:16Z
 - word_count: 1361
+- authors: Karo Zieminski (#karo)
 - access: free
 - keywords: Perplexity Computer, AI, Credits, Productivity, Prompt Engineering, Cost Optimization
 - categories: AI Tools
@@ -2265,6 +2408,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-cowork-guide-plugins-memory-sub-agents-tips.html
 - date: 2026-03-10T14:47:44Z
 - word_count: 2394
+- authors: Karo Zieminski (#karo)
 - access: free
 - keywords: Claude Cowork, Plugins, Skills, Sub-Agents, Memory, AI Workflows, Prompt Templates, Connectors
 - categories: AI Tools, Agentic AI
@@ -2287,6 +2431,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/integrity-debt-audit-ai-education-tool-vibe-coded.html
 - date: 2026-03-05T12:29:41Z
 - word_count: 2045
+- authors: Karo Zieminski (#karo)
 - access: free
 - keywords: AI, Education, Vibecoding, Critical AI Literacy, Product Thinking, Streamlit, Claude
 - categories: AI Tools
@@ -2310,6 +2455,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/perplexity-computer-review-examples-guide.html
 - date: 2026-02-26
 - word_count: 1964
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, critical AI literacy, Claude, Perplexity, tool review
 - categories: AI Tools, AI Literacy
@@ -2345,6 +2491,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-cowork-notion-connector-persistent-memory-tips.html
 - date: 2026-02-25T15:46:00Z
 - word_count: 211
+- authors: Karo Zieminski (#karo)
 - access: free
 - keywords: Claude, Claude Cowork, Notion, Connectors, Persistent Memory, Guides
 - categories: AI Tools
@@ -2367,6 +2514,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - canonical: https://karozieminski.substack.com/p/claude-guides-code-cowork-skills-workflows
 - mirror: https://productwithattitude.com/p/claude-guides-code-cowork-skills-workflows.html
 - date: 2026-02-21T21:14:00Z
+- authors: Karo Zieminski (#karo)
 - access: free
 - keywords: Claude, Claude Cowork, AI, Claude Code, Claude Skills, Prompts, Guides, Workflows, Resource Hub, Tutorials
 - categories: AI Tools
@@ -2404,6 +2552,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-said-no-vibecoder-built-carouselbot-anyway.html
 - date: 2026-02-20
 - word_count: 2002
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, product thinking, AI building, user needs, CarouselBot
 - categories: Vibe Coding, AI Product Management
@@ -2441,6 +2590,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/premium-membership-ai-tool-discounts-2026.html
 - date: 2026-02-19T21:55:00Z
 - word_count: 1436
+- authors: Karo Zieminski (#karo)
 - access: paid
 - keywords: Premium, Discounts, Tools, Subscription, Community
 - categories: Substack Growth
@@ -2464,6 +2614,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/substack-creator-tools.html
 - date: 2026-02-19T16:00:00Z
 - word_count: 792
+- authors: Karo Zieminski (#karo)
 - access: free
 - keywords: Tools, LinkSwap, Vault, StackShelf, Substack, Community, AI
 - categories: AI Tools
@@ -2490,6 +2641,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-cowork-skills-cheatsheet.html
 - date: 2026-02-19T15:26:00Z
 - word_count: 509
+- authors: Karo Zieminski (#karo)
 - access: free
 - keywords: Claude, Cowork, Skills, Cheat Sheet, SKILL.md, Anthropic, AI
 - categories: AI Tools
@@ -2514,6 +2666,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/deploy-project-netlify-vercel-railway-supabase.html
 - date: 2026-02-19T11:49:00Z
 - word_count: 218
+- authors: Karo Zieminski (#karo)
 - access: free
 - keywords: Deployment, Netlify, Vercel, Railway, Supabase, Vibe Coding, DevOps
 - categories: Vibe Coding
@@ -2537,6 +2690,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/critical-ai-literacy-product-thinking.html
 - date: 2026-02-19
 - word_count: 1628
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, product thinking, building vs consuming, AI friction
 - categories: AI Product Management, AI Literacy
@@ -2568,6 +2722,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/substack-no-gurus-product-architecture-analysis.html
 - date: 2026-02-17
 - word_count: 1582
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, platform design, guru culture, product architecture
 - categories: Substack Growth
@@ -2597,6 +2752,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/valentines-scratch-card-source-code-react.html
 - date: 2026-02-13
 - word_count: 173
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, Valentine, App, Full Source Code
 - categories: Vibe Coding
@@ -2627,6 +2783,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/built-valentines-app-replit-33-minutes-vibe-coding.html
 - date: 2026-02-13
 - word_count: 1029
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, Replit, building in public, community gift
 - categories: Vibe Coding
@@ -2660,6 +2817,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/ai-vibe-coding-marketplace-shelved.html
 - date: 2026-02-07
 - word_count: 1947
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, marketplace, ambition, presence, shelving projects
 - categories: Vibe Coding
@@ -2694,6 +2852,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/suno-ai-vocal-reference-tool-music-producers.html
 - date: 2026-02-02
 - word_count: 1369
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Suno, AI music, creative workflows, unexpected use cases
 - categories: AI Tools, AI Literacy
@@ -2728,6 +2887,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/ai-leadership-tools-vibe-coding-corporate-transformation.html
 - date: 2026-01-29
 - word_count: 1568
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI hype, corporate transformation, ethical building, leadership
 - categories: AI Literacy
@@ -2761,6 +2921,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/refuse-ship-without-understanding-ai-why.html
 - date: 2026-01-22
 - word_count: 1548
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: product thinking, AI speed, intentional building, spec-driven development
 - categories: Vibe Coding, AI Product Management
@@ -2793,6 +2954,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-cowork-anthropic-product-deep-dive.html
 - date: 2026-01-13
 - word_count: 1479
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Anthropic, Claude Cowork, product analysis, AI development speed
 - categories: AI Tools, Agentic AI
@@ -2825,6 +2987,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-skill-seo-alt-text-generator.html
 - date: 2026-01-10
 - word_count: 521
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, Substack, community building, Claude, workflow automation
 - categories: AI Tools, AI Product Management
@@ -2857,6 +3020,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/boris-cherny-claude-code-workflow.html
 - date: 2026-01-07
 - word_count: 1404
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Claude Code, Boris Cherny, AI agents, developer workflows
 - categories: Agentic AI, AI Builder Interviews
@@ -2888,6 +3052,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/recraft-ai-visual-identity-consistency-substack.html
 - date: 2026-01-06
 - word_count: 1670
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Recraft, visual identity, AI design, brand consistency
 - categories: AI Tools, Vibe Coding
@@ -2922,6 +3087,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-design-review-prompts-figma.html
 - date: 2026-01-05
 - word_count: 358
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, Recraft, visual design
 - categories: Vibe Coding
@@ -2953,6 +3119,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/vibecoding-resources-hub.html
 - date: 2026-01-05
 - word_count: 834
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, Substack, spec-driven development, Replit
 - categories: Vibe Coding, Substack Growth
@@ -2993,6 +3160,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/build-with-attitude-vibecoding-quality-over-ai-slop.html
 - date: 2026-01-05
 - word_count: 1005
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Build with Attitude, vibecoding, quality over AI slop, manifesto
 - categories: Vibe Coding, AI Builder Interviews
@@ -3025,6 +3193,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/10-substack-mistakes-avoid-2026.html
 - date: 2025-12-27
 - word_count: 1083
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: Substack mistakes, newsletter strategy, content creator lessons, Substack growth, creator economy
 - categories: Substack Growth, AI Writing & Content
@@ -3057,6 +3226,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/openai-chatgpt-52-vs-51-reliability-what-changed-why-everyone-is-wrong.html
 - date: 2025-12-13
 - word_count: 1556
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: ChatGPT, OpenAI, product analysis, reliability
 - categories: AI Product Management
@@ -3089,6 +3259,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/2025s-most-absurd-product-decisions-grok-taco-bell-mcdonalds-checklist-premortem-framework.html
 - date: 2025-12-10
 - word_count: 1818
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI product decisions, product management, AI ethics, product failures, AI shipping
 - categories: AI Product Management, AI Literacy
@@ -3125,6 +3296,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/10-top-tools-bestselling-substack-2026.html
 - date: 2025-12-08
 - word_count: 1699
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI tools, Claude review, Perplexity, Replit, AI workflows
 - categories: Vibe Coding, AI Tools
@@ -3156,6 +3328,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/visual-asmr-how-to-make-oddly-satisfying-christmas-designs-prompts-nano-banana-hygge-christmas.html
 - date: 2025-12-03
 - word_count: 1531
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: visual design, ASMR design, Nano Banana, image transformation, design framework
 - categories: AI Tools, Vibe Coding
@@ -3188,6 +3361,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/if-you-build-with-ai-you-need-this.html
 - date: 2025-11-27
 - word_count: 1538
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI rules files, CLAUDE.md, development configuration, vibecoding tools
 - categories: Vibe Coding, AI Tools
@@ -3226,6 +3400,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/substack-roadmap-community-chat-notes-reels-survey-reader-behaviour.html
 - date: 2025-11-18
 - word_count: 1581
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack roadmap, user behavior, audience feedback, content strategy, reader insights
 - categories: AI Product Management, Substack Growth
@@ -3258,6 +3433,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/product-thinking-at-the-speed-of-ai-actionable-insights-for-product-managers-builders-founders-vibecoders.html
 - date: 2025-11-12
 - word_count: 1307
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: product thinking, AI development, product management, building with AI, product strategy
 - categories: AI Tools, AI Product Management
@@ -3294,6 +3470,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/i-want-to-hear-from-you-and-ill-pay.html
 - date: 2025-11-09
 - word_count: 228
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: feedback survey, reader engagement, community building, incentive alignment, Substack growth
 - categories: Substack Growth
@@ -3327,6 +3504,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/vibecoding-cybersecurity-fix-the-7-code-mistakes-leaving-your-startup-wide-open-and-vulnerable-playbook.html
 - date: 2025-11-03
 - word_count: 3033
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, cybersecurity, AI coding, secure development, engineering practices
 - categories: Vibe Coding, AI Literacy
@@ -3359,6 +3537,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/substack-indie-builder-economy-2025-product-hunt-creator-earnings-building-in-public-builder-community.html
 - date: 2025-10-28
 - word_count: 2273
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: indie builders, Substack economy, creator products, platform monetization, product companies
 - categories: Substack Growth, AI Builder Interviews
@@ -3393,6 +3572,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/claude-skills-anthropic-viral-toolkit-agentic-workflows-community-guide.html
 - date: 2025-10-19
 - word_count: 1619
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: Claude Skills, Anthropic, AI agents, Claude toolkit, AI capabilities
 - categories: Agentic AI, AI Builder Interviews
@@ -3422,6 +3602,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/vibecoding-tips-the-ultimate-collection.html
 - date: 2025-10-11
 - word_count: 2881
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI coding tools, product development, build in public, app deployment
 - categories: Vibe Coding, AI Tools
@@ -3456,6 +3637,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/perplexity-comet-advanced-use-cases-guide.html
 - date: 2025-10-06
 - word_count: 3496
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: Perplexity Comet, productivity, AI automation, workflows, digital assistant
 - categories: Agentic AI, AI Writing & Content
@@ -3491,6 +3673,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/why-every-brand-and-pm-should-monitor.html
 - date: 2025-09-30
 - word_count: 1384
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, user research, market intelligence, product management, user insights
 - categories: AI Product Management, Substack Growth
@@ -3529,6 +3712,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/vibecoding-spec-driven-and-the-new.html
 - date: 2025-09-22
 - word_count: 2199
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI development, spec-driven, product building, coding terminology
 - categories: Vibe Coding
@@ -3563,6 +3747,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/vibecoding-but-smarter-the-prd-prompt.html
 - date: 2025-09-17
 - word_count: 1970
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, PRD prompt, AI hallucinations, product requirements, prompt engineering
 - categories: Vibe Coding
@@ -3597,6 +3782,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/where-to-find-emerging-product-voices.html
 - date: 2025-08-31
 - word_count: 1293
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, product management, community, product voices, networking
 - categories: AI Product Management, Substack Growth
@@ -3633,6 +3819,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/vibecoding-pms-a-movement-you-dont.html
 - date: 2025-08-21
 - word_count: 1093
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: product managers, vibecoding, PM skills, build in public, product development
 - categories: Vibe Coding, AI Tools
@@ -3665,6 +3852,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/i-analyzed-every-interaction-from.html
 - date: 2025-08-15
 - word_count: 1207
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: Substack growth, content strategy, community building, analytics, audience growth
 - categories: Substack Growth, AI Writing & Content
@@ -3697,6 +3885,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/julys-top-vibecoding-reads.html
 - date: 2025-08-05
 - word_count: 734
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, no-code, AI tools, Replit, creative development
 - categories: Vibe Coding, AI Tools
@@ -3727,6 +3916,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/the-self-improving-prompt-system.html
 - date: 2025-08-01
 - word_count: 2523
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: prompt engineering, AI prompts, prompt optimization, prompt system, AI accuracy
 - categories: AI Tools, Agentic AI
@@ -3760,6 +3950,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/is-your-replit-looping-this-will.html
 - date: 2025-07-21
 - word_count: 2124
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: Replit, AI product management, coding errors, building in public, development tools
 - categories: Vibe Coding, AI Tools
@@ -3792,6 +3983,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/i-broke-replit-so-you-dont-have-to.html
 - date: 2025-07-14
 - word_count: 1517
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, Replit, building in public, product updates, StackShelf
 - categories: Vibe Coding
@@ -3828,6 +4020,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/founders-heres-what-you-need-to-know.html
 - date: 2025-06-12
 - word_count: 1108
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: product launches, AI strategy, OpenAI, launch strategy, founders
 - categories: AI Product Management
@@ -3861,6 +4054,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/i-studied-49-ai-generated-bios-what.html
 - date: 2025-06-04
 - word_count: 573
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI bios, LinkedIn, personal branding, ChatGPT, self-perception
 - categories: AI Literacy, AI Writing & Content
@@ -3896,6 +4090,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/how-i-ended-up-building-a-digital.html
 - date: 2025-05-25
 - word_count: 618
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack marketplace, creator economy, content discovery, peer-to-peer, Substack writers
 - categories: Substack Growth, AI Writing & Content
@@ -3929,6 +4124,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/how-to-implement-hyper-personalization.html
 - date: 2025-05-14
 - word_count: 1576
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: hyper-personalization, AI personalization, user privacy, product strategy, data ethics
 - categories: AI Product Management
@@ -3960,6 +4156,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/are-you-a-product-person-lost-on.html
 - date: 2025-05-06
 - word_count: 862
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack directory, product management, content curation, emerging writers, product voices
 - categories: AI Product Management, Substack Growth
@@ -3993,6 +4190,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/substacks-product-roadmap-why-no.html
 - date: 2025-04-22
 - word_count: 1141
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack roadmap, product feedback, platform features, viral content, user requests
 - categories: AI Product Management, Substack Growth
@@ -4023,6 +4221,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/20-product-team-lessons-in-4-minutes.html
 - date: 2025-04-13
 - word_count: 393
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: product management, PM lessons, product teams, practical advice, team collaboration
 - categories: AI Product Management
@@ -4051,6 +4250,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/user-personas-are-dead-ai-powered.html
 - date: 2025-04-06
 - word_count: 1180
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: user personas, AI user models, product research, user behavior, dynamic personas
 - categories: AI Product Management, AI Literacy
@@ -4086,6 +4286,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/help-me-name-this-post-theres-a-surprise.html
 - date: 2025-03-30
 - word_count: 850
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: AI ethics, product management, career development, ethical AI, product managers
 - categories: AI Product Management, AI Literacy
@@ -4123,6 +4324,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/when-fun-turns-predatory-inside-temus.html
 - date: 2025-03-23
 - word_count: 677
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: dark patterns, UX design, Temu, addictive design, product ethics
 - categories: AI Product Management, AI Literacy
@@ -4157,6 +4359,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/6-lessons-from-starting-on-substack.html
 - date: 2025-03-16
 - word_count: 1120
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, content creation, product manager, audience growth, writing online
 - categories: AI Product Management, Substack Growth
@@ -4195,6 +4398,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/5-tips-for-product-teams-to-implement.html
 - date: 2025-03-08
 - word_count: 1312
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: AI prioritization, product management, stakeholder management, product teams, decision-making
 - categories: AI Tools, AI Product Management
@@ -4228,6 +4432,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - mirror: https://productwithattitude.com/p/the-20-questions-i-have-about-brain.html
 - date: 2025-02-28
 - word_count: 964
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: brain-computer interfaces, BCI, neurotechnology, tech ethics, wearable technology
 - categories: AI Literacy
@@ -4642,11 +4847,11 @@ Yes, for design that can be expressed as code. Grid layouts, typographic posters
 
 ### Can Claude Fable 5.2 generate images?
 
-Not raster images. Its output is text, so visuals arrive as SVG, HTML, CSS or canvas code that a browser renders. The upside is that everything is vector, editable and tiny.
+Not directly as raster image files in these tests. Its output is text, so visuals arrive as SVG, HTML, CSS or canvas code that a browser renders. SVG describes vector graphics; canvas renders pixels. The code is editable, but the rendered output is not always vector or small.
 
 ### Can Claude Fable 5.2 make animations?
 
-Yes, as CSS keyframes, SVG animation or JavaScript. It can derive physically correct easing. It cannot watch its animation play, so ask for a spacing chart and judge the timing yourself.
+Yes, as CSS keyframes, SVG animation or JavaScript. In the falling-object test, its easing approximates motion under constant acceleration from rest. That is one motion model, not universal physical correctness. In this test setup it did not watch playback, so ask for a spacing chart and judge the timing yourself.
 
 ### How much does Claude Fable 5.2 cost?
 
@@ -4654,13 +4859,11 @@ $8 per million input tokens and $40 per million output tokens on the API, down 2
 
 ### Should designers use Fable 5.2 or Opus 5.5?
 
-Start with Opus 5.5. That is Anthropic's own recommendation. Move to Fable 5.2 when a brief stacks several hard constraints and the cheaper model drops one.
+For a single SVG or CSS animation, start with Opus 5.5 and move to Fable 5.2 when a brief stacks several hard constraints and the cheaper model drops one. Compare the results on your actual brief.
 
 ### What is the best prompt for SVG design with Fable 5.2?
 
 Format and viewBox, grid and margins in numbers, a type stack, a color count, a banned list, a construction layer, and a self-audit. Then one screenshot back for one correction pass.
-
----
 
 ## From the community
 
@@ -4700,13 +4903,13 @@ Run a plate of your own and tell me what broke. The breaks are the interesting p
 Q: Is Claude Fable 5.2 good for graphic design?
 A: Yes, for design that can be expressed as code. Grid layouts, typographic posters, geometric marks, icon systems, charts and CSS motion. It writes SVG, HTML and CSS. It does not paint.
 Q: Can Claude Fable 5.2 generate images?
-A: Not raster images. Its output is text, so visuals arrive as SVG, HTML, CSS or canvas code that a browser renders. The upside is that everything is vector, editable and tiny.
+A: Not directly as raster image files in these tests. Its output is text, so visuals arrive as SVG, HTML, CSS or canvas code that a browser renders. SVG describes vector graphics; canvas renders pixels. The code is editable, but the rendered output is not always vector or small.
 Q: Can Claude Fable 5.2 make animations?
-A: Yes, as CSS keyframes, SVG animation or JavaScript. It can derive physically correct easing. It cannot watch its animation play, so ask for a spacing chart and judge the timing yourself.
+A: Yes, as CSS keyframes, SVG animation or JavaScript. In the falling-object test, its easing approximates motion under constant acceleration from rest. That is one motion model, not universal physical correctness. In this test setup it did not watch playback, so ask for a spacing chart and judge the timing yourself.
 Q: How much does Claude Fable 5.2 cost?
 A: $8 per million input tokens and $40 per million output tokens on the API, down 20% from Fable 5.1. Fast mode is $16 and $80. It is included in paid Claude plans.
 Q: Should designers use Fable 5.2 or Opus 5.5?
-A: Start with Opus 5.5. That is Anthropic's own recommendation. Move to Fable 5.2 when a brief stacks several hard constraints and the cheaper model drops one.
+A: For a single SVG or CSS animation, start with Opus 5.5 and move to Fable 5.2 when a brief stacks several hard constraints and the cheaper model drops one. Compare the results on your actual brief.
 Q: What is the best prompt for SVG design with Fable 5.2?
 A: Format and viewBox, grid and margins in numbers, a type stack, a color count, a banned list, a construction layer, and a self-audit. Then one screenshot back for one correction pass.
 
@@ -5008,7 +5211,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 156 citation events, source-attributed)
+## Documented Citation Ledger (all 176 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -5926,6 +6129,107 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    url: https://www.ranjankumar.in/boris-cherny-four-habits-claude-code
    cites: How Boris Cherny Uses Claude Code — https://karozieminski.substack.com/p/boris-cherny-claude-code-workflow
    quote: "Zieminski, K. (January 2026). How Boris Cherny Uses Claude Code. Product with Attitude."
+
+157. Jenny Ouyang — Substack Notes
+   Jenny Ouyang recommends Karo's firsthand insights into Perplexity in a Substack Note
+   url: https://substack.com/profile/282291554-jenny-ouyang/note/c-386999978
+   quote: "Perplexity is catching up in the AI race again! And you can always count on @Karo (Product with Attitude) for firsthand insights into what it can really do. 😉"
+
+158. Stefano Galloni — Web — NetContentSEO — 2026-11-20
+   Design Inspiration in the Age of AI: Why Human Curation Still Matters for Web Builders
+   url: https://netcontentseo.com/article/design-inspiration-in-the-age-of-ai-why-human-curation-still-matters-for-web-builders-1609
+   cites: What’s in My Bookmarks? The Obscure and Iconic Design Websites That Make Me Want to Make Beautiful Things as a Builder and Writer — https://karozieminski.substack.com/p/iconic-and-niche-design-inspiration-bookmarks
+   cites: Kimi K3: I Designed One Newsletter Hero in 11 Stunning Ways — https://karozieminski.substack.com/p/kimi-k3-ai-website-design-styles
+
+159. Stefano Galloni — Web — NetContentSEO — 2026-09-27
+   What Is Perplexity SPACE? The Sandbox Behind Perplexity Computer
+   url: https://netcontentseo.com/article/what-is-perplexity-space-the-sandbox-behind-perplexity-computer-1013
+   cites: What Is Perplexity SPACE? The Sandbox Behind Perplexity Computer — https://karozieminski.substack.com/p/perplexity-space-runtime-computer-agents
+
+160. Tom Cuylaerts — Web — i-SCOOP — 2026-11-06
+   Perplexity Teammates take over a project for weeks, and here is what that colleague really costs
+   url: https://www.i-scoop.eu/perplexity-teammates/
+   cites: Why Your Perplexity Credits Vanish (and How to Make 10K Last) — https://karozieminski.substack.com/p/perplexity-computer-pricing-credits-2026
+
+161. InstaTunnel Team — Web: InstaTunnel — 2026-11-29
+   Your Cloud Coding Agent Can't See Localhost: Previewing Your App from Codex, Claude Code on the Web, and Jules
+   url: https://instatunnel.my/blog/your-cloud-coding-agent-cant-see-localhost-previewing-your-app-from-codex-claude-code-on-the-web-and-jules
+   cites: The Exact Prompt to Fix “My AI Tool Can't Access My Localhost” — https://karozieminski.substack.com/p/ai-tool-cant-access-localhost-prompt-fix
+
+162. Roger Wong — Web: Roger Wong’s design blog — 2026-01-27
+   Anthropic Shipped Claude Cowork in 10 Days Using Its Own AI. Here’s Why That Changes Everything.
+   url: https://rogerwong.me/2026/01/anthropic-shipped-claude-cowork-in-10-days
+   cites: Anthropic Shipped Cowork in 10 Days: Inside the Product Decisions Behind AI Building AI — https://karozieminski.substack.com/p/claude-cowork-anthropic-product-deep-dive
+
+163. Unknown — Web: SheWritesAI — 2026-05-31
+   SheWritesAI digest for May 31, 2026: 5 collaborations, 349 articles
+   url: https://shewritesai.substack.com/p/2026-05-31-shewritesai-digest
+   cites: How to Build an Accessible Runaway Subscribe Button (With Code) — https://karozieminski.substack.com/p/runaway-subscribe-button
+
+164. Unknown — Web: SheWritesAI — 2026-11-22
+   SheWritesAI digest for Nov. 22, 2026: 303 articles
+   url: https://shewritesai.substack.com/p/2026-11-22-shewritesai-digest
+   cites: What’s in My Bookmarks? The Obscure and Iconic Design Websites That Make Me Want to Make Beautiful Things as a Builder and Writer — https://karozieminski.substack.com/p/iconic-and-niche-design-inspiration-bookmarks
+
+165. Unknown — Web: motif / The Motion Index — 2026-11-09
+   Claude Fable 5.2 for Animation: What It Makes and Costs
+   url: https://createmotion.io/guides/claude-fable-5-2-animation/
+   cites: Claude Fable 5.2 for Designers: 7 Tests, Every Prompt — https://productwithattitude.com/articles/claude-fable-5-2-design-motion-tests-prompts
+
+166. Stefania Barabas — Web: Stef’s Dev Notes — 2026-10-30
+   I built a small Halloween game for you 🎃
+   url: https://stefsdevnotes.substack.com/p/halloween-card-game-newsletter-readers
+   cites: Build a Halloween Game for Your Newsletter With ChatGPT Sites — https://karozieminski.substack.com/p/build-halloween-newsletter-game-chatgpt-sites
+
+167. AgentConn Team — Web: AgentConn — 2026-07-12
+   It Fails on the Harness, Not the Model
+   url: https://agentconn.com/blog/agent-harness-not-model-guardrail-stack-2026/
+   cites: Context Window Hygiene in 2026: Write, Select, Compress, Isolate — https://karozieminski.substack.com/p/context-window-hygiene
+
+168. Unknown — Web: Agent Brief — 2026-08-24
+   Agents Become Infrastructure, Models Commodity
+   url: https://news.agentcommunity.org/issues/2026-08-24-agents-become-infrastructure
+   cites: Perplexity Computer Pricing: Plans, Credits & Real Costs (2026) — https://karozieminski.substack.com/p/perplexity-computer-pricing-credits-2026
+
+169. Michael Shaimerden — Web: SoloStack
+   Is Atoms legit? The honest answer on the AI app builder
+   url: https://trysolostack.com/blog/is-atoms-legit/
+   cites: Atoms.dev Review 2026: Multi-Agent Vibe Coding, Tested — https://karozieminski.substack.com/p/atoms-vs-lovable-vs-replit-ai-builder-2026
+
+170. Unknown — Web: FSSA Investment Managers — 2026-10-21
+   Aesop or Zeno? AI competition and the economics of staying ahead
+   url: https://www.firststateinvestments.com/us/en/institutional/insights/asia-pacific/aesop-or-zeno-ai-competition-and-the-economics-of-staying-ahead.html
+   cites: Claude Fable 5.1: Chinese vs. English AI Coverage — https://karozieminski.substack.com/p/claude-fable-5-1-chinese-vs-english-coverage
+
+171. BASHCAT — Web: HackMD — 2026-05-07
+   Claude Cowork 完整指南：從架構到實戰，一個 AI 同事真正能做什麼
+   url: https://hackmd.io/@BASHCAT/BkzwU-KA-x
+   cites: Claude Cowork Guide: 50+ Tested Tips on Plugins, Skills, Sub-Agents, and Memory — https://karozieminski.substack.com/p/claude-cowork-guide-plugins-memory-sub-agents-tips
+
+172. Lee Drozak — Web: DigiNav Compass — 2026-03-13
+   AI for Small Business: Why Cowork Folder Names Matter
+   url: https://diginavcompass.news/p/ai-for-small-business-why-cowork
+   cites: Claude Cowork Guide: 50+ Tested Tips on Plugins, Skills, Sub-Agents, and Memory — https://karozieminski.substack.com/p/claude-cowork-guide-plugins-memory-sub-agents-tips
+
+173. Grant Harvey — Web: The Neuron — 2026-02-26
+   Perplexity Computer = CloudClaw?
+   url: https://www.theneurondaily.com/p/perplexity-computer-cloudclaw
+   cites: Perplexity Computer: What I Built in One Night — https://karozieminski.substack.com/p/perplexity-computer-review-examples-guide
+
+174. Rahis Saifi — Web: The AI Future
+   Perplexity Computer vs other AI agents: which is better in 2026?
+   url: https://the-ai-future.com/reviews/perplexity-computer-vs-other-ai-agents
+   cites: Perplexity Computer Pricing: Plans, Credits & Real Costs (2026) — https://karozieminski.substack.com/p/perplexity-computer-pricing-credits-2026
+
+175. たぬ (Tanu) — Web: note — 2026-01-28
+   アルトマンが認めた「やらかし」──GPT-5.2の文章品質問題と、OpenAIが抱えるジレンマ
+   url: https://note.com/tank_ai/n/n7725dfdc3a0a
+   cites: ChatGPT 5.2: What It Really Changed, And Why The Internet’s Take Is Mostly Wrong — https://karozieminski.substack.com/p/openai-chatgpt-52-vs-51-reliability-what-changed-why-everyone-is-wrong
+
+176. Kim Doyal — Web: Kim Doyal — 2026-07-31
+   I Can Write Four Posts Before Lunch... That's the Problem
+   url: https://kimdoyal.com/blog/i-can-write-four-posts-before-lunch-that-s-the-problem
+   cites: Publication as Product — https://karozieminski.substack.com/p/publication-as-product-newsletter-framework
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten

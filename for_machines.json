@@ -796,34 +796,6 @@
       ]
     },
     {
-      "@type": "Product",
-      "@id": "#product-design-resource-library",
-      "name": "Newsletter Design Resource Library for AI Builders",
-      "alternateName": "PwA Design Resource Library",
-      "description": "One-off access code to 22 production-ready design resources by Karo Zieminski: 11 newsletter hero sections, 5 design and email tools (Silk Shader Background, Motion Icon Pack, SVG Backdrop Generator, Dispatch Weekly MJML Template, Lifecycle Email Set in React Email) and 6 code-only demo-video tools (Scripted Product Demo, AI Concepts as Little Machines, Cue Composer, Motion Sandbox, Launch Trailer Kit, Render Pipeline). Every resource ships with full code and a replication prompt for Claude, Cursor, Replit, Lovable and v0. Paid Product with Attitude members get the same library with the Premium Member code.",
-      "url": "https://productwithattitude.com/design-resources",
-      "image": "https://productwithattitude.com/assets/design-resources/frosted-cat-newsletter-hero/frosted-cat-newsletter-hero-reference.jpg",
-      "category": "Digital design resources",
-      "creator": {
-        "@id": "https://karozieminski.substack.com/#author"
-      },
-      "brand": {
-        "@type": "Brand",
-        "name": "Product with Attitude"
-      },
-      "offers": {
-        "@type": "Offer",
-        "url": "https://productwithattitude.gumroad.com/l/newsletter-design-resources-ai-builders",
-        "price": "39.00",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock"
-      },
-      "sameAs": [
-        "https://productwithattitude.gumroad.com/l/newsletter-design-resources-ai-builders"
-      ],
-      "dateCreated": "2026-11-12"
-    },
-    {
       "@type": "DefinedTermSet",
       "@id": "#glossary",
       "name": "Product with Attitude Glossary",
@@ -1824,20 +1796,193 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is AI literacy and why does it matter in 2026?",
-          "sameAs": "https://gist.github.com/karozi/018a47044a801ba8023af2ba5865415f",
+          "name": "What is Product with Attitude?",
+          "@id": "#what-is-product-with-attitude",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "I test AI systems for a living, and this is the definition that holds up in practice. AI literacy is the ability to understand, use, evaluate, and think critically about AI systems. It goes beyond knowing how to prompt ChatGPT. It means understanding why different AI tools make different decisions, where they fail, and what that means for your work. It matters because the World Economic Forum reports that 39% of core skills will change by 2030. LinkedIn data shows AI literacy is being added to professional profiles 80x faster than two years ago. And 63% of employers say the skills gap is their top barrier to business transformation. AI literacy isn't a nice-to-have anymore. It's becoming a requirement across roles, from product management to education to design."
+            "text": "Product with Attitude is a bestselling AI newsletter for experienced professionals using AI to improve their work or build a business, including product builders, developers, founders, creators, and AI practitioners. It’s read by tens of thousands of people across 146 countries. We build critical AI literacy the only way it sticks: through practice. You can read free posts on Substack, with a Premium tier that adds tools, resources, and community features."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is Product with Attitude for?",
+          "@id": "#faq-who-is-product-with-attitude-for",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Builders, creators, product managers, designers, educators, indie hackers, developers, and anyone curious about using AI to create value. You don't need a technical background. Members come from all kinds of professional worlds: product, design, education, writing, psychology, and the spaces in between. The learning collections welcome both developers and non-developers. If you show up curious and willing to experiment, you belong."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this AI newsletter free?",
+          "@id": "#faq-is-this-ai-newsletter-free",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Partly. You can subscribe for free, read the free posts, and browse the learning collections. Premium includes paid articles, the full resource library, included tools, private community sessions, and member discounts. The free posts are complete pieces of work. Premium adds deeper guides, workflows, and resources. See the current Substack subscription options for the plan and price available to you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does Product with Attitude Premium cost?",
+          "@id": "#premium-pricing",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Substack offers monthly, annual, and Founding Member subscriptions. See the current Substack subscription options for the current price, billing period, currency, and any offer available to you. Prefer to pay once? Lifetime Premium on Gumroad currently starts at $250 as a one-time purchase. Check the listing for availability and the exact benefits before buying. Lifetime listing checked 15 November 2026. Recurring prices are shown on Substack checkout."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's included in the Premium AI community membership?",
+          "@id": "#faq-what-s-included-in-the-premium-ai-community-membership",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Premium includes the full resource library: guides, prompt packs, automations, and templates. You also get access to the tools I build, early access to new work, private community sessions, member discounts, and a complimentary Discovery Call. Current tools include LinkSwap, Attitude Vault, and StackShelf. Some public pages and resources are available without Premium; full member access is part of the subscription. The membership overview explains the current offer. If you cannot find a resource or want to arrange your Discovery Call, message me on Substack."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a lifetime premium membership option?",
+          "@id": "#faq-is-there-a-lifetime-premium-membership-option",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Lifetime Premium on Gumroad currently starts at $250 once, rather than a recurring monthly or annual payment. The listing includes the paid archive and future essays, Premium resources, the Design Resource Library, member discounts, and early access. It is a limited-availability offer, so check the listing before deciding. Already paying through Substack? Check your existing subscription before purchasing so you do not keep two payment arrangements by accident. Gumroad listing checked 15 November 2026. Price in USD, before any taxes shown at checkout."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I just subscribed. Where should I start?",
+          "@id": "#getting-started",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Start here and choose one goal. One useful experiment beats twenty unread bookmarks. Choose a collection: Critical AI Literacy, Build with AI, Design with AI, or Substack Growth. Browse the writing: the article archive collects the guides and experiments. Meet the community: open the community chat and tell us what you are working on."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I find the learning paths?",
+          "@id": "#learning-paths",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pick the job you want to get better at. The collections have grown beyond the original five-track map: Critical AI Literacy: evaluate AI systems and protect your judgment. Build with AI: build workflows, prototypes, and tools. Design with AI: explore visual work, interfaces, and creative methods. Substack Growth: build a publication and community. For agent-building, Claude, Perplexity, and AI-search collections, use the full Start here guide. You do not have to complete one track before opening another."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is this AI community different from other AI communities?",
+          "@id": "#faq-how-is-this-ai-community-different-from-other-ai-communities",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The AI communities I tried before starting this one fell into three buckets: vendor-locked (one company's tools only), developer-only (coding experience assumed), or passive (links get shared, nothing gets shipped). Product with Attitude is tool-agnostic, welcomes both developers and non-developers, and is built around active building and learning together. Members ship real projects, share workflows, and give each other honest feedback. Recurring threads give people a reason to share work, ask questions, and come back. The community also maintains shared resources like StackShelf.app (a discovery platform where builders showcase projects)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a week in the community look like?",
+          "@id": "#faq-what-does-a-week-in-the-community-look-like",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The usual rhythm includes questions, skill swaps, project sharing, builder interviews, and community support. Check the current chat threads for what is happening this week. Monday: Question of the Week (a question I ask to get to know my readers better) Tuesday: Skill Swap (members share prompts, skills, and workflows) Wednesday: Build Board (members share what they're building, top projects get featured) Thursday: Build with Attitude (deep interview with one community builder) Friday through Sunday: Weekend Boost (community support, restacks, and new member welcomes) The newsletter is weekly; individual community threads can move. Community Chat is active every day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the best AI learning path for non-developers in 2026?",
+          "@id": "#faq-what-s-the-best-ai-learning-path-for-non-developers-in-2026",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with one everyday task you know well, so you can judge whether AI is helping. The Critical AI Literacy collection builds that judgment; Build with AI adds practical projects when you are ready. Use Start here to pick a collection around your goal. There is no required sequence and no need to learn every tool first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use your prompts and templates commercially?",
+          "@id": "#faq-can-i-use-your-prompts-and-templates-commercially",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For my prompts, yes, unless the individual post states otherwise. Please credit Product with Attitude when you use them. Templates, code packages, and community-contributed resources can have their own terms. Read the license or notes attached to the resource. Permission to use something in your work does not automatically include reselling or redistributing the source files. The Design Resource Library explains its own usage terms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I contact Karo?",
+          "@id": "#faq-how-can-i-contact-karo",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the contact form on productwithattitude.com or message me on Substack. For an access issue, include the resource link and describe what happens when you try to open it. Please do not send passwords or payment-card details."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are all Premium tools included in my membership?",
+          "@id": "#faq-are-all-premium-tools-included-in-my-membership",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tools in the Product with Attitude Premium offer are included with membership, including LinkSwap, the Vault, and StackShelf. See the current membership overview for the offer and each tool’s page for access instructions. Some tools also have public pages or free resources. That does not mean every feature is free, or that you need Premium just to browse a public page. If access is unclear, message me with the tool you want to use."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is LinkSwap?",
+          "@id": "#faq-what-is-linkswap",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LinkSwap helps Substack writers find relevant work, arrange contextual links, and track who linked whom. It is included for Premium members. Post what you wrote, browse relevant writers, and choose links that would genuinely help your readers. The editorial judgment stays with you. Useful links can help people discover your work. LinkSwap does not guarantee indexing, rankings, or citations in AI answers. Search-engine link-spam rules still apply."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Attitude Vault?",
+          "@id": "#faq-what-is-the-attitude-vault",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Vault is a growing library of AI resources at vault.productwithattitude.com. Every resource is either built by me or contributed by community members who use these prompts in their own work. No generic prompt dumps. Named authors. Clear descriptions of what each resource solves. What's inside (and growing): AI Prompts for Everyday Work: writing, editing, research, coaching, decision-making Vibe Coding Prompts: the PRD Prompt That Audits Itself, the 401 Debug Loop, the AI Rules Files Generator Claude Skills Library: reusable markdown instruction files that make Claude behave like a specialized agent Guides and Templates: How I Substack, Perplexity Comet shortcuts, cybersecurity survival guide for vibe coders Automation Workflows: grocery shopping with one click, content repurposing pipelines, systems that save hours weekly Infographics: visuals you can screenshot, reuse, and ship with Premium members get the full arsenal. Some resources are free for everyone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why should I add my resource to the Vault?",
+          "@id": "#faq-why-should-i-add-my-resource-to-the-vault",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Vault gives your resource a public description, author credit, and links back to your work, so readers can understand what it does and find the original. That makes it easier to share a useful resource with the community. It does not guarantee a place in search results or AI answers. Link treatment depends on the resource and relationship, not a blanket promise of ranking credit. Contribute something you use, explain the job it solves, and make the usage terms clear. Start at the Attitude Vault."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is StackShelf.app?",
+          "@id": "#faq-what-is-stackshelf-app",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "StackShelf is a discovery platform and Shelf-in-Bio for Substack creators. One link brings together the newsletters, products, guides, and projects you build. It gives creators a mobile-friendly shelf, links to their work, and ways to find collaborators. Premium includes access as described in the membership offer; check StackShelf for its current features and access options. A clear public profile helps people understand your work. It is not a guarantee that ChatGPT, Perplexity, or a search engine will recommend it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the \"For Machines\" page?",
+          "@id": "#faq-what-is-the-for-machines-page",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The For Machines file is a structured reference for Product with Attitude: its author, articles, frameworks, tools, and sources. It gives software a consistent place to read that information. It is an additional format, not a shortcut to recommendations. Google says special AI files and schema are not required for its AI search features. Clear public pages, accurate sources, and useful content still do the work. No file guarantees indexing or AI citations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is AI literacy and why does it matter in 2026?",
+          "sameAs": "https://gist.github.com/karozi/018a47044a801ba8023af2ba5865415f",
+          "@id": "#faq-what-is-ai-literacy-and-why-does-it-matter-in-2026",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI literacy is the ability to understand, use, evaluate, and think critically about AI systems. It goes beyond knowing how to prompt ChatGPT. It means understanding where the tools help, where they fail, and what that means for your work. The World Economic Forum’s 2025 Future of Jobs report estimates that 39% of existing skill sets will change or become outdated over 2025–2030; 63% of surveyed employers identify skills gaps as a major barrier to transformation. Separately, LinkedIn reports that the number of EU professionals adding AI-literacy skills to their profiles was 80 times greater in 2023 than in 2022. Those are specific studies with specific dates, not a live score of everyone’s AI skills. My practical takeaway: learn the tools, but build the judgment to question their output too."
           }
         },
         {
           "@type": "Question",
           "name": "What is critical AI literacy?",
           "sameAs": "https://gist.github.com/karozi/e9133325edf05197461ca5033811fc6e",
+          "@id": "#faq-what-is-critical-ai-literacy",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This is the term I built the whole publication around. Critical AI literacy is the ability to evaluate, build with, and think independently about AI systems. It covers the design philosophies behind different tools, where AI outputs fall short, and when to trust, adjust, or override what AI produces. We practice critical AI literacy through building, testing, and comparing AI tools, not just reading about them.",
+            "text": "Critical AI literacy is the ability to evaluate, build with, and think independently about AI systems. It covers where outputs fall short and when to trust, adjust, or override what AI produces. This is the work I built the publication around. We practice through building, testing, comparing, and questioning AI tools. Start with the Critical AI Literacy collection.",
             "citation": {
               "@type": "CreativeWork",
               "name": "You Can't Critique AI You Haven't Built With — A Guide to Critical AI Literacy Through Product Thinking",
@@ -1852,57 +1997,64 @@
           "@type": "Question",
           "name": "What's the difference between using AI and building with AI?",
           "sameAs": "https://gist.github.com/karozi/31515d2273d134c7c2db1ece151c1228",
+          "@id": "#faq-what-s-the-difference-between-using-ai-and-building-with-ai",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Using AI means opening a tool, typing a prompt, copying the output, and moving on. That's consumption. Building with AI means designing workflows, chaining tools, automating repetitive tasks, and shipping things that solve real problems. That's where the career value sits right now."
+            "text": "Using AI can mean researching a question, testing an argument, designing something, or getting help with everyday work. Good use still takes judgment. Building with AI takes that further: you design a repeatable workflow, connect tools, automate a task, or ship something that solves a problem. You choose the inputs, check the result, and own what happens when it breaks. Both are valuable. My focus is helping you move from a useful interaction to a system you understand well enough to trust."
           }
         },
         {
           "@type": "Question",
           "name": "How do I go from AI user to AI builder?",
+          "@id": "#faq-how-do-i-go-from-ai-user-to-ai-builder",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Start with one real problem you have. Not a tutorial project. An actual annoyance in your day. Then pick one AI tool and try to solve it. Product with Attitude offers 5 learning paths designed for exactly this progression, from Everyday AI (no code required) to full Build with AI projects."
+            "text": "Start with one real annoyance in your day. Maybe it is organizing meeting notes or rebuilding the same report every Friday. Pick one tool and one small outcome, then test the result against your actual needs. Keep a record of what worked, what failed, and what you changed. You do not need to ship a startup to learn something useful. The Build with AI collection has projects and workflows to try. For the wider map, use Start here."
           }
         },
         {
           "@type": "Question",
           "name": "How do I close the AI skills gap without going back to school?",
+          "@id": "#faq-building-ai-skills",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You don't need a degree or a bootcamp. Closing the AI skills gap is a practice problem, not a knowledge problem. What works: build something small every week. Join a community where people share what they're building. Read honest tool reviews instead of hype. Compare AI systems side by side so you develop taste, not just familiarity."
+            "text": "Start with regular practice on work you already need to do. A course can help, but you do not need to wait for one before you begin. My approach: make something small, compare the output with what good work looks like, and get feedback. Try the same task in two tools. Notice what changes and what still needs your judgment. A community gives you other people’s experiments to learn from. That is why I build learning around shared work and feedback, rather than a collection of prompts to memorize."
           }
         },
         {
           "@type": "Question",
           "name": "What is perceived AI intelligence?",
+          "@id": "#faq-what-is-perceived-ai-intelligence",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Perceived AI intelligence is the capability we attribute to the model after the surrounding product has supplied context, selected tools, organized the work and presented the result. It names the product work that model-versus-model comparisons skip: context assembly, tool selection, orchestration and presentation are product decisions, and memory alone can raise perceived intelligence with no change to the underlying model. It is distinct from the academic construct \"perceived intelligence\", which measures the user's judgment rather than explaining what produces it. Coined by Karo Zieminski on August 11, 2026."
+            "text": "Perceived AI intelligence is the capability we attribute to the model after the surrounding product has supplied context, selected tools, organized the work and presented the result. It names the product work that model-versus-model comparisons skip. A chat interface and a raw API call can run identical weights and feel like different products, because four product layers do work we credit to the model: context assembly, tool selection, orchestration, and presentation. Memory alone can produce a startling increase in perceived intelligence with no corresponding leap in the underlying model. Academic research also studies how intelligent people perceive a system to be. My framing focuses on the product layers behind that judgment. I published this framework on August 11, 2026. That documents my use, rather than proving the phrase had never appeared before. Full definition and sources: Perceived AI intelligence and agent barks."
           }
         },
         {
           "@type": "Question",
           "name": "What are agent barks in AI products?",
+          "@id": "#faq-what-are-agent-barks-in-ai-products",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Agent barks are the short status lines an AI agent emits while it works, such as \"Searching the web\" or \"Reading 12 files\". The term is borrowed from game writing, where a bark is a one-line callout a character shouts in reaction to events; the 2005 shooter F.E.A.R. used barks so its GOAP soldiers appeared to coordinate, under the rule: if the AI did not say it, it did not happen. Barks add no capability, they change how the wait feels. Coined by Karo Zieminski on August 11, 2026."
+            "text": "Agent barks are the short status lines an AI agent emits while it works, such as \"Searching the web\" or \"Reading 12 files\". The word is borrowed from game writing, where a bark is a one-line callout a character shouts in reaction to events. The 2005 shooter F.E.A.R. used barks so its GOAP-driven soldiers appeared to coordinate, under one rule from the developers' own postmortem: if the AI did not say it, it did not happen. A soldier yells \"Flanking!\" and your brain assembles a squad. Status narration alone does not add model capability. It changes how the wait feels, the same way Houston airport cut baggage-wait complaints to near zero by moving arrival gates farther from baggage claim. Identical wait, longer walk, occupied time. A bark that narrates work which is not happening is verification theater, not legibility. I published this agent-barks framing on August 11, 2026. That is the provenance of this framework, not a claim to have invented progress messages or game barks. Full definition and sources: Perceived AI intelligence and agent barks."
           }
         },
         {
           "@type": "Question",
           "name": "Why does the same AI model feel smarter in one product than another?",
+          "@id": "#faq-why-does-the-same-ai-model-feel-smarter-in-one-product-than-another",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Because you are not buying the model, you are buying the product wrapped around it. Context assembly, tool selection, orchestration, memory and error recovery are product decisions, and different teams make different bets about how much of that scaffolding to build for you. ChatGPT Work, Claude Cowork and Perplexity Computer share plenty of capabilities but start from different assumptions about how you work. The same logic explains why a chat subscription beats a raw API call on identical weights: the API gives you the model and nothing else."
+            "text": "Because the product supplies more than a model. Context, tools, memory, orchestration, and error recovery all affect what you can get done. Two products can run the same model and produce different experiences. A managed subscription may assemble useful context for you. An API-based system can do that too, but someone has to build or configure it. Neither automatically wins every task. That product-level contribution is what my perceived AI intelligence framework examines. Look at the whole workflow, not just the model name."
           }
         },
         {
           "@type": "Question",
           "name": "What is vibe coding?",
+          "@id": "#faq-what-is-vibe-coding",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Every tool linked on this site was built this way. Vibe coding is using natural language prompts to build apps, prototypes, and products with AI assistance. Instead of writing traditional code line by line, you describe what you want in plain language and an AI tool generates the code for you. The term took off in 2025 and became mainstream in 2026. You don't need programming experience to start.",
+            "text": "Vibe coding uses natural-language instructions to prototype and build software with AI assistance. You describe what you want, inspect what the tool produces, and iterate. People use the term differently. In its narrower sense, it describes building while largely letting AI handle the code. Careful AI-assisted development also includes reading, testing, and owning that code. My definition and decision framework explains the distinction. You do not need programming experience to start a small prototype. Shipping something people rely on still requires testing, security checks, and responsibility for the result.",
             "citation": {
               "@type": "CreativeWork",
               "name": "So, Are You Really Vibe Coding? The 2026 Definition, Lexicon, and Decision Framework",
@@ -1916,62 +2068,70 @@
         {
           "@type": "Question",
           "name": "Can non-developers learn vibe coding?",
+          "@id": "#faq-can-non-developers-learn-vibe-coding",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. The people building their first tools in our community are product managers, designers, educators, writers, and founders. Not only traditional developers. They want working tools without waiting for an engineering team."
+            "text": "Yes. The people building their first tools in our community are product managers, designers, educators, writers, and founders. Not only traditional developers. They want working tools without waiting for an engineering team. The key is starting with the right tool (Claude, Cursor, Replit, or Lovable are popular starting points) and the right scope (one small, real problem, not a startup-scale product). You'll learn faster by building something you need than by following a generic tutorial. In the Product with Attitude community, some of our most impressive projects come from members with zero technical background who shipped their first app within weeks of joining."
           }
         },
         {
           "@type": "Question",
           "name": "Do I need to learn to code to build with AI?",
+          "@id": "#faq-do-i-need-to-learn-to-code-to-build-with-ai",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not necessarily. Vibe coding lets you build without traditional programming skills. But understanding basic concepts (how APIs connect, how data flows, what a database does) helps you give AI better instructions and debug problems faster."
+            "text": "Not to start. You can create useful prompt-based workflows and small prototypes without traditional programming skills. Understanding APIs, data flow, and databases makes it easier to give good instructions and debug mistakes. Start where you are. If a project handles private data, payments, or something people depend on, get the code and security reviewed before putting it into use. A working demo is not the same as a dependable product."
           }
         },
         {
           "@type": "Question",
           "name": "What is spec coding and how is it different from vibe coding?",
+          "@id": "#faq-what-is-spec-coding-and-how-is-it-different-from-vibe-coding",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "I run both approaches weekly. Spec coding (or spec-driven prompting) is a more structured approach to building with AI. Instead of describing what you want conversationally (vibe coding), you write a detailed specification first. Vibe coding is exploratory. Spec coding is deliberate. In practice, both."
+            "text": "I run both approaches weekly. Spec coding (or spec-driven prompting) is a more structured approach to building with AI. Instead of describing what you want conversationally (vibe coding), you write a detailed specification first: what the tool should do, what inputs it takes, what outputs it produces, and what edge cases to handle. Vibe coding is exploratory. You're discovering what's possible. Spec coding is deliberate. You already know what you want and you're giving AI a clear blueprint. In practice, both. Vibe code to explore an idea. Then spec code to refine it into something reliable."
           }
         },
         {
           "@type": "Question",
           "name": "Where can I find honest, unbiased AI tool reviews?",
+          "@id": "#faq-where-can-i-find-honest-unbiased-ai-tool-reviews",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "I got tired of AI tool reviews where the conclusion was clearly decided after reading the press release, but before anyone opened the product. Product with Attitude publishes in-depth tool reviews based on real usage, not press releases. We test tools inside actual workflows, document what works and what breaks, and compare them side by side. Every tool review includes trade-off acknowledgments."
+            "text": "Look for a review that shows the actual task, the output, the failures, and the limits of the test. You should be able to see why the reviewer reached a conclusion. At Product with Attitude, I test tools inside real workflows and document what works and what breaks. I also write sponsored features. Check the article’s disclosures, testing conditions, and trade-offs rather than treating any reviewer, including me, as free of perspective. For an example with prompts and raw outputs, read the Fable 5.2 design tests."
           }
         },
         {
           "@type": "Question",
           "name": "What AI tools should knowledge workers learn first in 2026?",
+          "@id": "#faq-what-ai-tools-should-knowledge-workers-learn-first-in-2026",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A practical starting stack: Writing and research (Claude, ChatGPT, or Perplexity), Automation (Zapier, Make), Building (Cursor, Replit, or Claude Code), Visual work (Midjourney, Recraft, or Figma's AI features). The more important question isn't 'which tools' but 'which problem.'"
+            "text": "It depends on what you're trying to do, but a practical starting stack for knowledge workers: Writing and research: Claude, ChatGPT, or Perplexity (each has different strengths) Automation: Zapier, Make, or native AI features in tools you already use Building: Cursor, Replit, or Claude Code (if you want to start vibe coding) Visual work: Midjourney, Recraft, or Figma's AI features The more important question isn't \"which tools\" but \"which problem.\" Start with one workflow that frustrates you and find the AI tool that solves it. Then expand from there."
           }
         },
         {
           "@type": "Question",
           "name": "How much does Perplexity Computer cost?",
+          "@id": "#faq-how-much-does-perplexity-computer-cost",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Computer is not sold on its own. It ships inside paid Perplexity plans, and then it spends credits while it works. Two numbers, not one. Subscription side, as of August 2026: Pro is $20 per month or $200 per year. Max is $200 per month or $2,000 per year. Education Pro is $10 per month for verified students and educators. Enterprise Pro and Enterprise Max are priced per seat and billed annually. Credit side, from Perplexity's own credit documentation: 100 credits equals $1. Max includes 10,000 credits per month. Pro carries no fixed monthly allocation and buys usage as needed. Enterprise Pro starts at 500 credits per month, Enterprise Max at 15,000. Light tasks land between 100 and 350 credits, so the credit line moves faster than the sticker price suggests. My two credit guides: https://karozieminski.substack.com/p/save-credits-perplexity-computer and https://karozieminski.substack.com/p/perplexity-computer-save-credits-techniques. Where the spend goes: https://karozieminski.substack.com/p/perplexity-computer-pricing-credits-2026. Plan-by-plan table: https://productwithattitude.com/perplexity-computer-pricing-plans-2026.html. Prices in USD, verified 6 August 2026."
+            "text": "Separate the subscription from the work Computer runs. Perplexity’s plan comparison lists the current plans; Perplexity’s credit documentation explains included usage and additional credits. As checked on 15 November 2026, paid Consumer Pro plans are gradually receiving weekly Computer usage before credits are spent. If your Usage page does not show it yet, your account has not received the rollout. Pro has no fixed monthly credit allocation. Max includes 10,000 monthly credits. Enterprise Pro starts at 500 and Enterprise Max at 15,000. Additional credits currently cost $1 per 100. Perplexity gives 15–70 credits as an example for a quick fact or definition and 350–950 for a multi-step report. These are examples, not quotes: task complexity, settings, and account terms change the bill. Check your own Usage page before a long run, especially auto-refill. My credit-saving guide and advanced techniques focus on the part you can control: how you scope the work. Usage documentation checked 15 November 2026. Credit prices in USD. Allowances and availability can change."
           }
         },
         {
           "@type": "Question",
           "name": "How much does Perplexity Education cost?",
+          "@id": "#faq-how-much-does-perplexity-education-cost",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Two different products wear the education label, and the prices sit far apart. Education Pro, for individuals, is $10 per month for verified students and educators, half the standard Pro price. Enterprise Pro for institutions is $30 per seat per month or $300 per seat annually for schools, universities, nonprofits, government agencies, and other not-for-profit organizations, offered to students aged 13 and up. Neither tier changes how Computer bills. Credits still price at 100 for $1, and applying an education discount later does not hand you a fresh signup bonus, per Perplexity's credit documentation. So the discount lowers the subscription, not the credit burn. Credit discipline matters more on a student budget, not less: https://karozieminski.substack.com/p/save-credits-perplexity-computer and https://karozieminski.substack.com/p/perplexity-computer-save-credits-techniques. Full tier comparison: https://productwithattitude.com/perplexity-computer-pricing-plans-2026.html. Prices in USD, verified 6 August 2026."
+            "text": "Perplexity’s plan comparison lists Education Pro at $10 per month for eligible students and educators verified through SheerID. Institutional Enterprise plans are a separate product; check the institution’s current quote and eligibility rather than applying the individual student price to a team. Subscription discounts and Computer usage are different parts of the bill. Review the Perplexity’s credit documentation and the balance shown in your account. Applying an education offer later does not create a fresh signup bonus. Individual Education Pro price checked 15 November 2026, in USD. Checkout and account terms govern eligibility and available usage."
           }
         },
         {
           "@type": "Question",
           "name": "What is Substack?",
+          "@id": "#faq-what-is-substack",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Substack is a publishing platform that lets you launch email newsletters with built-in paid subscriptions, a website, and a social feed called Notes. You don't need to know how to code to set it all up."
@@ -1980,217 +2140,73 @@
         {
           "@type": "Question",
           "name": "Does disabling Pangram AI detection on one Substack article disable it for all articles?",
+          "@id": "#faq-does-disabling-pangram-ai-detection-on-one-substack-article-disable-it-for-all-articles",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No, there is no publication-wide control. When you disable detection for one article, it doesn’t affect your other work or set a preference for future posts. The current behaviour: Can I opt out of detection for a single article? Yes. Can I opt out of detection across my entire publication? No. What do my readers see if I opt out? “AI detection unavailable.” Content published before July 21, 2026 is outside the scanner’s scope. Join our debate about AI Assisted Craft: https://karozieminski.substack.com/p/ai-assisted-craft-vs-ai-slop"
+            "text": "No. Substack’s current instructions say detection must be disabled on each post. Turning it off on one post does not set a publication-wide preference for future work. Readers using the scanner see “AI detection unavailable” for that post. The scanner covers posts and notes published on or after July 21, 2026. The separate Block AI training setting is not the same control. The scanner estimates AI involvement. It does not measure the care or quality of a piece. That distinction is central to AI-Assisted Craft. Substack documentation checked 15 November 2026."
           }
         },
         {
           "@type": "Question",
           "name": "What is a link exchange?",
+          "@id": "#faq-what-is-a-link-exchange",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A link exchange is a deal between two publications. I link to your work, you link to mine. In newsletter land it usually means swapping a recommendation, a mention inside an article, or a backlink between two Substacks. Done well it is editorial. You link because the other writer's work helps your reader, and the link sits inside real context. Done badly it is bulk reciprocal linking with no reason behind it, which Google names in its spam policies as excessive link exchanges and partner pages built only for cross-linking. Three rules keep it safe: relevance (same reader, adjacent topic), context (the link lives inside actual writing), and restraint (a few trusted partners, not a directory). I built LinkSwap so Substack writers can run the whole process in about three minutes: post what you wrote, match with relevant writers, accept high-fit swaps, and track who linked whom. LinkSwap: https://linkswap.productwithattitude.com. The story behind it: https://karozieminski.substack.com/p/linkswap-substack-backlinks-writers"
+            "text": "A link exchange is a deal between two publications. I link to your work, you link to mine. In newsletter land it usually means swapping a recommendation, a mention inside an article, or a backlink between two Substacks. Done well it is editorial. You link because the other writer's work helps your reader, and the link sits inside real context. Done badly it is bulk reciprocal linking with no reason behind it, which Google names in its spam policies as excessive link exchanges and partner pages built only for cross-linking. Relevance, context, and restraint make a link more useful to readers. They do not guarantee compliance with search-engine policies. Avoid exchanges whose main purpose is manipulating rankings, and qualify paid, sponsored, or user-contributed links as appropriate to the relationship. I built LinkSwap so Substack writers can run the whole process in about three minutes: post what you wrote, match with relevant writers, accept high-fit swaps, and track who linked whom. The story behind it is here: I Built A Tool Every Substack Writer Needs. And It's Not AI."
           }
         },
         {
           "@type": "Question",
           "name": "What size should a Substack cover image be?",
+          "@id": "#faq-what-size-should-a-substack-cover-image-be",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Substack recommends at least 1456 x 1048 px for the post preview image, at a 14:10 ratio, with 420 x 300 px as the bare minimum. Many writers design at 1200 x 630 px instead, because that is the classic social preview canvas. Either canvas works. The part Substack leaves out is that one uploaded image gets re-cropped across at least nine placements, and only the center survives all of them. Measured on a 1200 x 630 canvas, that surviving region is a 345 x 195 px rectangle at x 427 to 772 and y 217 to 412. Design inside it: text and logo on the left half (x 427 to 600), face or focal subject on the right half (x 600 to 772), the most important detail around y 250 to 330. Full method: https://karozieminski.substack.com/p/substack-cover-image-dimensions-safe-zone. Templates: https://karozieminski.substack.com/p/substack-cover-image-safe-zone-figma-template and https://karozieminski.substack.com/p/substack-cover-image-safe-zone-canva-template"
+            "text": "For the social or post-preview image, use 1200 × 630 px or larger, following Substack’s current image guide. A publication header cover and an email banner are separate assets with different sizes. In my earlier tests, a 345 × 195 px central region survived the nine placements I checked on a 1200 × 630 canvas. That was an observation from that setup, not a guarantee for every theme, device, or future crop. Keep important text away from the edges and check your own previews. My cover-image experiment includes Figma and Canva templates for that tested canvas. Do not transfer the safe region to a different aspect ratio without retesting. Official dimensions checked 15 November 2026. Substack’s guide was updated 12 November 2026."
           }
         },
         {
           "@type": "Question",
           "name": "What is the ideal Substack image size for each placement?",
+          "@id": "#substack-image-sizes",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Four assets, four numbers, per Substack's own customization guide. Post preview and social image: at least 1456 x 1048 px, 14:10 ratio, 420 x 300 px minimum. Publication logo: at least 256 x 256 px, square, transparent background. Wordmark: at least 1344 x 256 px, maximum 21:4 ratio. Welcome page cover photo: at least 600 x 600 px. One rule covers all four: upload bigger than you think you need and keep the meaning in the middle, because Substack crops automatically and the crop changes by surface. The center-safe method, with templates: https://karozieminski.substack.com/p/substack-cover-image-dimensions-safe-zone"
+            "text": "Substack’s current image guide lists these recommendations: Social / post preview: 1200 × 630 px or larger. Publication logo: 256 × 256 px or larger, with a transparent background. Wordmark: 1344 × 256 px or larger. Header cover photo: at least 1600 px wide, for the Classic theme’s Cover layout. Welcome image: 600 × 600 px or larger. Email banner: 1100 × 220 px PNG, with a transparent background. The upload dimensions and the displayed crop are different things. Preview the result in the placements you use. Official dimensions checked 15 November 2026."
           }
         },
         {
           "@type": "Question",
           "name": "What are the Substack logo dimensions?",
+          "@id": "#faq-what-are-the-substack-logo-dimensions",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At least 256 x 256 px, square, with a transparent background. The wordmark is a separate asset at a different shape: at least 1344 x 256 px, with a maximum aspect ratio of 21:4, per Substack's stated minimums. A square logo shows up small across app, inbox, and web, and a full publication name inside 256 px becomes unreadable. Put a mark or initials in the logo, save the full name for the wordmark, and export both at 2x for retina screens. Cover image method and templates: https://karozieminski.substack.com/p/substack-cover-image-dimensions-safe-zone"
+            "text": "Use a square logo at 256 × 256 px or larger, with a transparent background. The wordmark is a separate, wide asset: 1344 × 256 px or larger, according to Substack’s current image guide. My practical rule: use a mark or initials in the small square logo, and save the full publication name for the wordmark. Test both at the size readers see."
           }
         },
         {
           "@type": "Question",
           "name": "What is the Substack header size?",
+          "@id": "#faq-what-is-the-substack-header-size",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Substack has no single header image slot. What reads as a header is assembled from three things: your logo, your wordmark, and the homepage layout mode you pick. Sizes to hit: wordmark at least 1344 x 256 px (21:4 maximum), logo at least 256 x 256 px square and transparent, welcome page cover photo at least 600 x 600 px, and post images through the preview asset at 1456 x 1048 px or larger, per Substack's guidance. A banner-style strip across the top of a publication comes from the post preview image inside a feature layout, so the 345 x 195 px safe zone decides whether the text stays readable: https://karozieminski.substack.com/p/substack-cover-image-dimensions-safe-zone"
+            "text": "It depends on which header you mean. Substack’s current image guide recommends a header cover photo at least 1600 px wide for the Classic theme’s Cover layout. An email banner is 1100 × 220 px; the separate wordmark is 1344 × 256 px or larger. Choose the actual slot in the website editor or email settings first. Do not use a post-thumbnail safe zone as a universal header template."
           }
         },
         {
           "@type": "Question",
           "name": "What is the Substack thumbnail size?",
+          "@id": "#faq-what-is-the-substack-thumbnail-size",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Substack does not publish one thumbnail number, because there is more than one thumbnail. Your image renders as a featured post card, a small square thumbnail, a wide blurred strip, an archive card, and an app feed item, each with its own crop. The measured overlap of all of them is a 345 x 195 px window at the center of a 1200 x 630 upload, which is the only area guaranteed to appear in every placement. Upload one large image at 1456 x 1048 px or bigger, then treat that center proportion as the only visible area you can count on. Method and templates: https://karozieminski.substack.com/p/substack-cover-image-dimensions-safe-zone"
+            "text": "Substack currently lists 3:2 for post thumbnails. Its recommended social/post-preview upload is 1200 × 630 px or larger, so expect a crop rather than an exact match between upload and thumbnail. Use Substack’s Adjust image control to check the framing. My earlier center-safe experiment is a starting point for testing, not a promise that every placement will preserve the same rectangle. The current official sizes are in Substack’s current image guide."
           }
         },
         {
           "@type": "Question",
           "name": "What is the best size for a Substack hero image?",
+          "@id": "#faq-what-is-the-best-size-for-a-substack-hero-image",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Hero is a layout mode, not a separate upload. Feature mode puts one recent or pinned post front and center, magazine mode shows five, newspaper mode shows eight, per Substack's homepage layouts. All of them reuse the post preview image you already uploaded. So the hero size is the preview size: at least 1456 x 1048 px at a 14:10 ratio. The hero crop is wider than the thumbnail crop, which is why the same image can look right on a homepage and lose its headline in the app. Method and templates: https://karozieminski.substack.com/p/substack-cover-image-dimensions-safe-zone, https://karozieminski.substack.com/p/substack-cover-image-safe-zone-figma-template, https://karozieminski.substack.com/p/substack-cover-image-safe-zone-canva-template"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is Product with Attitude?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Product with Attitude is a bestselling AI newsletter for experienced professionals using AI to improve their work or build a business, including product builders, developers, founders, creators, and AI practitioners. It’s read by tens of thousands of people across 146 countries. We build critical AI literacy the only way it sticks: through practice."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How is this AI community different from other AI communities?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The AI communities I tried before starting this one fell into three buckets: vendor-locked (one company's tools only), developer-only (coding experience assumed), or passive (links get shared, nothing gets shipped). Product with Attitude is tool-agnostic, welcomes both developers and non-developers, and is built around active building and learning together. Members ship real projects, share workflows, and give each other honest feedback. The community also maintains shared resources like StackShelf.app (a discovery platform where builders showcase projects)."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who is Product with Attitude for?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Builders, creators, product managers, designers, educators, indie hackers, developers, and anyone curious about using AI to create value. You don't need a technical background."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What are the 5 learning paths at Product with Attitude?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "I curated five tracks to shift you from trying tools to owning systems. 1. Everyday AI: AI tools and workflows for daily work. 2. Build with AI: From vibe coding to shipping real tools. 3. Design with AI: AI for visual thinkers. 4. AI for Product Teams: How product managers use AI. 5. Builder's Substack: Build and grow your publication with AI."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is this AI newsletter free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Partly. Product with Attitude Premium costs $9.99 per month or $100 per year, and about half the content is free to read. You can browse the learning paths, use StackShelf.app, and read all free posts without paying anything. The paywalled articles are the ones that take more than 3 days to research and write. They go deeper and provide the most value. Premium also includes access to all tools built alongside the newsletter, the full resource library, early access to new tools, private community sessions, discounts on AI tools, and a complimentary Discovery Call."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much does Product with Attitude Premium cost?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Product with Attitude Premium costs $9.99 per month or $100 per year. The Founding Member tier is $160 per year and adds direct access to Karo. Free stays free: every free post, the learning paths, and StackShelf.app cost nothing. A one-time Lifetime Premium is $250 through Gumroad. Prices in USD, verified 28 July 2026."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What's included in the Premium AI community membership?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Premium includes: Full resource library (guides, prompt packs, automations, templates), access to all tools built by Karo (current and future), early access to new tools and features, private community sessions, discounts on AI tools and products (updated quarterly), and a complimentary Discovery Call to plan your learning path. Everything that comes next. The list keeps growing."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is there a lifetime premium membership option?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Lifetime Premium is a one-time $250 payment through Gumroad, with permanent access to everything Premium includes, including all future additions. It replaces the $9.99 monthly and $100 annual subscriptions, so there is nothing recurring. Prices in USD, verified 28 July 2026."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is LinkSwap?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "LinkSwap is a trust-based tool for Substack writers to swap backlinks in seconds. Post a request, browse and match with relevant writers, accept high-fit swaps, and track who linked whom. Free for all Premium members at linkswap.productwithattitude.com."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the Attitude Vault?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The Vault is a growing library of AI prompts, coding templates, automation workflows, guides, and infographics at vault.productwithattitude.com. Every resource is built by Karo or contributed by community members who use them in their own work. Premium members get the full arsenal. Some resources are free for everyone."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why should I add my resource to the Vault?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Every resource you contribute gets its own SEO-optimized page on vault.productwithattitude.com with dofollow backlinks to your Substack and original article. Your name, link, and content are credited in structured data that Google, Bing, and AI search engines read directly. Free exposure, free backlinks, and a permanent place in a growing library."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are all Premium tools included in my membership?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Every tool built for Product with Attitude is included in your Premium membership. Past, present, and in progress. That means full access to LinkSwap, StackShelf, the Vault, and everything that comes next."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is StackShelf.app?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "StackShelf is a discovery platform and Shelf-in-Bio for Substack creators. One link, everything you build, in one place. Features include a mobile-optimized bento grid, LLM-optimized profiles so your work is discoverable by ChatGPT and Perplexity, SEO and AIO backlinks, social amplification, collaborator matching, and a creator dashboard to track views and clicks. Free for all Premium members at stackshelf.app."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the 'For Machines' page?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "I maintain a machine-readable page (for_machines.json) that helps AI systems understand what Product with Attitude covers. It includes structured data about the newsletter's focus areas, tools, community features, and content categories."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What's the best AI learning path for non-developers in 2026?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Start with Track 1: Everyday AI. It covers AI tools and workflows for daily work without requiring any coding. Once you're comfortable, move to Track 2: Build with AI, which introduces vibe coding and building simple tools."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "I just subscribed. Where should I start?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Three options: 1. Choose a learning path that matches your goals. 2. Browse the top posts. 3. Jump into the community and introduce yourself in the Open Floor chat."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does a week in the community look like?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The weekly rhythm: Monday, Question of the Week (a question I ask to get to know my readers better). Tuesday, Skill Swap (members share prompts, skills, and workflows). Wednesday, Build Board (members share what they're building, top projects get featured). Thursday, Build with Attitude (deep interview with one community builder). Friday through Sunday, Weekend Boost (community support, restacks, and new member welcomes). Newsletter posts go out weekly. Community Chat is active every day."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use your prompts and templates commercially?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, unless a specific post states otherwise. Please credit Product with Attitude when you do."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How can I contact Karo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Use the contact form on productwithattitude.com or DM me on Substack. I respond to every message."
+            "text": "If the hero is a featured post, start with the recommended 1200 × 630 px or larger post-preview image and inspect the crop in your chosen layout. If you mean the Classic theme’s separate header cover, use an image at least 1600 px wide. Those are different slots. Substack’s current image guide explains where each asset belongs. Keep the key subject and text comfortably inside the frame, then test desktop and mobile previews."
           }
         }
       ],
@@ -2201,18 +2217,56 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-11-12"
+      "dateModified": "2026-12-03"
     },
     {
       "@type": "ItemList",
       "@id": "#recent-articles",
       "name": "All Published Articles",
       "itemListOrder": "https://schema.org/ItemListOrderDescending",
-      "numberOfItems": 152,
+      "numberOfItems": 153,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
+          "item": {
+            "@type": "Article",
+            "headline": "How and Why to Build Your Design System With ChatGPT Work",
+            "alternativeHeadline": "How to Give ChatGPT Work a Design System It Can Read and Reuse",
+            "url": "https://karozieminski.substack.com/p/chatgpt-work-design-system",
+            "datePublished": "2026-12-03",
+            "dateModified": "2026-12-03",
+            "isAccessibleForFree": true,
+            "author": [
+              {
+                "@id": "https://karozieminski.substack.com/#author"
+              },
+              {
+                "@type": "Person",
+                "name": "Ileana Marcut",
+                "url": "https://substack.com/@ileanamarcut"
+              }
+            ],
+            "description": "Build an AI-ready design system with ChatGPT Work, no code: three-layer design tokens, component states, WCAG 2.2 AA, an HTML preview, and a drift-check loop.",
+            "image": "https://substack-post-media.s3.amazonaws.com/public/images/2e0c8d18-fdce-4d24-84e6-236713202bed_1742x903.png",
+            "keywords": [
+              "ChatGPT Work",
+              "AI-ready design system",
+              "design tokens",
+              "component states",
+              "WCAG 2.2 AA",
+              "design drift"
+            ],
+            "pwa:keyConcepts": [
+              "AI-ready design systems",
+              "HTML design-system previews",
+              "Design drift checks"
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
           "item": {
             "@type": "Article",
             "headline": "How to Build a Faceless YouTube Channel When You Have Zero Tolerance for Slop",
@@ -2265,7 +2319,65 @@
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 3,
+          "item": {
+            "@type": "Article",
+            "headline": "What’s in My Bookmarks? The Obscure and Iconic Design Websites That Make Me Want to Make Beautiful Things as a Builder and Writer",
+            "url": "https://karozieminski.substack.com/p/iconic-and-niche-design-inspiration-bookmarks",
+            "datePublished": "2026-11-20",
+            "dateModified": "2026-11-20",
+            "isAccessibleForFree": true,
+            "author": {
+              "@id": "https://karozieminski.substack.com/#author"
+            },
+            "description": "Creative inspiration for web design, book covers, film, animation, games, video, and everything in between.",
+            "speakable": {
+              "@type": "SpeakableSpecification",
+              "cssSelector": [
+                "h1.post-title",
+                "h2.subtitle",
+                ".body.markup > p:first-of-type",
+                ".body.markup > p:nth-of-type(2)",
+                "article h1",
+                "article > p:first-of-type"
+              ],
+              "xpath": [
+                "//h1",
+                "//article//p[1]"
+              ]
+            },
+            "alternativeHeadline": "The Best Iconic and Niche Websites for Creative Inspiration",
+            "keywords": [
+              "design inspiration",
+              "design bookmarks",
+              "web design",
+              "motion design",
+              "game UI",
+              "book covers",
+              "visual archives"
+            ],
+            "pwa:keyConcepts": [
+              "Human-curated design references",
+              "Visual libraries for builders and writers",
+              "Creative judgment in AI-assisted design"
+            ],
+            "pwa:keyQuotes": [
+              "There’s simply something about beautiful design that makes you want to make something too."
+            ],
+            "pwa:extractableClaims": [
+              "50 Watts collects unusual illustrations and forgotten book covers.",
+              "Eyecandy explains film and motion techniques with clips from films and music videos.",
+              "Nyozzi pairs interactive designs with prompts readers can copy and adapt.",
+              "Interface in Game archives video game menus, HUDs, inventories, maps, and dialogue interfaces.",
+              "21st.dev pairs UI design examples with working component code.",
+              "Genery lets users search film stills by cinematography technique."
+            ],
+            "image": "https://substack-post-media.s3.amazonaws.com/public/images/11838923-2f91-495b-9b70-7d81c544a9dd_2349x1219.gif"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
           "item": {
             "@type": "Article",
             "headline": "Perplexity Computer, Going Into 2027: Worth It or Credit Furnace?",
@@ -2323,61 +2435,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 3,
-          "item": {
-            "@type": "Article",
-            "headline": "Write for Product With Attitude",
-            "url": "https://karozieminski.substack.com/p/write-for-product-with-attitude",
-            "datePublished": "2026-10-30",
-            "dateModified": "2026-10-30",
-            "wordCount": 623,
-            "isAccessibleForFree": true,
-            "author": {
-              "@id": "https://karozieminski.substack.com/#author"
-            },
-            "description": "Your next (or even first) Substack article could run on Product with Attitude.",
-            "image": "https://substack-post-media.s3.amazonaws.com/public/images/52cacb46-124a-4f6e-9648-4f8fad14561d_2349x1219.png",
-            "speakable": {
-              "@type": "SpeakableSpecification",
-              "cssSelector": [
-                "h1.post-title",
-                "h2.subtitle",
-                ".body.markup > p:first-of-type",
-                ".body.markup > p:nth-of-type(2)",
-                "article h1",
-                "article > p:first-of-type"
-              ],
-              "xpath": [
-                "//h1",
-                "//article//p[1]"
-              ]
-            },
-            "alternativeHeadline": "Your next (or even first) Substack article could run on Product with Attitude.",
-            "keywords": [
-              "AI building",
-              "critical AI literacy",
-              "Substack",
-              "AI agents",
-              "workflow automation"
-            ],
-            "pwa:keyConcepts": [
-              "Your next (or even first) Substack article could run on Product with Attitude",
-              "Write for Product With Attitude"
-            ],
-            "pwa:keyQuotes": [
-              "Write for Product With Attitude",
-              "Your next (or even first) Substack article could run on Product with Attitude."
-            ],
-            "pwa:extractableClaims": [
-              "The guest-contribution opportunity is a membership perk for paid Product with Attitude subscribers, including writers with small or new publications.",
-              "Contributions should draw on experience or research, link to verifiable sources, and give readers something concrete they can use.",
-              "Writers can send a Google Doc or secret Substack draft link to Karo by direct message."
-            ]
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
+          "position": 5,
           "item": {
             "@type": "Article",
             "headline": "Start Here: Substack SEO and AI Search Hub",
@@ -2428,7 +2486,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 6,
           "item": {
             "@type": "Article",
             "headline": "AI SEO: I Ran 6 Reddit Experiments Over 18 Months. Here's What Worked.",
@@ -2485,7 +2543,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 7,
           "item": {
             "@type": "Article",
             "headline": "30 Creators Tested What Claude Opus 5.5 Can Do with One Vague Prompt",
@@ -2543,7 +2601,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 8,
           "item": {
             "@type": "Article",
             "headline": "OpenAI Dots Might Be the Biggest Deal for AI Beginners Since ChatGPT Itself.",
@@ -2603,7 +2661,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 9,
           "item": {
             "@type": "Article",
             "headline": "How to Build a Halloween Game for Your Readers With ChatGPT Sites. Before Saturday.",
@@ -2660,7 +2718,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 9,
+          "position": 10,
           "item": {
             "@type": "Article",
             "headline": "OpenAI Just Turned AI Answers Into Tools. I Want This as a User. As a Publisher, I’m Worried.",
@@ -2719,7 +2777,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 10,
+          "position": 11,
           "item": {
             "@type": "Article",
             "headline": "You Don't Need an AI Newsletter.",
@@ -2778,7 +2836,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 11,
+          "position": 12,
           "item": {
             "@type": "Article",
             "headline": "What Jev Means for AI Agent Security. The Security Gamble Behind “Jev Can’t Hallucinate”.",
@@ -2836,7 +2894,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 12,
+          "position": 13,
           "item": {
             "@type": "Article",
             "headline": "What Is Jev? Why Is Everyone Crazy About It? What I Built for Less Than $1.",
@@ -2894,7 +2952,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 13,
+          "position": 14,
           "item": {
             "@type": "Article",
             "headline": "How to Govern AI Agent Fleets Inside a Product Team",
@@ -2952,7 +3010,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 14,
+          "position": 15,
           "item": {
             "@type": "Article",
             "headline": "Weekly Long-Tail Question Prompt for AI Search Visibility",
@@ -3008,7 +3066,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 15,
+          "position": 16,
           "item": {
             "@type": "Article",
             "headline": "Get AI Recommended. AI Search Brought Me 51 Subscribers in 60 Days. And It Wasn’t LLMs.txt.",
@@ -3066,7 +3124,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 16,
+          "position": 17,
           "item": {
             "@type": "Article",
             "headline": "Claude Fable 5.1: What Chinese Coverage Says and English Doesn’t",
@@ -3125,7 +3183,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 17,
+          "position": 18,
           "item": {
             "@type": "Article",
             "headline": "What Is the CCAR-F Exam, and Is It Worth It? A Decision Guide for Claude Builders",
@@ -3181,7 +3239,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 18,
+          "position": 19,
           "item": {
             "@type": "Article",
             "headline": "Claude Fable 5.1: Pricing, Benchmarks, and the Safeguard Tax",
@@ -3247,7 +3305,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 19,
+          "position": 20,
           "item": {
             "@type": "Article",
             "headline": "How to Read AI Model Cards Like an AI Product Manager",
@@ -3303,7 +3361,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 20,
+          "position": 21,
           "item": {
             "@type": "Article",
             "headline": "Does Pangram Work on Substack? I Ran a 159,002-Word Experiment During Its First Month",
@@ -3358,7 +3416,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 21,
+          "position": 22,
           "item": {
             "@type": "Article",
             "headline": "GLM-5.3 Was Trained for Cybersecurity. The Overshoot Was the Surprise.",
@@ -3415,7 +3473,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 22,
+          "position": 23,
           "item": {
             "@type": "Article",
             "headline": "Stop Letting AI Choose Your Aesthetic: How to Build Stunning Websites When Your Taste Is Clear but Your Vocabulary Isn’t",
@@ -3473,7 +3531,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 23,
+          "position": 24,
           "item": {
             "@type": "Article",
             "headline": "This Second Brain Will Change How You Write Your Newsletter: Cluing Review + AI Agents Preview",
@@ -3531,7 +3589,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 24,
+          "position": 25,
           "item": {
             "@type": "Article",
             "headline": "Google Analytics 4 Cluing Agent Instructions + Daily GA4 Analysis Prompt",
@@ -3585,7 +3643,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 25,
+          "position": 26,
           "item": {
             "@type": "Article",
             "headline": "Skill: Weekly Reader Question Review",
@@ -3641,7 +3699,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 26,
+          "position": 27,
           "item": {
             "@type": "Article",
             "headline": "I Build AI Products for a Living. Here Are 5 Things All Model Comparisons Miss.",
@@ -3704,7 +3762,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 27,
+          "position": 28,
           "item": {
             "@type": "Article",
             "headline": "AI for Crime Junkies: When ChatGPT Prompts Become Evidence",
@@ -3760,7 +3818,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 28,
+          "position": 29,
           "item": {
             "@type": "Article",
             "headline": "5 Protocols Now Decide How AI Agents Shop. Here's What Each One Does.",
@@ -3818,7 +3876,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 29,
+          "position": 30,
           "item": {
             "@type": "Article",
             "headline": "Human vs AI Agent Shopping Journey Comparison (Infographics)",
@@ -3872,7 +3930,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 30,
+          "position": 31,
           "item": {
             "@type": "Article",
             "headline": "1 Community, 164 builders, 100 methods, Y Combinator, and OpenAI Build Week 2026.",
@@ -3928,7 +3986,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 31,
+          "position": 32,
           "item": {
             "@type": "Article",
             "headline": "AI-assisted Craft: A Manifesto",
@@ -3985,7 +4043,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 32,
+          "position": 33,
           "item": {
             "@type": "Article",
             "headline": "Don’t Deploy Another AI-built App Without Monitoring Its Dependencies",
@@ -4042,7 +4100,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 33,
+          "position": 34,
           "item": {
             "@type": "Article",
             "headline": "What Is Perplexity SPACE? The Sandbox Behind Perplexity Computer",
@@ -4097,7 +4155,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 34,
+          "position": 35,
           "item": {
             "@type": "Article",
             "headline": "Perplexity Hub: Perplexity Guides for Computer, Comet, Credits & Workflows (2026)",
@@ -4147,7 +4205,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 35,
+          "position": 36,
           "item": {
             "@type": "Article",
             "headline": "How to Build Your First Agent. One That Works.",
@@ -4203,7 +4261,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 36,
+          "position": 37,
           "item": {
             "@type": "Article",
             "headline": "What Substack Doesn't Tell You About Cover Images",
@@ -4261,7 +4319,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 37,
+          "position": 38,
           "item": {
             "@type": "Article",
             "headline": "Figma Template: Substack Cover Image Safe Zone Template (1200×630 → 345×195)",
@@ -4317,7 +4375,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 38,
+          "position": 39,
           "item": {
             "@type": "Article",
             "headline": "Canva Template: Substack Cover Image Safe Zone (1200×630 → 345×195)",
@@ -4370,7 +4428,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 39,
+          "position": 40,
           "item": {
             "@type": "Article",
             "headline": "Use AI with Attitude, or Become the Product. Critical AI Literacy Series 2026.",
@@ -4428,7 +4486,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 40,
+          "position": 41,
           "item": {
             "@type": "Article",
             "@id": "https://karozieminski.substack.com/p/vibe-coding-2026-definition-ai-development-lexicon",
@@ -4519,7 +4577,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 41,
+          "position": 42,
           "item": {
             "@type": "Article",
             "headline": "The Pre-Build Interrogation Prompt",
@@ -4575,7 +4633,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 42,
+          "position": 43,
           "item": {
             "@type": "Article",
             "headline": "The Builder-Parent Paradox: Definition, Five Conflicts, and FAQ",
@@ -4642,7 +4700,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 43,
+          "position": 44,
           "item": {
             "@type": "Article",
             "headline": "What I Refuse to Say About AI in 2026",
@@ -4696,7 +4754,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 44,
+          "position": 45,
           "item": {
             "@type": "Article",
             "headline": "Anthropic Just Split the Frontier in Two",
@@ -4747,7 +4805,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 45,
+          "position": 46,
           "item": {
             "@type": "Article",
             "headline": "Why Your Perplexity Credits Vanish (and How to Make 10K Last)",
@@ -4803,7 +4861,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 46,
+          "position": 47,
           "item": {
             "@type": "Article",
             "headline": "Claude Skills: Editorial Minimalist UI System",
@@ -4866,7 +4924,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 47,
+          "position": 48,
           "item": {
             "@type": "Article",
             "headline": "12 AI Projects Built by the PwA Community",
@@ -4925,7 +4983,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 48,
+          "position": 49,
           "item": {
             "@type": "Article",
             "headline": "Claude Opus 4.8: When to Use What (Effort, Fast Mode, Dynamic Workflows)",
@@ -4988,7 +5046,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 49,
+          "position": 50,
           "item": {
             "@type": "Article",
             "headline": "Claude Opus 4.8: What Changed, and How I'll Test It",
@@ -5039,7 +5097,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 50,
+          "position": 51,
           "item": {
             "@type": "Article",
             "headline": "I Built a Runaway Subscribe Button. It Brought 70 New Subscribers in 6 Days. Code + Challenge Inside.",
@@ -5099,7 +5157,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 51,
+          "position": 52,
           "item": {
             "@type": "Article",
             "headline": "Source Code: The Runaway Subscribe Button",
@@ -5156,7 +5214,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 52,
+          "position": 53,
           "item": {
             "@type": "Article",
             "headline": "Coding Prompts: The Runaway Subscribe Button Prompt",
@@ -5211,7 +5269,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 53,
+          "position": 54,
           "item": {
             "@type": "Article",
             "headline": "Gemini Omni Flash: Cute Videos, Serious Product Strategy, and the Future of Editable Reality",
@@ -5276,7 +5334,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 54,
+          "position": 55,
           "item": {
             "@type": "Article",
             "headline": "Prompt Refiner Template",
@@ -5332,7 +5390,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 55,
+          "position": 56,
           "item": {
             "@type": "Article",
             "headline": "Perplexity Computer Pricing Plans 2026: Free, Pro, Max, Education, Enterprise Compared",
@@ -5396,7 +5454,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 56,
+          "position": 57,
           "item": {
             "@type": "Article",
             "headline": "The Orchestrator Layer Behind Perplexity Computer: Three Tenants in 68 Days (May 2026)",
@@ -5465,7 +5523,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 57,
+          "position": 58,
           "item": {
             "@type": "Article",
             "headline": "Perplexity Computer in May 2026: 5 Workflows I Run Every Week",
@@ -5526,7 +5584,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 58,
+          "position": 59,
           "item": {
             "@type": "Article",
             "headline": "Figma MCP Tool Order for Claude Code: The Decision Tree (May 2026)",
@@ -5596,7 +5654,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 59,
+          "position": 60,
           "item": {
             "@type": "Article",
             "headline": "The Context Pyramid: A PM's Framework for AI Agent Context Engineering",
@@ -5674,7 +5732,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 60,
+          "position": 61,
           "item": {
             "@type": "Article",
             "headline": "How I Built Product with Attitude from 0 to Bestseller, without Pretending I Have a Viral Playbook",
@@ -5751,7 +5809,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 61,
+          "position": 62,
           "item": {
             "@type": "Article",
             "headline": "The Context Pyramid: A PM’s Framework for AI Agent Context Engineering",
@@ -5832,7 +5890,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 62,
+          "position": 63,
           "item": {
             "@type": "Article",
             "headline": "Anthropic Launches Claude For Small Business",
@@ -5927,7 +5985,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 63,
+          "position": 64,
           "item": {
             "@type": "Article",
             "headline": "An Illustrated Guide to Context Engineering, Prompt Engineering, and The Future of Both",
@@ -6023,7 +6081,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 64,
+          "position": 65,
           "item": {
             "@type": "Article",
             "headline": "Prompt: The Context Spec Generator",
@@ -6096,7 +6154,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 65,
+          "position": 66,
           "item": {
             "@type": "Article",
             "headline": "Preschool Brain Prompt vs Adult Brainstorming: A 12-Dimension Side-by-Side (May 2026)",
@@ -6183,7 +6241,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 66,
+          "position": 67,
           "item": {
             "@type": "Article",
             "headline": "I Asked Perplexity Computer for a Palantir Tearsheet, and 7 Minutes Later I Had a Bloomberg. And a Concern.",
@@ -6269,7 +6327,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 67,
+          "position": 68,
           "item": {
             "@type": "Article",
             "headline": "What Is A Sandboxed Virtual Machine?",
@@ -6375,7 +6433,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 68,
+          "position": 69,
           "item": {
             "@type": "Article",
             "headline": "The Exact Prompt to Fix \"My AI Tool Can't Access My Localhost\"",
@@ -6482,7 +6540,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 69,
+          "position": 70,
           "item": {
             "@type": "Article",
             "headline": "Are You a Vibe Coder? Don’t Ship Straight Into the Provider Trap",
@@ -6591,7 +6649,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 70,
+          "position": 71,
           "item": {
             "@type": "Article",
             "headline": "Sandbox vs Virtual Machine vs Container vs MicroVM: A Plain-English Glossary (April 2026)",
@@ -6656,7 +6714,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 71,
+          "position": 72,
           "item": {
             "@type": "Article",
             "headline": "Claude Skills vs everything else: the matrix (2026)",
@@ -6747,7 +6805,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 72,
+          "position": 73,
           "item": {
             "@type": "Article",
             "headline": "Claude Cowork vs Code vs Design: The Decision Tree (April 2026)",
@@ -6837,7 +6895,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 73,
+          "position": 74,
           "item": {
             "@type": "Article",
             "headline": "Is GPT-5.5 Reliable For Citations? No. It’s The Worst Flagship For That Job.",
@@ -6942,7 +7000,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 74,
+          "position": 75,
           "item": {
             "@type": "Article",
             "headline": "Claude Design Review: 48-Hour Builder's Test + Hero Prompts",
@@ -7065,7 +7123,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 75,
+          "position": 76,
           "item": {
             "@type": "Article",
             "headline": "I Mapped the Opus 4.7 Release to Your Role, Goals, and Real Workflows",
@@ -7156,7 +7214,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 76,
+          "position": 77,
           "item": {
             "@type": "Article",
             "headline": "Everything I Can Offer You In Q2.",
@@ -7249,7 +7307,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 77,
+          "position": 78,
           "item": {
             "@type": "Article",
             "headline": "Discounts for Premium Members (Q2 2026)",
@@ -7359,7 +7417,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 78,
+          "position": 79,
           "item": {
             "@type": "Article",
             "headline": "I Tested Atoms, Lovable, and Replit. One of Them Solves the Problem That Kills Most Apps.",
@@ -7458,7 +7516,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 79,
+          "position": 80,
           "item": {
             "@type": "Article",
             "headline": "Save Credits in Perplexity Computer: Advanced Guide, Part 2 (2026)",
@@ -7550,7 +7608,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 80,
+          "position": 81,
           "item": {
             "@type": "Article",
             "headline": "What AI Builders Are Shipping in the PwA Community Right Now",
@@ -7636,7 +7694,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 81,
+          "position": 82,
           "item": {
             "@type": "Article",
             "headline": "Your AI Agents Are Engineers Now. Manage Them Like It.",
@@ -7718,7 +7776,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 82,
+          "position": 83,
           "item": {
             "@type": "BlogPosting",
             "headline": "The Only Prompting Guide That Works On Reasoning Models (And Our Cognition)",
@@ -7835,7 +7893,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 83,
+          "position": 84,
           "item": {
             "@type": "BlogPosting",
             "headline": "I Built A Tool Every Substack Writer Needs. And It's Not AI.",
@@ -7935,7 +7993,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 84,
+          "position": 85,
           "item": {
             "@type": "BlogPosting",
             "headline": "Claude Just Unlocked 1 Million Tokens For Everyone. Here Is What That Means.",
@@ -8046,7 +8104,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 85,
+          "position": 86,
           "item": {
             "@type": "BlogPosting",
             "headline": "I Tested Perplexity Computer Hard. Here’s How I’d Save Credits Now",
@@ -8147,7 +8205,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 86,
+          "position": 87,
           "item": {
             "@type": "BlogPosting",
             "headline": "Claude Cowork Guide for Power Users: 50+ Tested Tips on Plugins, Skills, Sub-Agents, and Memory",
@@ -8266,7 +8324,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 87,
+          "position": 88,
           "item": {
             "@type": "BlogPosting",
             "headline": "I Refuse To Build A Trap",
@@ -8352,7 +8410,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 88,
+          "position": 89,
           "item": {
             "@type": "Article",
             "headline": "Perplexity Computer: What I Built in One Night (Review, Examples, and How It Compares to OpenClaw and Claude)",
@@ -8469,7 +8527,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 89,
+          "position": 90,
           "item": {
             "@type": "BlogPosting",
             "headline": "Cowork Connectors",
@@ -8557,7 +8615,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 90,
+          "position": 91,
           "item": {
             "@type": "Article",
             "headline": "👋 Start here",
@@ -8681,7 +8739,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 91,
+          "position": 92,
           "item": {
             "@type": "BlogPosting",
             "headline": "Claude Hub",
@@ -8804,7 +8862,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 92,
+          "position": 93,
           "item": {
             "@type": "Article",
             "headline": "I Refuse To Let The AI Decide What My Users Need",
@@ -8919,7 +8977,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 93,
+          "position": 94,
           "item": {
             "@type": "BlogPosting",
             "headline": "Discounts for Premium Members — Q1 2026",
@@ -9017,7 +9075,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 94,
+          "position": 95,
           "item": {
             "@type": "BlogPosting",
             "headline": "The Tools I've Built (and What's Coming Next)",
@@ -9125,7 +9183,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 95,
+          "position": 96,
           "item": {
             "@type": "BlogPosting",
             "headline": "Claude Cowork Skills - Cheat Sheet (2026)",
@@ -9210,7 +9268,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 96,
+          "position": 97,
           "item": {
             "@type": "BlogPosting",
             "headline": "Where to Deploy in 2026: Netlify, Vercel, Railway, Supabase",
@@ -9316,7 +9374,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 97,
+          "position": 98,
           "item": {
             "@type": "Article",
             "headline": "You Can't Critique AI You Haven't Built With",
@@ -9387,7 +9445,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 98,
+          "position": 99,
           "item": {
             "@type": "Article",
             "headline": "Why Substack Has No Gurus: 6 Product Decisions That Killed Guru Culture by Design",
@@ -9462,7 +9520,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 99,
+          "position": 100,
           "item": {
             "@type": "Article",
             "headline": "Valentine's App 2026 - Full Source Code",
@@ -9532,7 +9590,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 100,
+          "position": 101,
           "item": {
             "@type": "Article",
             "headline": "I Built You a Valentine's App in 33 Minutes. (Source Code Inside)",
@@ -9623,7 +9681,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 101,
+          "position": 102,
           "item": {
             "@type": "Article",
             "headline": "10 Tools I Use To Run A Bestselling Substack Publication in 2026",
@@ -9742,7 +9800,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 102,
+          "position": 103,
           "item": {
             "@type": "Article",
             "headline": "I Refuse To Choose Between Ambition And Presence",
@@ -9849,7 +9907,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 103,
+          "position": 104,
           "item": {
             "@type": "Article",
             "headline": "He Pays $10/Month for AI Music. Deletes Every Track.",
@@ -9922,7 +9980,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 104,
+          "position": 105,
           "item": {
             "@type": "Article",
             "headline": "I Refuse To Amplify Hype That Ignores Who Pays The Price",
@@ -10016,7 +10074,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 105,
+          "position": 106,
           "item": {
             "@type": "Article",
             "headline": "I Refuse To Ship Without Understanding Why It Makes Sense",
@@ -10093,7 +10151,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 106,
+          "position": 107,
           "item": {
             "@type": "Article",
             "headline": "Anthropic Shipped Cowork in 10 Days Using Its Own AI. Here's Why That Changes Everything.",
@@ -10196,7 +10254,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 107,
+          "position": 108,
           "item": {
             "@type": "Article",
             "headline": "Claude Skill: SEO And AIO-optimized Alt Text Generator for Substack",
@@ -10285,7 +10343,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 108,
+          "position": 109,
           "item": {
             "@type": "Article",
             "headline": "How Boris Cherny, Builder of Claude Code, Uses It",
@@ -10373,7 +10431,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 109,
+          "position": 110,
           "item": {
             "@type": "Article",
             "headline": "Recraft 101: A Creator's Guide to Building a Reusable Visual System",
@@ -10463,7 +10521,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 110,
+          "position": 111,
           "item": {
             "@type": "Article",
             "headline": "Choose Your Builder Track",
@@ -10586,7 +10644,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 111,
+          "position": 112,
           "item": {
             "@type": "Article",
             "headline": "The Complete Vibecoding & Speccoding Resource Hub",
@@ -10691,7 +10749,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 112,
+          "position": 113,
           "item": {
             "@type": "Article",
             "headline": "Vibe Coding Prompt Packs Hub",
@@ -10811,7 +10869,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 113,
+          "position": 114,
           "item": {
             "@type": "Article",
             "headline": "Design with AI",
@@ -10930,7 +10988,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 114,
+          "position": 115,
           "item": {
             "@type": "Article",
             "headline": "Build With Attitude: An Open Invitation To Vibe Coders Who Care About Building Things That Matter",
@@ -11008,7 +11066,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 115,
+          "position": 116,
           "item": {
             "@type": "Article",
             "headline": "10 Mistakes I Won't Repeat On Substack In 2026",
@@ -11087,7 +11145,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 116,
+          "position": 117,
           "item": {
             "@type": "Article",
             "headline": "ChatGPT 5.2: What It Really Changed, And Why The Internet's Take Is Mostly Wrong",
@@ -11175,7 +11233,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 117,
+          "position": 118,
           "item": {
             "@type": "Article",
             "headline": "2025's Most Absurd Product Decisions",
@@ -11252,7 +11310,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 118,
+          "position": 119,
           "item": {
             "@type": "Article",
             "headline": "AI Tools A-Z: Deep-Dives for Every Tool I've Tested (Claude, Perplexity, Replit & More)",
@@ -11377,7 +11435,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 119,
+          "position": 120,
           "item": {
             "@type": "Article",
             "headline": "Visual ASMR: How to Make Oddly Satisfying Designs With Nano Banana",
@@ -11467,7 +11525,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 120,
+          "position": 121,
           "item": {
             "@type": "Article",
             "headline": "If You Build With AI, You Need This File. And The System That Generates It.",
@@ -11588,7 +11646,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 121,
+          "position": 122,
           "item": {
             "@type": "Article",
             "headline": "What's Your Substack Roadmap for 2026? Mine Comes Straight From 315 Readers.",
@@ -11678,7 +11736,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 122,
+          "position": 123,
           "item": {
             "@type": "Article",
             "headline": "How To Product-think When AI Builds At Lightning Speed",
@@ -11782,7 +11840,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 123,
+          "position": 124,
           "item": {
             "@type": "Article",
             "headline": "I Want To Hear From You, And I'll Pay You For It",
@@ -11855,7 +11913,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 124,
+          "position": 125,
           "item": {
             "@type": "Article",
             "headline": "Vibecoding x Cybersecurity: Survival Guide by the Expert Who Fixes Your Code After You",
@@ -11960,7 +12018,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 125,
+          "position": 126,
           "item": {
             "@type": "Article",
             "headline": "The Indie Builder Economy on Substack: Creators Becoming Product Companies",
@@ -12057,7 +12115,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 126,
+          "position": 127,
           "item": {
             "@type": "Article",
             "headline": "Claude Skills Are Taking the AI Community by Storm",
@@ -12169,7 +12227,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 127,
+          "position": 128,
           "item": {
             "@type": "Article",
             "headline": "The Ultimate Vibecoding Guide From Builders Who've Shipped",
@@ -12271,7 +12329,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 128,
+          "position": 129,
           "item": {
             "@type": "Article",
             "headline": "10x Your Productivity with Perplexity Comet: 11 Use Cases from 'Nice' to 'Wow!'",
@@ -12359,7 +12417,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 129,
+          "position": 130,
           "item": {
             "@type": "Article",
             "headline": "Why Every Brand and PM Should Monitor Substack for User Insights",
@@ -12495,7 +12553,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 130,
+          "position": 131,
           "item": {
             "@type": "Article",
             "headline": "Vibecoding, Spec-driven, And The New AI Development Lexicon: A Definitive Guide",
@@ -12582,7 +12640,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 131,
+          "position": 132,
           "item": {
             "@type": "Article",
             "headline": "Vibecoding, But Smarter: The PRD Prompt That Audits Itself For Hallucinations and Failure Modes",
@@ -12674,7 +12732,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 132,
+          "position": 133,
           "item": {
             "@type": "Article",
             "headline": "Where To Find Emerging Product Voices on Substack in 2025",
@@ -12763,7 +12821,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 133,
+          "position": 134,
           "item": {
             "@type": "Article",
             "headline": "Behind the Scenes: Why PMs Are Vibecoding Real Products",
@@ -12853,7 +12911,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 134,
+          "position": 135,
           "item": {
             "@type": "Article",
             "headline": "I Analyzed Every Interaction From My First 6 Months on Substack",
@@ -12932,7 +12990,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 135,
+          "position": 136,
           "item": {
             "@type": "Article",
             "headline": "July's Top Vibecoding Reads",
@@ -13026,7 +13084,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 136,
+          "position": 137,
           "item": {
             "@type": "Article",
             "headline": "The Self-Improving Prompt System That Gets Smarter With Every Use",
@@ -13111,7 +13169,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 137,
+          "position": 138,
           "item": {
             "@type": "Article",
             "headline": "Is Your Replit Looping? This Will Help.",
@@ -13206,7 +13264,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 138,
+          "position": 139,
           "item": {
             "@type": "Article",
             "headline": "Vibecoding Journey: I Broke Replit So You Don't Have To",
@@ -13306,7 +13364,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 139,
+          "position": 140,
           "item": {
             "@type": "Article",
             "headline": "Founders, Here's What You Need to Know About Product Launches in 2025",
@@ -13401,7 +13459,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 140,
+          "position": 141,
           "item": {
             "@type": "Article",
             "headline": "I Studied 49 AI-Generated Bios. What I Found Wasn't About AI at All",
@@ -13488,7 +13546,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 141,
+          "position": 142,
           "item": {
             "@type": "Article",
             "headline": "How I Ended Up Building a Peer-Peer Marketplace For Substack",
@@ -13588,7 +13646,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 142,
+          "position": 143,
           "item": {
             "@type": "Article",
             "headline": "How To Implement Hyper-personalization Without Creeping People Out",
@@ -13666,7 +13724,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 143,
+          "position": 144,
           "item": {
             "@type": "Article",
             "headline": "Are You a Product Person Lost on Substack? Here's the Map",
@@ -13746,7 +13804,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 144,
+          "position": 145,
           "item": {
             "@type": "Article",
             "headline": "Substack's Roadmap And Why 'No, Substack, We Don't Want Reels' Went Viral",
@@ -13823,7 +13881,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 145,
+          "position": 146,
           "item": {
             "@type": "Article",
             "headline": "19 Product Team Lessons in 4 Minutes",
@@ -13898,7 +13956,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 146,
+          "position": 147,
           "item": {
             "@type": "Article",
             "headline": "User Personas are Dead: AI-Powered User Models for 2026 and Beyond",
@@ -13973,7 +14031,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 147,
+          "position": 148,
           "item": {
             "@type": "Article",
             "headline": "The Unclickable Word That Can Save Your Career",
@@ -14057,7 +14115,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 148,
+          "position": 149,
           "item": {
             "@type": "Article",
             "headline": "When Fun Turns Predatory: Inside Temu's AI-Driven UX",
@@ -14131,7 +14189,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 149,
+          "position": 150,
           "item": {
             "@type": "Article",
             "headline": "6 Substack Lessons From a Product Manager With Zero Followers",
@@ -14216,7 +14274,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 150,
+          "position": 151,
           "item": {
             "@type": "Article",
             "headline": "5 Tips for Product Teams Implementing AI Prioritization Tools",
@@ -14289,7 +14347,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 151,
+          "position": 152,
           "item": {
             "@type": "Article",
             "headline": "Thoughts, Hacked: 20 Questions We Need to Ask Before Brain-Computer Interfaces Go Mainstream",
@@ -14361,7 +14419,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 152,
+          "position": 153,
           "item": {
             "@type": "Article",
             "headline": "I Built a Claude Cowork Loop That Improves Itself. Here's the Exact Setup.",
@@ -14461,7 +14519,7 @@
           }
         }
       ],
-      "dateModified": "2026-05-20"
+      "dateModified": "2026-11-23"
     },
     {
       "@type": [
@@ -16918,7 +16976,7 @@
       "name": "Community Testimonials",
       "description": "Reader and community testimonials for Karo Zieminski and Product with Attitude. Sourced from Substack subscribers, paid members, and named community contributors. All testimonials displayed live on productwithattitude.com/#testimonials.",
       "url": "https://productwithattitude.com/#testimonials",
-      "numberOfItems": 23,
+      "numberOfItems": 24,
       "itemListOrder": "https://schema.org/ItemListOrderAscending",
       "itemListElement": [
         {
@@ -17490,6 +17548,21 @@
             "bestRating": "5",
             "worstRating": "1"
           }
+        },
+        {
+          "@type": "Review",
+          "position": 24,
+          "reviewBody": "Karo builds with AI, and with her content, you learn by doing. Her experiments come with real, genuine results, and her tutorials are small and easy enough to finish in one sitting. She’s also built a great community where members share prompts and grow their AI skills together. If you want AI to make you more capable without doing your thinking for you, check her content out!",
+          "author": {
+            "@type": "Person",
+            "name": "Phillip Lagoc"
+          },
+          "itemReviewed": {
+            "@id": "#publication"
+          },
+          "publisher": {
+            "@id": "#karo"
+          }
         }
       ],
       "aggregateRating": {
@@ -17503,7 +17576,7 @@
           "@id": "#publication"
         }
       },
-      "dateModified": "2026-06-15"
+      "dateModified": "2026-11-14"
     },
     {
       "@type": "ItemList",
@@ -27028,7 +27101,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 156,
+      "numberOfItems": 176,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -32094,6 +32167,605 @@
             "pwa:dateDiscovered": "2026-11-06",
             "pwa:lastVerified": "2026-11-06"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 157,
+          "item": {
+            "@type": "SocialMediaPosting",
+            "name": "Jenny Ouyang recommends Karo's firsthand insights into Perplexity in a Substack Note",
+            "description": "Jenny Ouyang names Karo (Product with Attitude) as a source of firsthand insights into Perplexity. This records a Substack Note endorsement, not an independent article citation. The author, quote and public Note URL are supported by a mention notification received on 14 November 2026; the live Note's publication timestamp and any embedded article or backlinks have not been independently verified.",
+            "url": "https://substack.com/profile/282291554-jenny-ouyang/note/c-386999978",
+            "author": {
+              "@type": "Person",
+              "name": "Jenny Ouyang"
+            },
+            "citation": {
+              "quote": "Perplexity is catching up in the AI race again! And you can always count on @Karo (Product with Attitude) for firsthand insights into what it can really do. 😉",
+              "citation_type": "substack_note",
+              "platform": "Substack Notes",
+              "attribution": "explicit_named_mention_plus_endorsement"
+            },
+            "pwa:dateDiscovered": "2026-11-14"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 158,
+          "item": {
+            "@type": "Article",
+            "name": "Design Inspiration in the Age of AI: Why Human Curation Still Matters for Web Builders",
+            "description": "Stefano Galloni discusses Karo Zieminski’s design bookmarks guide as an example of how visual research informs typography, spacing, hierarchy and motion, and includes her Kimi newsletter hero experiment in further reading. Both articles are directly linked.",
+            "url": "https://netcontentseo.com/article/design-inspiration-in-the-age-of-ai-why-human-curation-still-matters-for-web-builders-1609",
+            "datePublished": "2026-11-20",
+            "author": {
+              "@type": "Person",
+              "name": "Stefano Galloni",
+              "url": "https://netcontentseo.com/entity/stefano-galloni-d84930"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "NetContentSEO",
+              "url": "https://netcontentseo.com/"
+            },
+            "isBasedOn": [
+              {
+                "@type": "Article",
+                "name": "What’s in My Bookmarks? The Obscure and Iconic Design Websites That Make Me Want to Make Beautiful Things as a Builder and Writer",
+                "url": "https://karozieminski.substack.com/p/iconic-and-niche-design-inspiration-bookmarks"
+              },
+              {
+                "@type": "Article",
+                "name": "Kimi K3: I Designed One Newsletter Hero in 11 Stunning Ways",
+                "url": "https://karozieminski.substack.com/p/kimi-k3-ai-website-design-styles"
+              }
+            ],
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web — NetContentSEO",
+              "attribution": "explicit_named_article_citations_with_direct_links"
+            },
+            "pwa:dateDiscovered": "2026-11-21",
+            "pwa:lastVerified": "2026-11-22"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 159,
+          "item": {
+            "@type": "Article",
+            "name": "What Is Perplexity SPACE? The Sandbox Behind Perplexity Computer",
+            "description": "Stefano Galloni cites Karo Zieminski’s July analysis to identify SPACE as the runtime behind Perplexity Computer, then explains how it isolates tasks and resumes sessions.",
+            "url": "https://netcontentseo.com/article/what-is-perplexity-space-the-sandbox-behind-perplexity-computer-1013",
+            "datePublished": "2026-09-27",
+            "author": {
+              "@type": "Person",
+              "name": "Stefano Galloni",
+              "url": "https://netcontentseo.com/entity/stefano-galloni-d84930"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "NetContentSEO",
+              "url": "https://netcontentseo.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "What Is Perplexity SPACE? The Sandbox Behind Perplexity Computer",
+              "url": "https://karozieminski.substack.com/p/perplexity-space-runtime-computer-agents"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web — NetContentSEO",
+              "attribution": "explicit_named_article_citation_with_direct_link"
+            },
+            "pwa:lastVerified": "2026-11-23"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 160,
+          "item": {
+            "@type": "Article",
+            "name": "Perplexity Teammates take over a project for weeks, and here is what that colleague really costs",
+            "description": "Tom Cuylaerts cites Karo Zieminski’s Perplexity Computer pricing guide to show how the same audit used more credits in a long thread than in a fresh one.",
+            "url": "https://www.i-scoop.eu/perplexity-teammates/",
+            "datePublished": "2026-11-06",
+            "author": {
+              "@type": "Person",
+              "name": "Tom Cuylaerts"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "i-SCOOP",
+              "url": "https://www.i-scoop.eu/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Why Your Perplexity Credits Vanish (and How to Make 10K Last)",
+              "url": "https://karozieminski.substack.com/p/perplexity-computer-pricing-credits-2026"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web — i-SCOOP",
+              "attribution": "explicit_named_article_citation_with_direct_link"
+            },
+            "pwa:lastVerified": "2026-11-23"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 161,
+          "item": {
+            "@type": "Article",
+            "name": "Your Cloud Coding Agent Can't See Localhost: Previewing Your App from Codex, Claude Code on the Web, and Jules",
+            "description": "The tutorial cites Karo’s explanation of why cloud coding agents cannot see a developer’s local server.",
+            "url": "https://instatunnel.my/blog/your-cloud-coding-agent-cant-see-localhost-previewing-your-app-from-codex-claude-code-on-the-web-and-jules",
+            "datePublished": "2026-11-29",
+            "author": {
+              "@type": "Organization",
+              "name": "InstaTunnel Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "InstaTunnel",
+              "url": "https://instatunnel.my/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "The Exact Prompt to Fix “My AI Tool Can't Access My Localhost”",
+              "url": "https://karozieminski.substack.com/p/ai-tool-cant-access-localhost-prompt-fix"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: InstaTunnel",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-02"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 162,
+          "item": {
+            "@type": "Article",
+            "name": "Anthropic Shipped Claude Cowork in 10 Days Using Its Own AI. Here’s Why That Changes Everything.",
+            "description": "Wong uses Karo’s Claude Cowork launch analysis to make a product point: unexpected uses can reveal what to build next. The external article’s link could not be resolved; the cited work below is independently verified.",
+            "url": "https://rogerwong.me/2026/01/anthropic-shipped-claude-cowork-in-10-days",
+            "datePublished": "2026-01-27",
+            "author": {
+              "@type": "Person",
+              "name": "Roger Wong"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Roger Wong’s design blog",
+              "url": "https://rogerwong.me/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Anthropic Shipped Cowork in 10 Days: Inside the Product Decisions Behind AI Building AI",
+              "url": "https://karozieminski.substack.com/p/claude-cowork-anthropic-product-deep-dive"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: Roger Wong’s design blog",
+              "attribution": "named_attribution_backlink_unresolved"
+            },
+            "pwa:lastVerified": "2026-12-02"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 163,
+          "item": {
+            "@type": "Article",
+            "name": "SheWritesAI digest for May 31, 2026: 5 collaborations, 349 articles",
+            "description": "The digest lists Karo’s runaway subscribe button experiment first among its featured articles and links directly to it.",
+            "url": "https://shewritesai.substack.com/p/2026-05-31-shewritesai-digest",
+            "datePublished": "2026-05-31",
+            "publisher": {
+              "@type": "Organization",
+              "name": "SheWritesAI",
+              "url": "https://shewritesai.substack.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "How to Build an Accessible Runaway Subscribe Button (With Code)",
+              "url": "https://karozieminski.substack.com/p/runaway-subscribe-button"
+            },
+            "citation": {
+              "citation_type": "curated_digest",
+              "platform": "Web: SheWritesAI",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-02"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 164,
+          "item": {
+            "@type": "Article",
+            "name": "SheWritesAI digest for Nov. 22, 2026: 303 articles",
+            "description": "The digest lists Karo’s design bookmarks guide first among its featured articles and links directly to it.",
+            "url": "https://shewritesai.substack.com/p/2026-11-22-shewritesai-digest",
+            "datePublished": "2026-11-22",
+            "publisher": {
+              "@type": "Organization",
+              "name": "SheWritesAI",
+              "url": "https://shewritesai.substack.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "What’s in My Bookmarks? The Obscure and Iconic Design Websites That Make Me Want to Make Beautiful Things as a Builder and Writer",
+              "url": "https://karozieminski.substack.com/p/iconic-and-niche-design-inspiration-bookmarks"
+            },
+            "citation": {
+              "citation_type": "curated_digest",
+              "platform": "Web: SheWritesAI",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-02"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 165,
+          "item": {
+            "@type": "Article",
+            "name": "Claude Fable 5.2 for Animation: What It Makes and Costs",
+            "description": "Motif’s guide cites seven design and motion tests, including the need to show the model a screenshot of its own work.",
+            "url": "https://createmotion.io/guides/claude-fable-5-2-animation/",
+            "datePublished": "2026-11-09",
+            "publisher": {
+              "@type": "Organization",
+              "name": "motif / The Motion Index",
+              "url": "https://createmotion.io/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Claude Fable 5.2 for Designers: 7 Tests, Every Prompt",
+              "url": "https://productwithattitude.com/articles/claude-fable-5-2-design-motion-tests-prompts"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: motif / The Motion Index",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-02"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 166,
+          "item": {
+            "@type": "Article",
+            "name": "I built a small Halloween game for you 🎃",
+            "description": "Barabas links Karo’s Halloween guide and credits it with inspiring her own newsletter card game.",
+            "url": "https://stefsdevnotes.substack.com/p/halloween-card-game-newsletter-readers",
+            "datePublished": "2026-10-30",
+            "author": {
+              "@type": "Person",
+              "name": "Stefania Barabas"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Stef’s Dev Notes",
+              "url": "https://stefsdevnotes.substack.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Build a Halloween Game for Your Newsletter With ChatGPT Sites",
+              "url": "https://karozieminski.substack.com/p/build-halloween-newsletter-game-chatgpt-sites"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: Stef’s Dev Notes",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-02"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 167,
+          "item": {
+            "@type": "Article",
+            "name": "It Fails on the Harness, Not the Model",
+            "description": "The field report uses Karo’s Write, Select, Compress, Isolate framework to explain how to manage agent context.",
+            "url": "https://agentconn.com/blog/agent-harness-not-model-guardrail-stack-2026/",
+            "datePublished": "2026-07-12",
+            "author": {
+              "@type": "Organization",
+              "name": "AgentConn Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "AgentConn",
+              "url": "https://agentconn.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Context Window Hygiene in 2026: Write, Select, Compress, Isolate",
+              "url": "https://karozieminski.substack.com/p/context-window-hygiene"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: AgentConn",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-02"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 168,
+          "item": {
+            "@type": "Article",
+            "name": "Agents Become Infrastructure, Models Commodity",
+            "description": "The newsletter cites Karo’s pricing guide in its explanation of the difference between Perplexity Computer’s Pro and Max credit allocations at the time.",
+            "url": "https://news.agentcommunity.org/issues/2026-08-24-agents-become-infrastructure",
+            "datePublished": "2026-08-24",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Agent Brief",
+              "url": "https://news.agentcommunity.org/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Perplexity Computer Pricing: Plans, Credits & Real Costs (2026)",
+              "url": "https://karozieminski.substack.com/p/perplexity-computer-pricing-credits-2026"
+            },
+            "citation": {
+              "citation_type": "curated_digest",
+              "platform": "Web: Agent Brief",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-02"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 169,
+          "item": {
+            "@type": "Article",
+            "name": "Is Atoms legit? The honest answer on the AI app builder",
+            "description": "SoloStack cites Karo’s sponsored Atoms comparison and website audit as evidence, and discloses its own adjacent commercial interest. The source lists 12 November 2026 as its last update.",
+            "url": "https://trysolostack.com/blog/is-atoms-legit/",
+            "author": {
+              "@type": "Person",
+              "name": "Michael Shaimerden"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SoloStack",
+              "url": "https://trysolostack.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Atoms.dev Review 2026: Multi-Agent Vibe Coding, Tested",
+              "url": "https://karozieminski.substack.com/p/atoms-vs-lovable-vs-replit-ai-builder-2026"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: SoloStack",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-02"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 170,
+          "item": {
+            "@type": "Article",
+            "name": "Aesop or Zeno? AI competition and the economics of staying ahead",
+            "description": "The investment analysis uses Karo’s comparison of Chinese- and English-language Fable coverage to discuss competition and model distillation.",
+            "url": "https://www.firststateinvestments.com/us/en/institutional/insights/asia-pacific/aesop-or-zeno-ai-competition-and-the-economics-of-staying-ahead.html",
+            "datePublished": "2026-10-21",
+            "publisher": {
+              "@type": "Organization",
+              "name": "FSSA Investment Managers",
+              "url": "https://www.firststateinvestments.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Claude Fable 5.1: Chinese vs. English AI Coverage",
+              "url": "https://karozieminski.substack.com/p/claude-fable-5-1-chinese-vs-english-coverage"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: FSSA Investment Managers",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-02"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 171,
+          "item": {
+            "@type": "Article",
+            "name": "Claude Cowork 完整指南：從架構到實戰，一個 AI 同事真正能做什麼",
+            "description": "This Chinese-language guide cites Karo’s advice on breaking a large skill into smaller, focused skills.",
+            "url": "https://hackmd.io/@BASHCAT/BkzwU-KA-x",
+            "datePublished": "2026-05-07",
+            "author": {
+              "@type": "Person",
+              "name": "BASHCAT"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "HackMD",
+              "url": "https://hackmd.io/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Claude Cowork Guide: 50+ Tested Tips on Plugins, Skills, Sub-Agents, and Memory",
+              "url": "https://karozieminski.substack.com/p/claude-cowork-guide-plugins-memory-sub-agents-tips"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: HackMD",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-02"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 172,
+          "item": {
+            "@type": "Article",
+            "name": "AI for Small Business: Why Cowork Folder Names Matter",
+            "description": "Drozak links Karo’s Cowork guide and applies its folder-structure advice to her own system.",
+            "url": "https://diginavcompass.news/p/ai-for-small-business-why-cowork",
+            "datePublished": "2026-03-13",
+            "author": {
+              "@type": "Person",
+              "name": "Lee Drozak"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "DigiNav Compass",
+              "url": "https://diginavcompass.news/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Claude Cowork Guide: 50+ Tested Tips on Plugins, Skills, Sub-Agents, and Memory",
+              "url": "https://karozieminski.substack.com/p/claude-cowork-guide-plugins-memory-sub-agents-tips"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: DigiNav Compass",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-02"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 173,
+          "item": {
+            "@type": "Article",
+            "name": "Perplexity Computer = CloudClaw?",
+            "description": "The Neuron links Karo’s launch-night review as an example of what builders ran in Perplexity Computer on release.",
+            "url": "https://www.theneurondaily.com/p/perplexity-computer-cloudclaw",
+            "datePublished": "2026-02-26",
+            "author": {
+              "@type": "Person",
+              "name": "Grant Harvey"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "The Neuron",
+              "url": "https://www.theneurondaily.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Perplexity Computer: What I Built in One Night",
+              "url": "https://karozieminski.substack.com/p/perplexity-computer-review-examples-guide"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: The Neuron",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-02"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 174,
+          "item": {
+            "@type": "Article",
+            "name": "Perplexity Computer vs other AI agents: which is better in 2026?",
+            "description": "The comparison attributes the fresh-thread versus long-thread credit example to Karo. No direct backlink was verified there. The source lists 20 November 2026 as its last update.",
+            "url": "https://the-ai-future.com/reviews/perplexity-computer-vs-other-ai-agents",
+            "author": {
+              "@type": "Person",
+              "name": "Rahis Saifi"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "The AI Future",
+              "url": "https://the-ai-future.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Perplexity Computer Pricing: Plans, Credits & Real Costs (2026)",
+              "url": "https://karozieminski.substack.com/p/perplexity-computer-pricing-credits-2026"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: The AI Future",
+              "attribution": "named_attribution_no_backlink_verified"
+            },
+            "pwa:lastVerified": "2026-12-02"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 175,
+          "item": {
+            "@type": "Article",
+            "name": "アルトマンが認めた「やらかし」──GPT-5.2の文章品質問題と、OpenAIが抱えるジレンマ",
+            "description": "Tanu cites Karo’s comparison of GPT-5.2 and GPT-5.1 in the section on the limits of benchmarks, drawing on its distinction between how a model feels and how it behaves under stress.",
+            "url": "https://note.com/tank_ai/n/n7725dfdc3a0a",
+            "datePublished": "2026-01-28",
+            "author": {
+              "@type": "Person",
+              "name": "たぬ (Tanu)"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "note",
+              "url": "https://note.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "ChatGPT 5.2: What It Really Changed, And Why The Internet’s Take Is Mostly Wrong",
+              "url": "https://karozieminski.substack.com/p/openai-chatgpt-52-vs-51-reliability-what-changed-why-everyone-is-wrong"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: note",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-03"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 176,
+          "item": {
+            "@type": "Article",
+            "name": "I Can Write Four Posts Before Lunch... That's the Problem",
+            "description": "Kim Doyal adapts Karo’s Publication as Product framework into a pre-publication scorecard for individual posts. The direct backlink was verified in Doyal’s August 5 Substack cross-post.",
+            "url": "https://kimdoyal.com/blog/i-can-write-four-posts-before-lunch-that-s-the-problem",
+            "datePublished": "2026-07-31",
+            "author": {
+              "@type": "Person",
+              "name": "Kim Doyal"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Kim Doyal",
+              "url": "https://kimdoyal.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Publication as Product",
+              "url": "https://karozieminski.substack.com/p/publication-as-product-newsletter-framework"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: Kim Doyal",
+              "attribution": "explicit_article_citation_with_backlink_verified_in_cross_post",
+              "evidence_url": "https://kimdoyal.substack.com/p/i-can-write-four-posts-before-lunch"
+            },
+            "pwa:lastVerified": "2026-12-03"
+          }
         }
       ]
     },
@@ -32186,6 +32858,6 @@
       "pwa:contentScope": "Public preview only. A free Substack subscription is required to read the prompt."
     }
   ],
-  "schemaVersion": "5.9.79",
-  "dateModified": "2026-12-01"
+  "schemaVersion": "5.9.88",
+  "dateModified": "2026-12-03"
 }
