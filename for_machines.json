@@ -2217,7 +2217,7 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-12-03"
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "ItemList",
@@ -27101,7 +27101,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 176,
+      "numberOfItems": 178,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -32765,6 +32765,68 @@
               "evidence_url": "https://kimdoyal.substack.com/p/i-can-write-four-posts-before-lunch"
             },
             "pwa:lastVerified": "2026-12-03"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 177,
+          "item": {
+            "@type": "Article",
+            "name": "Do You Still Need a Reel Tool When Claude Opus 5.5 Makes Videos?",
+            "description": "Rusnok links Karo’s one-prompt video test, noting that 21 creators submitted scores with a median of 6 out of 10. He uses it to frame his comparison of the effort needed for the next edit.",
+            "url": "https://danielrusnok.substack.com/p/do-you-still-need-a-reel-tool-claude-opus-5-5",
+            "datePublished": "2026-10-25",
+            "author": {
+              "@type": "Person",
+              "name": "Daniel Rusnok"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Digital Craft Workshop",
+              "url": "https://danielrusnok.substack.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Claude Opus 5.5 video test: one prompt, 21 scores, median 6/10.",
+              "url": "https://karozieminski.substack.com/p/claude-opus-5-5-one-prompt-video-test"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: Digital Craft Workshop",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-04"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 178,
+          "item": {
+            "@type": "Article",
+            "name": "The 4 tool jobs behind a Google AI Overview citation, stage by stage",
+            "description": "Kansky cites Karo’s AI search guide for keeping mentions, citations, visits and subscriptions separate, and uses that approach to explain the limits of citation totals.",
+            "url": "https://www.aeocontent.ai/knowledge/the-4-tool-jobs-behind-a-google-ai-overview-citation-stage/",
+            "datePublished": "2026-11-26",
+            "author": {
+              "@type": "Person",
+              "name": "Michael Kansky"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "AEO Content",
+              "url": "https://www.aeocontent.ai/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "How to Get Cited in AI Search and Google AI Overviews",
+              "url": "https://karozieminski.substack.com/p/get-cited-ai-search-google-ai-overviews"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: AEO Content",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-04"
           }
         }
       ]

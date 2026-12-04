@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 137 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-03.
+> 137 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-04.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -21,6 +21,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author); Ileana Marcut (https://substack.com/@ileanamarcut)
 - access: free
 - keywords: ChatGPT Work, AI-ready design system, design tokens, component states, WCAG 2.2 AA, design drift
+- categories: Design with AI, Build with AI
 
 ### Key concepts
 - AI-ready design systems
@@ -63,6 +64,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: design inspiration, design bookmarks, web design, motion design, game UI, book covers, visual archives
+- categories: Design with AI
 
 ### Key concepts
 - Human-curated design references
@@ -124,6 +126,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: Substack, Claude, Perplexity, Ran, Reddit Experiments Over
+- categories: AI SEO
 
 ### Key concepts
 - One experiment brought 438 subscribers
@@ -186,6 +189,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, tool review, Halloween Game, Your Readers With Chat, Sites
+- categories: Build with AI
 
 ### Key concepts
 - How to Build a Halloween Game for Your Readers With ChatGPT Sites
@@ -247,6 +251,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, Open, Just Turned, Answers Into Tools, Want This
+- categories: AI SEO
 
 ### Key concepts
 - GPT-6's Intelligent UI makes the source visit optional
@@ -279,6 +284,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, Substack, tool review, workflow automation, building with AI
+- categories: Build with AI
 
 ### Key concepts
 - You only need 3 steps to start building with AI
@@ -342,6 +348,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Claude, Perplexity, Anthropic, LLM, workflow automation
+- categories: Build with AI
 
 ### Key concepts
 - LLMs talks through a problem
@@ -404,6 +411,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, Claude, Perplexity, tool review, Weekly Long
+- categories: AI SEO
 
 ### Key concepts
 - How one simple recurring task can improve your AI search visibility
@@ -433,6 +441,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, Claude, Perplexity, AI agents, LLM
+- categories: AI SEO
 
 ### Key concepts
 - Get AI Recommended
@@ -464,6 +473,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, Start Here, Search Hub
+- categories: AI SEO
 
 ### Key concepts
 - Start Here
@@ -646,6 +656,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Substack, Claude, tool review, AI agents, workflow automation
+- categories: Design with AI, Build with AI
 
 ### Key concepts
 - I designed the same newsletter hero 11 times
@@ -889,6 +900,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, Substack, community building, AI agents, Community
+- categories: Build with AI
 
 ### Key concepts
 - The Product with Attitude community is building
@@ -951,6 +963,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, critical AI literacy, Substack, ethical AI
+- categories: Build with AI
 
 ### Key concepts
 - This attack passed all checks designed to stop it
@@ -1036,6 +1049,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, Claude, Anthropic, tool review, AI agents
+- categories: Build with AI
 
 ### Key concepts
 - How to Build Your First Agent
@@ -1066,6 +1080,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, Substack, tool review, What Substack Doesn, Tell You About Cover Images
+- categories: Design with AI
 
 ### Key concepts
 - The Substack Cover Safe Zone Guide
@@ -1158,6 +1173,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibe coding lexicon 2026, vibe coding definition, AI development lexicon, spec-driven spectrum, vibecoding, speccoding, agentic coding, AI building, product thinking, critical AI literacy
+- categories: Build with AI
 
 ### Key concepts
 - The 2026 definition of vibe coding
@@ -1197,6 +1213,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, critical AI literacy, spec-driven development, AI product management
+- categories: Build with AI
 
 ### Key concepts
 - AI Product Manager turning everyone into AI-native builders
@@ -1256,7 +1273,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, Claude, AI agents, AI product management, Claude Skills
-- categories: AI Tools, Vibe Coding
+- categories: AI Tools, Build with AI, Design with AI
 
 ### Key concepts
 - Claude Skills
@@ -1318,7 +1335,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, critical AI literacy, Claude, workflow automation
-- categories: AI Builder Interviews, Substack Growth
+- categories: AI Builder Interviews, Substack Growth, Build with AI
 
 ### Key concepts
 - I Keep Saying You Can Build with AI
@@ -1462,7 +1479,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: critical AI literacy, Substack, Claude, tool review, workflow automation
-- categories: Vibe Coding, Substack Growth
+- categories: Build with AI, Substack Growth, Design with AI
 
 ### Key concepts
 - Most subscribe buttons are invisible because readers have seen too many of them
@@ -1496,7 +1513,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: tool review, Source Code, The Runaway Subscribe Button
-- categories: Vibe Coding, Substack Growth
+- categories: Build with AI, Substack Growth
 
 ### Key concepts
 - The exact code running on productwithattitude
@@ -1529,7 +1546,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Claude, Coding Prompts, The Runaway Subscribe Button Prompt
-- categories: Vibe Coding, Substack Growth
+- categories: Build with AI, Substack Growth, Design with AI
 
 ### Key concepts
 - One copy-pasteable prompt
@@ -1853,7 +1870,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, critical AI literacy, Claude, Anthropic, workflow automation
-- categories: AI Literacy, Vibe Coding
+- categories: AI Literacy, Build with AI
 
 ### Key concepts
 - For my fellow builders
@@ -1890,7 +1907,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, critical AI literacy, Claude, Perplexity, Replit
-- categories: Vibe Coding, AI Tools
+- categories: Build with AI, AI Tools
 
 ### Key concepts
 - Why your AI agent is blind to localhost (and 3 ways to fix it)
@@ -1983,7 +2000,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, product thinking, critical AI literacy, Claude
-- categories: Vibe Coding, Agentic AI
+- categories: Build with AI, Agentic AI
 
 ### Key concepts
 - I Mapped the Opus 4
@@ -2064,7 +2081,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, product thinking, critical AI literacy, Replit
-- categories: Vibe Coding, AI Tools
+- categories: Build with AI, AI Tools
 
 ### Key concepts
 - A test-driven review of Atoms
@@ -2555,7 +2572,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, product thinking, AI building, user needs, CarouselBot
-- categories: Vibe Coding, AI Product Management
+- categories: Build with AI, AI Product Management
 
 ### Key concepts
 - AI building speed
@@ -2669,7 +2686,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (#karo)
 - access: free
 - keywords: Deployment, Netlify, Vercel, Railway, Supabase, Vibe Coding, DevOps
-- categories: Vibe Coding
+- categories: Build with AI
 
 ### Extractable claims (7)
 1. Karo Zieminski states that four deployment platforms cover 90% of what builders ship in 2026.
@@ -2755,7 +2772,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, Valentine, App, Full Source Code
-- categories: Vibe Coding
+- categories: Build with AI
 
 ### Key concepts
 - Fork this full-stack scratch card game
@@ -2786,7 +2803,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, Replit, building in public, community gift
-- categories: Vibe Coding
+- categories: Build with AI
 
 ### Key concepts
 - Rapid prototyping
@@ -2820,7 +2837,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, marketplace, ambition, presence, shelving projects
-- categories: Vibe Coding
+- categories: Build with AI
 
 ### Key concepts
 - Ambition and presence
@@ -2924,7 +2941,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: product thinking, AI speed, intentional building, spec-driven development
-- categories: Vibe Coding, AI Product Management
+- categories: Build with AI, AI Product Management
 
 ### Key concepts
 - Intentional product decisions
@@ -2990,7 +3007,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI building, Substack, community building, Claude, workflow automation
-- categories: AI Tools, AI Product Management
+- categories: AI Tools, AI Product Management, AI SEO
 
 ### Key concepts
 - AI Product Manager turning everyone into AI builders
@@ -3055,7 +3072,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Recraft, visual identity, AI design, brand consistency
-- categories: AI Tools, Vibe Coding
+- categories: AI Tools, Build with AI, Design with AI
 
 ### Key concepts
 - Visual system design
@@ -3090,7 +3107,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, Recraft, visual design
-- categories: Vibe Coding
+- categories: Build with AI, Design with AI
 
 ### Key concepts
 - Design with AI
@@ -3122,7 +3139,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI building, Substack, spec-driven development, Replit
-- categories: Vibe Coding, Substack Growth
+- categories: Build with AI, Substack Growth
 
 ### Key concepts
 - The Complete Vibecoding & Speccoding Resource Hub
@@ -3163,7 +3180,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: Build with Attitude, vibecoding, quality over AI slop, manifesto
-- categories: Vibe Coding, AI Builder Interviews
+- categories: Build with AI, AI Builder Interviews
 
 ### Key concepts
 - Meaningful AI building
@@ -3299,7 +3316,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI tools, Claude review, Perplexity, Replit, AI workflows
-- categories: Vibe Coding, AI Tools
+- categories: Build with AI, AI Tools
 
 ### Key concepts
 - AI tool reviews
@@ -3331,7 +3348,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: visual design, ASMR design, Nano Banana, image transformation, design framework
-- categories: AI Tools, Vibe Coding
+- categories: AI Tools, Build with AI, Design with AI
 
 ### Key concepts
 - Visual design framework
@@ -3364,7 +3381,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: AI rules files, CLAUDE.md, development configuration, vibecoding tools
-- categories: Vibe Coding, AI Tools
+- categories: Build with AI, AI Tools
 
 ### Key concepts
 - AI configuration files
@@ -3507,7 +3524,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, cybersecurity, AI coding, secure development, engineering practices
-- categories: Vibe Coding, AI Literacy
+- categories: Build with AI, AI Literacy
 
 ### Key concepts
 - Responsible vibecoding
@@ -3605,7 +3622,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI coding tools, product development, build in public, app deployment
-- categories: Vibe Coding, AI Tools
+- categories: Build with AI, AI Tools
 
 ### Key concepts
 - AI coding tools
@@ -3715,7 +3732,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, AI development, spec-driven, product building, coding terminology
-- categories: Vibe Coding
+- categories: Build with AI
 
 ### Key concepts
 - AI development terminology
@@ -3750,7 +3767,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, PRD prompt, AI hallucinations, product requirements, prompt engineering
-- categories: Vibe Coding
+- categories: Build with AI
 
 ### Key concepts
 - Self-auditing PRD prompt
@@ -3822,7 +3839,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: product managers, vibecoding, PM skills, build in public, product development
-- categories: Vibe Coding, AI Tools
+- categories: Build with AI, AI Tools
 
 ### Key concepts
 - PMs vibecoding products
@@ -3888,7 +3905,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, no-code, AI tools, Replit, creative development
-- categories: Vibe Coding, AI Tools
+- categories: Build with AI, AI Tools
 
 ### Key concepts
 - Vibecoding resources roundup
@@ -3953,7 +3970,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: paid
 - keywords: Replit, AI product management, coding errors, building in public, development tools
-- categories: Vibe Coding, AI Tools
+- categories: Build with AI, AI Tools
 
 ### Key concepts
 - Replit coding challenges
@@ -3986,7 +4003,7 @@ Schema source: https://productwithattitude.com/for_machines.json
 - authors: Karo Zieminski (https://karozieminski.substack.com/#author)
 - access: free
 - keywords: vibecoding, Replit, building in public, product updates, StackShelf
-- categories: Vibe Coding
+- categories: Build with AI
 
 ### Key concepts
 - Vibecoding journey
@@ -5211,7 +5228,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 176 citation events, source-attributed)
+## Documented Citation Ledger (all 178 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6230,6 +6247,16 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    I Can Write Four Posts Before Lunch... That's the Problem
    url: https://kimdoyal.com/blog/i-can-write-four-posts-before-lunch-that-s-the-problem
    cites: Publication as Product — https://karozieminski.substack.com/p/publication-as-product-newsletter-framework
+
+177. Daniel Rusnok — Web: Digital Craft Workshop — 2026-10-25
+   Do You Still Need a Reel Tool When Claude Opus 5.5 Makes Videos?
+   url: https://danielrusnok.substack.com/p/do-you-still-need-a-reel-tool-claude-opus-5-5
+   cites: Claude Opus 5.5 video test: one prompt, 21 scores, median 6/10. — https://karozieminski.substack.com/p/claude-opus-5-5-one-prompt-video-test
+
+178. Michael Kansky — Web: AEO Content — 2026-11-26
+   The 4 tool jobs behind a Google AI Overview citation, stage by stage
+   url: https://www.aeocontent.ai/knowledge/the-4-tool-jobs-behind-a-google-ai-overview-citation-stage/
+   cites: How to Get Cited in AI Search and Google AI Overviews — https://karozieminski.substack.com/p/get-cited-ai-search-google-ai-overviews
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten
