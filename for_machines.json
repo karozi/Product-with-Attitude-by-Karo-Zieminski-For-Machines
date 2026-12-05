@@ -2217,7 +2217,7 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-12-04"
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "ItemList",
@@ -27101,7 +27101,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 178,
+      "numberOfItems": 181,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -32827,6 +32827,99 @@
               "attribution": "explicit_article_citation_with_verified_link"
             },
             "pwa:lastVerified": "2026-12-04"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 179,
+          "item": {
+            "@type": "Article",
+            "name": "How we human in the face of AI detection: A constellation of voices",
+            "description": "The HART Studio links Karo’s manifesto as one of four pieces framing its community’s response to Substack’s Pangram detector.",
+            "url": "https://thehartstudio.substack.com/p/how-we-human-in-the-face-of-ai-detection",
+            "datePublished": "2026-07-30",
+            "author": {
+              "@type": "Person",
+              "name": "Alyssa Fu Ward"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "The HART Studio",
+              "url": "https://thehartstudio.substack.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "url": "https://karozieminski.substack.com/p/ai-assisted-craft-vs-ai-slop",
+              "name": "AI-assisted Craft: A Manifesto"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: The HART Studio",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-05"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 180,
+          "item": {
+            "@type": "Article",
+            "name": "AI Detection Deserves a Separate Human Web",
+            "description": "Bhatt cites Karo’s manifesto while arguing that a human-authored web could still allow useful AI assistance.",
+            "url": "https://brainboundlearning.substack.com/p/ai-detection-deserves-a-separate",
+            "datePublished": "2026-08-23",
+            "author": {
+              "@type": "Person",
+              "name": "Nirav Bhatt"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Brain Bound Learning",
+              "url": "https://brainboundlearning.substack.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "url": "https://karozieminski.substack.com/p/ai-assisted-craft-vs-ai-slop",
+              "name": "AI-assisted Craft: A Manifesto"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: Brain Bound Learning",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-05"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 181,
+          "item": {
+            "@type": "Article",
+            "name": "SheWritesAI digest, July 26, 2026: 5 collabs, 348 articles",
+            "description": "The SheWritesAI weekly roundup ranked Karo’s manifesto third among ten featured articles using its published engagement and length scoring.",
+            "url": "https://shewritesai.substack.com/p/2026-07-26-shewritesai-digest",
+            "datePublished": "2026-07-26",
+            "author": {
+              "@type": "Organization",
+              "name": "SheWritesAI"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SheWritesAI",
+              "url": "https://shewritesai.substack.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "url": "https://karozieminski.substack.com/p/ai-assisted-craft-vs-ai-slop",
+              "name": "AI-assisted Craft: A Manifesto"
+            },
+            "citation": {
+              "citation_type": "newsletter_roundup",
+              "platform": "Web: SheWritesAI",
+              "attribution": "featured_roundup_backlink_verified"
+            },
+            "pwa:lastVerified": "2026-12-05"
           }
         }
       ]
