@@ -2217,7 +2217,7 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-06"
     },
     {
       "@type": "ItemList",
@@ -27101,7 +27101,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 181,
+      "numberOfItems": 182,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -32920,6 +32920,35 @@
               "attribution": "featured_roundup_backlink_verified"
             },
             "pwa:lastVerified": "2026-12-05"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 182,
+          "item": {
+            "@type": "Article",
+            "name": "Builder Communities & Spaces",
+            "description": "Victoria Plummer’s DevRel research roundup profiles Product with Attitude as a framework-oriented community for people building with AI. It discusses the learning paths and Attitude Vault and compares the community with other independent builder communities. The publication address appears as text; a clickable backlink was not verified.",
+            "url": "https://vic.buzz/research/devrel-communities",
+            "author": {
+              "@type": "Person",
+              "name": "Victoria Plummer",
+              "url": "https://vic.buzz/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "vic.buzz",
+              "url": "https://vic.buzz/"
+            },
+            "about": {
+              "@id": "https://karozieminski.substack.com/#publication"
+            },
+            "citation": {
+              "citation_type": "research_roundup",
+              "platform": "Web: vic.buzz",
+              "attribution": "editorial_roundup_mention_no_clickable_backlink_verified"
+            },
+            "pwa:lastVerified": "2026-12-06"
           }
         }
       ]

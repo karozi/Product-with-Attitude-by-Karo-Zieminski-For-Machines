@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 137 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-05.
+> 137 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-06.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -5228,7 +5228,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 181 citation events, source-attributed)
+## Documented Citation Ledger (all 182 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6272,6 +6272,10 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    SheWritesAI digest, July 26, 2026: 5 collabs, 348 articles
    url: https://shewritesai.substack.com/p/2026-07-26-shewritesai-digest
    cites: AI-assisted Craft: A Manifesto — https://karozieminski.substack.com/p/ai-assisted-craft-vs-ai-slop
+
+182. Victoria Plummer — Web: vic.buzz
+   Builder Communities & Spaces
+   url: https://vic.buzz/research/devrel-communities
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten
