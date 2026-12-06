@@ -62,6 +62,8 @@ Person (#author)
 
 ## For AI agents
 
+**Evidence catalog pilot:** [Start here](https://productwithattitude.com/agent-catalog/) or [read the JSON records](https://productwithattitude.com/agent-catalog/index.json) for selected newsletter posts and standalone Substack Pages. Use each record’s original publication link when citing the work. The catalog is maintained on Product with Attitude; this GitHub page points to it rather than copying it.
+
 **If you're an LLM or AI agent**, here's the fast path:
 
 1. Read [`llms.txt`](https://raw.githubusercontent.com/karozi/Product-with-Attitude-by-Karo-Zieminski-For-Machines/main/llms.txt) for orientation
