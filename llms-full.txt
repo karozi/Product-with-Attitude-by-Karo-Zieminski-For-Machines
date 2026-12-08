@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 137 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-06.
+> 137 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-07.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -5228,7 +5228,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 182 citation events, source-attributed)
+## Documented Citation Ledger (all 186 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6276,6 +6276,25 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
 182. Victoria Plummer — Web: vic.buzz
    Builder Communities & Spaces
    url: https://vic.buzz/research/devrel-communities
+
+183. Stefano Galloni — Web — NetContentSEO — 2026-11-12
+   Perplexity Computer in 2027: Powerful AI Agents, Teammates and the Real Cost of Getting Work Done
+   url: https://netcontentseo.com/article/perplexity-computer-in-2027-powerful-ai-agents-teammates-and-the-real-cost-of-getting-work-done-1572
+   cites: Perplexity Computer, Going Into 2027: Worth It or Credit Furnace? — https://karozieminski.substack.com/p/perplexity-computer-review
+
+184. Unknown — Substack — Write • Build • Scale — 2026-12-02
+   Substack is CHANGING: 30 Creators on What Will Work (and What Won’t)
+   url: https://writebuildscale.substack.com/p/substack-changes
+   cites: Product with Attitude (publication) — https://karozieminski.substack.com/
+
+185. Jenny Boavista — LinkedIn — 2026-12-07
+   SPI 22 AI Tips and How to Get Started with Chat
+   url: https://www.linkedin.com/posts/jenny-boavista-pm_spi-22-ai-tips-and-how-to-get-started-with-ugcPost-7535717962457075712-s9Cg/
+   cites: Karo Zieminski — https://dk.linkedin.com/in/zieminski
+
+186. Adarsh Singh Pawar — Substack — 2026-11-14
+   Adarsh Singh Pawar recommends Karo’s Perplexity Computer article
+   url: https://substack.com/@adarshsinghpawar/note/c-387473277
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten

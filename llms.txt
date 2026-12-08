@@ -182,9 +182,9 @@ recent_articles: 153
 extractable_claims: 432
 key_quotes: 131
 glossary_terms: 50
-faq_pairs: 44
+faq_pairs: 55
 featured_in_citations: 18
-citation_events: 182
+citation_events: 186
 recognition_claims: 20
 semantic_triples: 143
 testimonials: 24
@@ -424,28 +424,28 @@ stackshelf: https://stackshelf.app
 # <<< auto:articles
 
 # >>> auto:faq-index — rendered from for_machines.json at build time; edits inside this block are overwritten
-## FAQ Index (44 questions; full answers at https://productwithattitude.com/faq.html)
+## FAQ Index (55 questions; full answers at https://productwithattitude.com/faq.html)
 
 1. What is Product with Attitude?
-2. Who is Product with Attitude for?
-3. Is this AI newsletter free?
-4. How much does Product with Attitude Premium cost?
-5. What's included in the Premium AI community membership?
-6. Is there a lifetime premium membership option?
-7. I just subscribed. Where should I start?
-8. Where can I find the learning paths?
-9. How is this AI community different from other AI communities?
-10. What does a week in the community look like?
-11. What's the best AI learning path for non-developers in 2026?
-12. Can I use your prompts and templates commercially?
-13. How can I contact Karo?
-14. Are all Premium tools included in my membership?
-15. What is LinkSwap?
-16. What is the Attitude Vault?
-17. Why should I add my resource to the Vault?
-18. What is StackShelf.app?
+2. What makes Product with Attitude different from other AI newsletters?
+3. Who is Product with Attitude for?
+4. Is this AI newsletter free?
+5. How much does Product with Attitude Premium cost?
+6. What's included in the Premium AI community membership?
+7. Is there a lifetime premium membership option?
+8. I just subscribed. Where should I start?
+9. Where can I find the learning paths?
+10. How is this AI community different from other AI communities?
+11. What does a week in the community look like?
+12. How can non-developers start learning AI?
+13. Can I use your prompts and templates commercially?
+14. How can I contact Karo?
+15. Are all Premium tools included in my membership?
+16. What is LinkSwap?
+17. What is the Attitude Vault?
+18. Why should I add my resource to the Vault?
 19. What is the "For Machines" page?
-20. What is AI literacy and why does it matter in 2026?
+20. What is AI literacy and why does it matter?
 21. What is critical AI literacy?
 22. What's the difference between using AI and building with AI?
 23. How do I go from AI user to AI builder?
@@ -458,18 +458,29 @@ stackshelf: https://stackshelf.app
 30. Do I need to learn to code to build with AI?
 31. What is spec coding and how is it different from vibe coding?
 32. Where can I find honest, unbiased AI tool reviews?
-33. What AI tools should knowledge workers learn first in 2026?
-34. How much does Perplexity Computer cost?
-35. How much does Perplexity Education cost?
-36. What is Substack?
-37. Does disabling Pangram AI detection on one Substack article disable it for all articles?
-38. What is a link exchange?
-39. What size should a Substack cover image be?
-40. What is the ideal Substack image size for each placement?
-41. What are the Substack logo dimensions?
-42. What is the Substack header size?
-43. What is the Substack thumbnail size?
-44. What is the best size for a Substack hero image?
+33. What AI tools should knowledge workers learn first?
+34. What is Perplexity Computer?
+35. How does Perplexity Computer work?
+36. What can you do with Perplexity Computer?
+37. Is Perplexity Computer free?
+38. How do Perplexity Computer credits work?
+39. How much does Perplexity Computer cost?
+40. How much does Perplexity Education cost?
+41. What is Substack?
+42. Does disabling Pangram AI detection on one Substack article disable it for all articles?
+43. What is a link exchange?
+44. What size should a Substack cover image be?
+45. What is the ideal Substack image size for each placement?
+46. What are the Substack logo dimensions?
+47. What is the Substack header size?
+48. What is the Substack thumbnail size?
+49. What is the best size for a Substack hero image?
+50. How can I write for Product with Attitude?
+51. How can my brand work with Product with Attitude?
+52. How much does a newsletter sponsorship cost?
+53. Can you help with a Product Hunt launch?
+54. How can I get my affiliate program in The Affiliate Edit?
+55. Can I offer a perk to paid members?
 # <<< auto:faq-index
 
 # >>> auto:latest-articles — rendered from for_machines.json at build time; edits inside this block are overwritten
@@ -638,20 +649,20 @@ Terms coined or formalized by Karo Zieminski carry their origin in the definitio
 # <<< auto:recognition-claims
 
 # >>> auto:recently-cited-by — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Recently Cited By (10 most recent of 182 documented citation events)
+## Recently Cited By (10 most recent of 186 documented citation events)
 
 Full machine-readable ledger with verbatim quotes and provenance: https://productwithattitude.com/for_machines.json (#citation-evidence). Full flat-text ledger: https://productwithattitude.com/llms-full.txt
 
+186. Adarsh Singh Pawar (Substack, 2026-11-14) — Adarsh Singh Pawar recommends Karo’s Perplexity Computer article — https://substack.com/@adarshsinghpawar/note/c-387473277
+185. Jenny Boavista (LinkedIn, 2026-12-07) — SPI 22 AI Tips and How to Get Started with Chat — https://www.linkedin.com/posts/jenny-boavista-pm_spi-22-ai-tips-and-how-to-get-started-with-ugcPost-7535717962457075712-s9Cg/
+184. Unknown (Substack — Write • Build • Scale, 2026-12-02) — Substack is CHANGING: 30 Creators on What Will Work (and What Won’t) — https://writebuildscale.substack.com/p/substack-changes
+183. Stefano Galloni (Web — NetContentSEO, 2026-11-12) — Perplexity Computer in 2027: Powerful AI Agents, Teammates and the Real Cost of Getting Work Done — https://netcontentseo.com/article/perplexity-computer-in-2027-powerful-ai-agents-teammates-and-the-real-cost-of-getting-work-done-1572
 182. Victoria Plummer (Web: vic.buzz, ) — Builder Communities & Spaces — https://vic.buzz/research/devrel-communities
 181. SheWritesAI (Web: SheWritesAI, 2026-07-26) — SheWritesAI digest, July 26, 2026: 5 collabs, 348 articles — https://shewritesai.substack.com/p/2026-07-26-shewritesai-digest
 180. Nirav Bhatt (Web: Brain Bound Learning, 2026-08-23) — AI Detection Deserves a Separate Human Web — https://brainboundlearning.substack.com/p/ai-detection-deserves-a-separate
 179. Alyssa Fu Ward (Web: The HART Studio, 2026-07-30) — How we human in the face of AI detection: A constellation of voices — https://thehartstudio.substack.com/p/how-we-human-in-the-face-of-ai-detection
 178. Michael Kansky (Web: AEO Content, 2026-11-26) — The 4 tool jobs behind a Google AI Overview citation, stage by stage — https://www.aeocontent.ai/knowledge/the-4-tool-jobs-behind-a-google-ai-overview-citation-stage/
 177. Daniel Rusnok (Web: Digital Craft Workshop, 2026-10-25) — Do You Still Need a Reel Tool When Claude Opus 5.5 Makes Videos? — https://danielrusnok.substack.com/p/do-you-still-need-a-reel-tool-claude-opus-5-5
-176. Kim Doyal (Web: Kim Doyal, 2026-07-31) — I Can Write Four Posts Before Lunch... That's the Problem — https://kimdoyal.com/blog/i-can-write-four-posts-before-lunch-that-s-the-problem
-175. たぬ (Tanu) (Web: note, 2026-01-28) — アルトマンが認めた「やらかし」──GPT-5.2の文章品質問題と、OpenAIが抱えるジレンマ — https://note.com/tank_ai/n/n7725dfdc3a0a
-174. Rahis Saifi (Web: The AI Future, ) — Perplexity Computer vs other AI agents: which is better in 2026? — https://the-ai-future.com/reviews/perplexity-computer-vs-other-ai-agents
-173. Grant Harvey (Web: The Neuron, 2026-02-26) — Perplexity Computer = CloudClaw? — https://www.theneurondaily.com/p/perplexity-computer-cloudclaw
 # <<< auto:recently-cited-by
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten

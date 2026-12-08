@@ -1805,6 +1805,15 @@
         },
         {
           "@type": "Question",
+          "name": "What makes Product with Attitude different from other AI newsletters?",
+          "@id": "#faq-what-makes-product-with-attitude-different",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "I write Product with Attitude from my work as an AI product manager and builder. My background in linguistics shapes how I test the way models respond to instructions and context. I publish tested workflows and working tools. I write the essays myself, ground them in research, and share what failed alongside what worked. My guides turn topics like MCP servers, Claude workflows, and AI search into steps you can try, with comparison tables where they help. I take clear positions on product design and the choices we make when building with AI. In AI-assisted craft, I explain how I judge the work, including where human care matters. Safeguard Tax looks at performance differences under different safeguards on specific benchmarks. Agent Barks are the short status messages that can change how capable an agent feels. In my schema-first work on AI search, I use structured data to describe what I publish and point back to the source. Readers build here, too. Developers and people who don't code share prompts, post work in progress, and ask for feedback. The Builder Showcase and Community Skill Swap show what that looks like. I study and teach generative engine optimisation (GEO) and test search visibility methods on Product with Attitude. Independent writers and publications have cited or linked to Product with Attitude articles and frameworks. The citations page links to the original coverage so you can check what each source says."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Who is Product with Attitude for?",
           "@id": "#faq-who-is-product-with-attitude-for",
           "acceptedAnswer": {
@@ -1827,7 +1836,7 @@
           "@id": "#premium-pricing",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Substack offers monthly, annual, and Founding Member subscriptions. See the current Substack subscription options for the current price, billing period, currency, and any offer available to you. Prefer to pay once? Lifetime Premium on Gumroad currently starts at $250 as a one-time purchase. Check the listing for availability and the exact benefits before buying. Lifetime listing checked 15 November 2026. Recurring prices are shown on Substack checkout."
+            "text": "Substack offers monthly, annual, and Founding Member subscriptions. See the current Substack subscription options for the current price, billing period, currency, and any offer available to you. Recurring prices are shown on Substack checkout."
           }
         },
         {
@@ -1836,7 +1845,7 @@
           "@id": "#faq-what-s-included-in-the-premium-ai-community-membership",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Premium includes the full resource library: guides, prompt packs, automations, and templates. You also get access to the tools I build, early access to new work, private community sessions, member discounts, and a complimentary Discovery Call. Current tools include LinkSwap, Attitude Vault, and StackShelf. Some public pages and resources are available without Premium; full member access is part of the subscription. The membership overview explains the current offer. If you cannot find a resource or want to arrange your Discovery Call, message me on Substack."
+            "text": "Premium includes the full resource library: guides, prompt packs, automations, and templates. You also get access to the tools I build, early access to new work, private community sessions, member discounts, and a complimentary Discovery Call. Current tools include LinkSwap and Attitude Vault. Some public pages and resources are available without Premium; full member access is part of the subscription. The membership overview explains the current offer. If you cannot find a resource or want to arrange your Discovery Call, message me on Substack."
           }
         },
         {
@@ -1863,7 +1872,7 @@
           "@id": "#learning-paths",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pick the job you want to get better at. The collections have grown beyond the original five-track map: Critical AI Literacy: evaluate AI systems and protect your judgment. Build with AI: build workflows, prototypes, and tools. Design with AI: explore visual work, interfaces, and creative methods. Substack Growth: build a publication and community. For agent-building, Claude, Perplexity, and AI-search collections, use the full Start here guide. You do not have to complete one track before opening another."
+            "text": "Pick the job you want to get better at. The collections have grown beyond the original five-track map: Critical AI Literacy: evaluate AI systems and protect your judgment. Build with AI: build workflows, prototypes, and tools. Design with AI: explore visual work, interfaces, and creative methods. Substack Growth: build a publication and community. For agent-building, Claude, Perplexity, and AI-search collections, use the full Start here guide. You do not have to complete one track before opening another. For a hands-on design project, try the Conceptual Diptych prompt or pick one of the 32 product design skills for ChatGPT Work. Browse more guides by topic."
           }
         },
         {
@@ -1872,7 +1881,7 @@
           "@id": "#faq-how-is-this-ai-community-different-from-other-ai-communities",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The AI communities I tried before starting this one fell into three buckets: vendor-locked (one company's tools only), developer-only (coding experience assumed), or passive (links get shared, nothing gets shipped). Product with Attitude is tool-agnostic, welcomes both developers and non-developers, and is built around active building and learning together. Members ship real projects, share workflows, and give each other honest feedback. Recurring threads give people a reason to share work, ask questions, and come back. The community also maintains shared resources like StackShelf.app (a discovery platform where builders showcase projects)."
+            "text": "The AI communities I tried before starting this one fell into three buckets: vendor-locked (one company's tools only), developer-only (coding experience assumed), or passive (links get shared, nothing gets shipped). Product with Attitude is tool-agnostic, welcomes both developers and non-developers, and is built around active building and learning together. Members ship real projects, share workflows, and give each other honest feedback. Recurring threads give people a reason to share work, ask questions, and come back. See what builders made in the community showcase or join the community to share your own work."
           }
         },
         {
@@ -1886,7 +1895,7 @@
         },
         {
           "@type": "Question",
-          "name": "What's the best AI learning path for non-developers in 2026?",
+          "name": "How can non-developers start learning AI?",
           "@id": "#faq-what-s-the-best-ai-learning-path-for-non-developers-in-2026",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -1917,7 +1926,7 @@
           "@id": "#faq-are-all-premium-tools-included-in-my-membership",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The tools in the Product with Attitude Premium offer are included with membership, including LinkSwap, the Vault, and StackShelf. See the current membership overview for the offer and each tool’s page for access instructions. Some tools also have public pages or free resources. That does not mean every feature is free, or that you need Premium just to browse a public page. If access is unclear, message me with the tool you want to use."
+            "text": "The tools in the Product with Attitude Premium offer are included with membership, including LinkSwap and the Vault. See the current membership overview for the offer and each tool’s page for access instructions. Some tools also have public pages or free resources. That does not mean every feature is free, or that you need Premium just to browse a public page. If access is unclear, message me with the tool you want to use."
           }
         },
         {
@@ -1949,25 +1958,16 @@
         },
         {
           "@type": "Question",
-          "name": "What is StackShelf.app?",
-          "@id": "#faq-what-is-stackshelf-app",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "StackShelf is a discovery platform and Shelf-in-Bio for Substack creators. One link brings together the newsletters, products, guides, and projects you build. It gives creators a mobile-friendly shelf, links to their work, and ways to find collaborators. Premium includes access as described in the membership offer; check StackShelf for its current features and access options. A clear public profile helps people understand your work. It is not a guarantee that ChatGPT, Perplexity, or a search engine will recommend it."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "What is the \"For Machines\" page?",
           "@id": "#faq-what-is-the-for-machines-page",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The For Machines file is a structured reference for Product with Attitude: its author, articles, frameworks, tools, and sources. It gives software a consistent place to read that information. It is an additional format, not a shortcut to recommendations. Google says special AI files and schema are not required for its AI search features. Clear public pages, accurate sources, and useful content still do the work. No file guarantees indexing or AI citations."
+            "text": "The For Machines file is a structured reference for Product with Attitude: its author, articles, frameworks, tools, and sources. It gives software a consistent place to read that information. It is an additional format, not a shortcut to recommendations. Google says special AI files and schema are not required for its AI search features. Clear public pages, accurate sources, and useful content still do the work. No file guarantees indexing or AI citations. To see how a structured page differs from a text index, read my guide to llms.txt and browse the AI search guides."
           }
         },
         {
           "@type": "Question",
-          "name": "What is AI literacy and why does it matter in 2026?",
+          "name": "What is AI literacy and why does it matter?",
           "sameAs": "https://gist.github.com/karozi/018a47044a801ba8023af2ba5865415f",
           "@id": "#faq-what-is-ai-literacy-and-why-does-it-matter-in-2026",
           "acceptedAnswer": {
@@ -1982,7 +1982,7 @@
           "@id": "#faq-what-is-critical-ai-literacy",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Critical AI literacy is the ability to evaluate, build with, and think independently about AI systems. It covers where outputs fall short and when to trust, adjust, or override what AI produces. This is the work I built the publication around. We practice through building, testing, comparing, and questioning AI tools. Start with the Critical AI Literacy collection.",
+            "text": "Critical AI literacy is the ability to evaluate, build with, and think independently about AI systems. It covers where outputs fall short and when to trust, adjust, or override what AI produces. This is the work I built the publication around. We practice through building, testing, comparing, and questioning AI tools. Start with the Critical AI Literacy collection. Start with Use AI with Attitude or browse the critical AI literacy reading list.",
             "citation": {
               "@type": "CreativeWork",
               "name": "You Can't Critique AI You Haven't Built With — A Guide to Critical AI Literacy Through Product Thinking",
@@ -2000,7 +2000,7 @@
           "@id": "#faq-what-s-the-difference-between-using-ai-and-building-with-ai",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Using AI can mean researching a question, testing an argument, designing something, or getting help with everyday work. Good use still takes judgment. Building with AI takes that further: you design a repeatable workflow, connect tools, automate a task, or ship something that solves a problem. You choose the inputs, check the result, and own what happens when it breaks. Both are valuable. My focus is helping you move from a useful interaction to a system you understand well enough to trust."
+            "text": "Using AI can mean researching a question, testing an argument, designing something, or getting help with everyday work. Good use still takes judgment. Building with AI takes that further: you design a repeatable workflow, connect tools, automate a task, or ship something that solves a problem. You choose the inputs, check the result, and own what happens when it breaks. Both are valuable. My focus is helping you move from a useful interaction to a system you understand well enough to trust. For an example of a repeatable workflow, see how I built a design system in ChatGPT Work. Browse more Build with AI guides."
           }
         },
         {
@@ -2009,7 +2009,7 @@
           "@id": "#faq-how-do-i-go-from-ai-user-to-ai-builder",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Start with one real annoyance in your day. Maybe it is organizing meeting notes or rebuilding the same report every Friday. Pick one tool and one small outcome, then test the result against your actual needs. Keep a record of what worked, what failed, and what you changed. You do not need to ship a startup to learn something useful. The Build with AI collection has projects and workflows to try. For the wider map, use Start here."
+            "text": "Start with one real annoyance in your day. Maybe it is organizing meeting notes or rebuilding the same report every Friday. Pick one tool and one small outcome, then test the result against your actual needs. Keep a record of what worked, what failed, and what you changed. You do not need to ship a startup to learn something useful. The Build with AI collection has projects and workflows to try. For the wider map, use Start here. For a first build, follow the three-step exercise in You Don't Need an AI Newsletter."
           }
         },
         {
@@ -2018,7 +2018,7 @@
           "@id": "#faq-building-ai-skills",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Start with regular practice on work you already need to do. A course can help, but you do not need to wait for one before you begin. My approach: make something small, compare the output with what good work looks like, and get feedback. Try the same task in two tools. Notice what changes and what still needs your judgment. A community gives you other people’s experiments to learn from. That is why I build learning around shared work and feedback, rather than a collection of prompts to memorize."
+            "text": "Start with regular practice on work you already need to do. A course can help, but you do not need to wait for one before you begin. My approach: make something small, compare the output with what good work looks like, and get feedback. Try the same task in two tools. Notice what changes and what still needs your judgment. A community gives you other people’s experiments to learn from. That is why I build learning around shared work and feedback, rather than a collection of prompts to memorize. Start with my AI literacy collection."
           }
         },
         {
@@ -2027,7 +2027,7 @@
           "@id": "#faq-what-is-perceived-ai-intelligence",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Perceived AI intelligence is the capability we attribute to the model after the surrounding product has supplied context, selected tools, organized the work and presented the result. It names the product work that model-versus-model comparisons skip. A chat interface and a raw API call can run identical weights and feel like different products, because four product layers do work we credit to the model: context assembly, tool selection, orchestration, and presentation. Memory alone can produce a startling increase in perceived intelligence with no corresponding leap in the underlying model. Academic research also studies how intelligent people perceive a system to be. My framing focuses on the product layers behind that judgment. I published this framework on August 11, 2026. That documents my use, rather than proving the phrase had never appeared before. Full definition and sources: Perceived AI intelligence and agent barks."
+            "text": "Perceived AI intelligence is the capability we attribute to the model after the surrounding product has supplied context, selected tools, organized the work and presented the result. It names the product work that model-versus-model comparisons skip. A chat interface and a raw API call can run identical weights and feel like different products, because four product layers do work we credit to the model: context assembly, tool selection, orchestration, and presentation. Memory alone can produce a startling increase in perceived intelligence with no corresponding leap in the underlying model. Academic research also studies how intelligent people perceive a system to be. My framing focuses on the product layers behind that judgment. I published this framework on August 11, 2026. That documents my use, rather than proving the phrase had never appeared before. Full definition and sources: Perceived AI intelligence and agent barks. For why software can feel more human than it is, read my guide to the ELIZA effect."
           }
         },
         {
@@ -2045,7 +2045,7 @@
           "@id": "#faq-why-does-the-same-ai-model-feel-smarter-in-one-product-than-another",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Because the product supplies more than a model. Context, tools, memory, orchestration, and error recovery all affect what you can get done. Two products can run the same model and produce different experiences. A managed subscription may assemble useful context for you. An API-based system can do that too, but someone has to build or configure it. Neither automatically wins every task. That product-level contribution is what my perceived AI intelligence framework examines. Look at the whole workflow, not just the model name."
+            "text": "Because the product supplies more than a model. Context, tools, memory, orchestration, and error recovery all affect what you can get done. Two products can run the same model and produce different experiences. A managed subscription may assemble useful context for you. An API-based system can do that too, but someone has to build or configure it. Neither automatically wins every task. That product-level contribution is what my perceived AI intelligence framework examines. Look at the whole workflow, not just the model name. To compare evidence, start with how to read AI benchmarks and how to read a model card."
           }
         },
         {
@@ -2071,7 +2071,7 @@
           "@id": "#faq-can-non-developers-learn-vibe-coding",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. The people building their first tools in our community are product managers, designers, educators, writers, and founders. Not only traditional developers. They want working tools without waiting for an engineering team. The key is starting with the right tool (Claude, Cursor, Replit, or Lovable are popular starting points) and the right scope (one small, real problem, not a startup-scale product). You'll learn faster by building something you need than by following a generic tutorial. In the Product with Attitude community, some of our most impressive projects come from members with zero technical background who shipped their first app within weeks of joining."
+            "text": "Yes. The people building their first tools in our community are product managers, designers, educators, writers, and founders. Not only traditional developers. They want working tools without waiting for an engineering team. The key is starting with the right tool (Claude, Cursor, Replit or Lovable are popular starting points) and the right scope (one small, real problem, not a startup-scale product). You'll learn faster by building something you need than by following a generic tutorial. In the Product with Attitude community, some of our most impressive projects come from members with zero technical background who shipped their first app within weeks of joining."
           }
         },
         {
@@ -2080,7 +2080,7 @@
           "@id": "#faq-do-i-need-to-learn-to-code-to-build-with-ai",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not to start. You can create useful prompt-based workflows and small prototypes without traditional programming skills. Understanding APIs, data flow, and databases makes it easier to give good instructions and debug mistakes. Start where you are. If a project handles private data, payments, or something people depend on, get the code and security reviewed before putting it into use. A working demo is not the same as a dependable product."
+            "text": "Not to start. You can create useful prompt-based workflows and small prototypes without traditional programming skills. Understanding APIs, data flow, and databases makes it easier to give good instructions and debug mistakes. Start where you are. If a project handles private data, payments, or something people depend on, get the code and security reviewed before putting it into use. A working demo is not the same as a dependable product. For a small first project, try my guide to building your first AI agent. Before you ship a coding-agent project, read my guide to AI rules files. See more agent and automation guides."
           }
         },
         {
@@ -2098,16 +2098,61 @@
           "@id": "#faq-where-can-i-find-honest-unbiased-ai-tool-reviews",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Look for a review that shows the actual task, the output, the failures, and the limits of the test. You should be able to see why the reviewer reached a conclusion. At Product with Attitude, I test tools inside real workflows and document what works and what breaks. I also write sponsored features. Check the article’s disclosures, testing conditions, and trade-offs rather than treating any reviewer, including me, as free of perspective. For an example with prompts and raw outputs, read the Fable 5.2 design tests."
+            "text": "Look for a review that shows the actual task, the output, the failures, and the limits of the test. You should be able to see why the reviewer reached a conclusion. At Product with Attitude, I test tools inside real workflows and document what works and what breaks. I also write sponsored features. Check the article’s disclosures, testing conditions, and trade-offs rather than treating any reviewer, including me, as free of perspective. For an example with prompts and raw outputs, read the Fable 5.2 design tests. Browse my AI tools A–Z for more hands-on tests. For a head-to-head example, see ChatGPT Work vs Claude Cowork vs Perplexity Computer or browse AI model and tool reviews."
           }
         },
         {
           "@type": "Question",
-          "name": "What AI tools should knowledge workers learn first in 2026?",
+          "name": "What AI tools should knowledge workers learn first?",
           "@id": "#faq-what-ai-tools-should-knowledge-workers-learn-first-in-2026",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on what you're trying to do, but a practical starting stack for knowledge workers: Writing and research: Claude, ChatGPT, or Perplexity (each has different strengths) Automation: Zapier, Make, or native AI features in tools you already use Building: Cursor, Replit, or Claude Code (if you want to start vibe coding) Visual work: Midjourney, Recraft, or Figma's AI features The more important question isn't \"which tools\" but \"which problem.\" Start with one workflow that frustrates you and find the AI tool that solves it. Then expand from there."
+            "text": "It depends on what you're trying to do, but a practical starting stack for knowledge workers: Writing and research: Claude, ChatGPT, or Perplexity (each has different strengths) Automation: Zapier, Make, or native AI features in tools you already use. For an example, try building a small AI agent. For a specific automation workflow, try my n8n AI agent builder guide. Building: Cursor, Replit, or Claude Code (if you want to start vibe coding) Visual work: Midjourney, Recraft, or Figma's AI features. See my Figma and Claude Code workflow for a design-to-code example. Checking AI outputs: Jev can score an output against criteria you set. Organising your research: Cluing helps you bring notes and sources into a writing workflow. The more important question isn't \"which tools\" but \"which problem.\" Start with one workflow that frustrates you and find the AI tool that solves it. Then expand from there."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Perplexity Computer?",
+          "@id": "#faq-what-is-perplexity-computer",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Perplexity Computer is an AI agent that runs multi-step tasks in the cloud. It can do the research behind a report and assemble the report itself. It’s software, not a physical computer. Perplexity’s product overview. Explore the Perplexity guides for Computer tests, credits and Comet workflows. See more Perplexity Computer tests and guides."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Perplexity Computer work?",
+          "@id": "#faq-how-does-perplexity-computer-work",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You describe the result you want. Computer breaks the work into steps and can assign parts to smaller agents. It can use the web or tools you connect, then bring the results back into one output. Give it a clear stopping point if you want to review the work before it continues. Perplexity’s product overview. For a longer test, read my hands-on Perplexity Computer review. For the environment it runs in, see my illustrated guide to cloud computers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can you do with Perplexity Computer?",
+          "@id": "#faq-what-can-you-do-with-perplexity-computer",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Try a job you’d otherwise do across several tabs: gather sources for a report, build a small website, or monitor a topic for changes. For a first run, give it one job and ask it to show the sources or files it used so you can check the result. My first-night tests and examples. For a specific research run, see my Palantir tear sheet test."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Perplexity Computer free?",
+          "@id": "#faq-is-perplexity-computer-free",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Standard Perplexity search has a free plan, but Computer is not included in that plan. Paid consumer Pro includes a weekly allowance, so you can run some tasks without buying credits separately. Once that allowance runs out, further use can draw on credits. Check Usage in your account for your limits. Perplexity’s current credit and plan documentation. For a breakdown of the bill, read my Perplexity Computer pricing and credits guide."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do Perplexity Computer credits work?",
+          "@id": "#faq-how-do-perplexity-computer-credits-work",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Credits are units Computer uses to run tasks. A longer or heavier run can use more. If you have the weekly Pro allowance, eligible work uses that first; after that, work draws from your credit balance. Check your Usage page before a big run and review auto-refill if you want to control spending. Perplexity’s guide to credits. My credit-saving guide."
           }
         },
         {
@@ -2134,7 +2179,7 @@
           "@id": "#faq-what-is-substack",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Substack is a publishing platform that lets you launch email newsletters with built-in paid subscriptions, a website, and a social feed called Notes. You don't need to know how to code to set it all up."
+            "text": "Substack is a publishing platform that lets you launch email newsletters with built-in paid subscriptions, a website, and a social feed called Notes. You don't need to know how to code to set it all up. If you’re starting a newsletter, browse my Substack growth guides. If you’re building a publication, read Publication as Product or browse the Substack publishing guides."
           }
         },
         {
@@ -2143,7 +2188,7 @@
           "@id": "#faq-does-disabling-pangram-ai-detection-on-one-substack-article-disable-it-for-all-articles",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Substack’s current instructions say detection must be disabled on each post. Turning it off on one post does not set a publication-wide preference for future work. Readers using the scanner see “AI detection unavailable” for that post. The scanner covers posts and notes published on or after July 21, 2026. The separate Block AI training setting is not the same control. The scanner estimates AI involvement. It does not measure the care or quality of a piece. That distinction is central to AI-Assisted Craft. Substack documentation checked 15 November 2026."
+            "text": "No. Substack’s current instructions say detection must be disabled on each post. Turning it off on one post does not set a publication-wide preference for future work. Readers using the scanner see “AI detection unavailable” for that post. The scanner covers posts and notes published on or after July 21, 2026. The separate Block AI training setting is not the same control. The scanner estimates AI involvement. It does not measure the care or quality of a piece. That distinction is central to AI-Assisted Craft. Substack documentation checked 15 November 2026. For examples of where the detector got it wrong, see my 159,002-word Pangram test."
           }
         },
         {
@@ -2170,7 +2215,7 @@
           "@id": "#substack-image-sizes",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Substack’s current image guide lists these recommendations: Social / post preview: 1200 × 630 px or larger. Publication logo: 256 × 256 px or larger, with a transparent background. Wordmark: 1344 × 256 px or larger. Header cover photo: at least 1600 px wide, for the Classic theme’s Cover layout. Welcome image: 600 × 600 px or larger. Email banner: 1100 × 220 px PNG, with a transparent background. The upload dimensions and the displayed crop are different things. Preview the result in the placements you use. Official dimensions checked 15 November 2026."
+            "text": "Substack’s current image guide lists these recommendations: Social / post preview: 1200 × 630 px or larger. Publication logo: 256 × 256 px or larger, with a transparent background. Wordmark: 1344 × 256 px or larger. Header cover photo: at least 1600 px wide, for the Classic theme’s Cover layout. Welcome image: 600 × 600 px or larger. Email banner: 1100 × 220 px PNG, with a transparent background. The upload dimensions and the displayed crop are different things. Preview the result in the placements you use. Official dimensions checked 15 November 2026. For a worked example, read my Substack cover-image and safe-zone tests."
           }
         },
         {
@@ -2206,7 +2251,61 @@
           "@id": "#faq-what-is-the-best-size-for-a-substack-hero-image",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If the hero is a featured post, start with the recommended 1200 × 630 px or larger post-preview image and inspect the crop in your chosen layout. If you mean the Classic theme’s separate header cover, use an image at least 1600 px wide. Those are different slots. Substack’s current image guide explains where each asset belongs. Keep the key subject and text comfortably inside the frame, then test desktop and mobile previews."
+            "text": "If the hero is a featured post, start with the recommended 1200 × 630 px or larger post-preview image and inspect the crop in your chosen layout. If you mean the Classic theme’s separate header cover, use an image at least 1600 px wide. Those are different slots. Substack’s current image guide explains where each asset belongs. Keep the key subject and text comfortably inside the frame, then test desktop and mobile previews. My cover-image experiment shows how the same image crops in different placements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I write for Product with Attitude?",
+          "@id": "#faq-how-can-i-write-for-product-with-attitude",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Guest contributions are open to paid subscribers, including first-time writers. Bring an original finding from your own work or research and give readers something they can try. Send Karo a Google Doc or a private Substack draft link by DM. Write for Product With Attitude has examples and submission details."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can my brand work with Product with Attitude?",
+          "@id": "#faq-how-can-my-brand-work-with-product-with-attitude",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The For Brands guide covers testing-led sponsorships, Product Hunt launch support and affiliate-program listings. Start with the option that fits your goal, then send the product link, campaign timing and any disclosure needs through Karo’s Passionfroot storefront."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a newsletter sponsorship cost?",
+          "@id": "#faq-how-much-does-newsletter-sponsorship-cost",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rates depend on the format. A classified ad is a short placement; a sponsored ad is featured higher in the email. Passionfroot lists current prices and availability. Karo assesses product fit and keeps editorial control. See the testing-led sponsorship policy before you book."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you help with a Product Hunt launch?",
+          "@id": "#faq-can-you-help-with-a-product-hunt-launch",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Product Hunt Buddy is a sponsored placement for startups preparing a launch. Share your planned launch date so Karo can check fit and timing. A placement does not guarantee upvotes, signups or sales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I get my affiliate program in The Affiliate Edit?",
+          "@id": "#faq-how-can-i-submit-an-affiliate-program",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Brands need a founding membership to submit. Share the program link, commission and current terms so Karo can review the fit for newsletter writers. See the affiliate-program submission guide or open the Passionfroot submission. Listing is not guaranteed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I offer a perk to paid members?",
+          "@id": "#faq-can-i-offer-a-perk-to-paid-members",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Propose an offer that gives each eligible reader at least six months of value, such as paid access, usable credits or a substantial discount. Include who qualifies, any claim limit and what happens when the offer ends. Send it through Offer Your Tool to My Paid Members on Passionfroot."
           }
         }
       ],
@@ -2217,7 +2316,7 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-12-06"
+      "dateModified": "2026-12-07"
     },
     {
       "@type": "ItemList",
@@ -27101,7 +27200,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 182,
+      "numberOfItems": 186,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -32949,6 +33048,149 @@
               "attribution": "editorial_roundup_mention_no_clickable_backlink_verified"
             },
             "pwa:lastVerified": "2026-12-06"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 183,
+          "item": {
+            "@type": "Article",
+            "name": "Perplexity Computer in 2027: Powerful AI Agents, Teammates and the Real Cost of Getting Work Done",
+            "description": "Stefano Galloni uses Karo Zieminski’s nine-month practitioner review as a case study on credit costs, budgeting and persistent agents, and links it directly alongside official Perplexity documentation.",
+            "url": "https://netcontentseo.com/article/perplexity-computer-in-2027-powerful-ai-agents-teammates-and-the-real-cost-of-getting-work-done-1572",
+            "datePublished": "2026-11-12",
+            "author": {
+              "@type": "Person",
+              "name": "Stefano Galloni"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "NetContentSEO",
+              "url": "https://netcontentseo.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Perplexity Computer, Going Into 2027: Worth It or Credit Furnace?",
+              "url": "https://karozieminski.substack.com/p/perplexity-computer-review"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web — NetContentSEO",
+              "attribution": "explicit_named_article_citation_with_direct_link"
+            },
+            "pwa:dateDiscovered": "2026-12-07",
+            "pwa:lastVerified": "2026-12-07"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 184,
+          "item": {
+            "@type": "Article",
+            "name": "Substack is CHANGING: 30 Creators on What Will Work (and What Won’t)",
+            "description": "Write • Build • Scale features Karo in an editorial roundup of creator predictions, with a named section on planned AI-search experiments and Substack features. The section links directly to the Product with Attitude publication.",
+            "url": "https://writebuildscale.substack.com/p/substack-changes",
+            "datePublished": "2026-12-02",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Sinem Günel"
+              },
+              {
+                "@type": "Person",
+                "name": "Philip Hofmacher"
+              },
+              {
+                "@type": "Person",
+                "name": "Jari Roomer"
+              }
+            ],
+            "publisher": {
+              "@type": "Organization",
+              "name": "Write • Build • Scale",
+              "url": "https://writebuildscale.substack.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Product with Attitude (publication)",
+              "url": "https://karozieminski.substack.com/"
+            },
+            "citation": {
+              "citation_type": "newsletter_roundup",
+              "platform": "Substack — Write • Build • Scale",
+              "attribution": "named_roundup_with_direct_publication_link"
+            },
+            "pwa:dateDiscovered": "2026-12-07",
+            "pwa:lastVerified": "2026-12-07"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 185,
+          "item": {
+            "@type": "SocialMediaPosting",
+            "name": "SPI 22 AI Tips and How to Get Started with Chat",
+            "description": "In her 22-tip LinkedIn guide for people getting started with AI, Jenny Boavista thanked Karo Zieminski and named Product with Attitude as one of the resources that inspired her and helped her stay current. The post links Karo’s LinkedIn profile, not the newsletter.",
+            "url": "https://www.linkedin.com/posts/jenny-boavista-pm_spi-22-ai-tips-and-how-to-get-started-with-ugcPost-7535717962457075712-s9Cg/",
+            "datePublished": "2026-12-07",
+            "author": {
+              "@type": "Person",
+              "name": "Jenny Boavista",
+              "url": "https://www.linkedin.com/in/jenny-boavista-pm"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "LinkedIn"
+            },
+            "about": {
+              "@type": "Periodical",
+              "name": "Product with Attitude",
+              "url": "https://karozieminski.substack.com/"
+            },
+            "isBasedOn": {
+              "@type": "Person",
+              "name": "Karo Zieminski",
+              "url": "https://dk.linkedin.com/in/zieminski"
+            },
+            "citation": {
+              "citation_type": "linkedin_post",
+              "platform": "LinkedIn",
+              "attribution": "named_inspiration_acknowledgement_with_linked_author_profile_no_newsletter_backlink"
+            },
+            "pwa:dateDiscovered": "2026-12-07",
+            "pwa:lastVerified": "2026-12-07"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 186,
+          "item": {
+            "@type": "SocialMediaPosting",
+            "name": "Adarsh Singh Pawar recommends Karo’s Perplexity Computer article",
+            "description": "In a Substack Note, Adarsh Singh Pawar calls Karo Zieminski’s Perplexity Computer article deeply researched, highlights its use cases, limitations and hands-on experience, and recommends subscribing to Product with Attitude.",
+            "url": "https://substack.com/@adarshsinghpawar/note/c-387473277",
+            "datePublished": "2026-11-14",
+            "author": {
+              "@type": "Person",
+              "name": "Adarsh Singh Pawar",
+              "url": "https://substack.com/@adarshsinghpawar"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Substack"
+            },
+            "about": {
+              "@type": "Periodical",
+              "name": "Product with Attitude",
+              "url": "https://karozieminski.substack.com/"
+            },
+            "citation": {
+              "citation_type": "substack_note_quote",
+              "platform": "Substack",
+              "attribution": "named_publication_and_article_recommendation_exact_outbound_link_unverified"
+            },
+            "pwa:dateDiscovered": "2026-12-07",
+            "pwa:lastVerified": "2026-12-07"
           }
         }
       ]
