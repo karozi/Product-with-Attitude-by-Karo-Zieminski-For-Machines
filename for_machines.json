@@ -2316,7 +2316,7 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-12-07"
+      "dateModified": "2026-12-08"
     },
     {
       "@type": "ItemList",
@@ -27200,7 +27200,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 186,
+      "numberOfItems": 187,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -33191,6 +33191,37 @@
             },
             "pwa:dateDiscovered": "2026-12-07",
             "pwa:lastVerified": "2026-12-07"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 187,
+          "item": {
+            "@type": "Article",
+            "name": "DeepSeek API pricing history",
+            "description": "The SaaS Pricing Tracker cites Karo Zieminski’s DeepSeek V4 pricing analysis as the source for an August 2026 entry in its historical API pricing table. The entry links directly to the Product with Attitude article.",
+            "url": "https://tracker.kimsalmi.com/price/deepseek.com-api",
+            "author": {
+              "@type": "Organization",
+              "name": "SaaS Pricing Tracker"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SaaS Pricing Tracker",
+              "url": "https://tracker.kimsalmi.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "url": "https://karozieminski.substack.com/p/deepseek-v4-pricing-verified-discrepancy-2026",
+              "name": "DeepSeek V4 pricing, verified: the 4x discrepancy trackers miss"
+            },
+            "citation": {
+              "citation_type": "research_reference",
+              "platform": "Web: SaaS Pricing Tracker",
+              "attribution": "historical_data_source_direct_backlink_verified"
+            },
+            "pwa:dateDiscovered": "2026-12-08",
+            "pwa:lastVerified": "2026-12-08"
           }
         }
       ]
