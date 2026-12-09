@@ -2112,6 +2112,15 @@
         },
         {
           "@type": "Question",
+          "name": "Who made Claude Code?",
+          "@id": "#faq-who-made-claude-code",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Boris Cherny and the team at Anthropic built Claude Code. Anthropic’s origin story features Cherny alongside Cat Wu and Cal Rueb. For a practical example, read how Boris Cherny uses Claude Code."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "What is Perplexity Computer?",
           "@id": "#faq-what-is-perplexity-computer",
           "acceptedAnswer": {
@@ -2316,7 +2325,7 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-12-08"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "ItemList",
@@ -27200,7 +27209,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 187,
+      "numberOfItems": 188,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -33222,6 +33231,44 @@
             },
             "pwa:dateDiscovered": "2026-12-08",
             "pwa:lastVerified": "2026-12-08"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 188,
+          "item": {
+            "@type": "Article",
+            "name": "Women Rising: Your Best Post is Hiding From Google",
+            "description": "Code Like a Girl and Jenny Ouyang discuss Karo Zieminski’s AI search experiment, including the subscriber results and her advice on original evidence. The article links directly to the Product with Attitude guide.",
+            "url": "https://codelikeagirl.substack.com/p/substack-seo-google-ai-search",
+            "datePublished": "2026-10-05",
+            "author": [
+              {
+                "@type": "Organization",
+                "name": "Code Like a Girl"
+              },
+              {
+                "@type": "Person",
+                "name": "Jenny Ouyang"
+              }
+            ],
+            "publisher": {
+              "@type": "Organization",
+              "name": "Code Like a Girl",
+              "url": "https://codelikeagirl.substack.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "url": "https://karozieminski.substack.com/p/get-cited-ai-search-google-ai-overviews",
+              "name": "Get AI Recommended. AI Search Brought Me 51 Subscribers in 60 Days. And It Wasn’t LLMs.txt."
+            },
+            "citation": {
+              "citation_type": "editorial_reference",
+              "platform": "Substack",
+              "attribution": "editorial_discussion_and_direct_article_backlink_verified"
+            },
+            "pwa:dateDiscovered": "2026-12-09",
+            "pwa:lastVerified": "2026-12-09"
           }
         }
       ]

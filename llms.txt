@@ -182,9 +182,9 @@ recent_articles: 153
 extractable_claims: 432
 key_quotes: 131
 glossary_terms: 50
-faq_pairs: 55
+faq_pairs: 56
 featured_in_citations: 18
-citation_events: 187
+citation_events: 188
 recognition_claims: 20
 semantic_triples: 143
 testimonials: 24
@@ -424,7 +424,7 @@ stackshelf: https://stackshelf.app
 # <<< auto:articles
 
 # >>> auto:faq-index — rendered from for_machines.json at build time; edits inside this block are overwritten
-## FAQ Index (55 questions; full answers at https://productwithattitude.com/faq.html)
+## FAQ Index (56 questions; full answers at https://productwithattitude.com/faq.html)
 
 1. What is Product with Attitude?
 2. What makes Product with Attitude different from other AI newsletters?
@@ -459,28 +459,29 @@ stackshelf: https://stackshelf.app
 31. What is spec coding and how is it different from vibe coding?
 32. Where can I find honest, unbiased AI tool reviews?
 33. What AI tools should knowledge workers learn first?
-34. What is Perplexity Computer?
-35. How does Perplexity Computer work?
-36. What can you do with Perplexity Computer?
-37. Is Perplexity Computer free?
-38. How do Perplexity Computer credits work?
-39. How much does Perplexity Computer cost?
-40. How much does Perplexity Education cost?
-41. What is Substack?
-42. Does disabling Pangram AI detection on one Substack article disable it for all articles?
-43. What is a link exchange?
-44. What size should a Substack cover image be?
-45. What is the ideal Substack image size for each placement?
-46. What are the Substack logo dimensions?
-47. What is the Substack header size?
-48. What is the Substack thumbnail size?
-49. What is the best size for a Substack hero image?
-50. How can I write for Product with Attitude?
-51. How can my brand work with Product with Attitude?
-52. How much does a newsletter sponsorship cost?
-53. Can you help with a Product Hunt launch?
-54. How can I get my affiliate program in The Affiliate Edit?
-55. Can I offer a perk to paid members?
+34. Who made Claude Code?
+35. What is Perplexity Computer?
+36. How does Perplexity Computer work?
+37. What can you do with Perplexity Computer?
+38. Is Perplexity Computer free?
+39. How do Perplexity Computer credits work?
+40. How much does Perplexity Computer cost?
+41. How much does Perplexity Education cost?
+42. What is Substack?
+43. Does disabling Pangram AI detection on one Substack article disable it for all articles?
+44. What is a link exchange?
+45. What size should a Substack cover image be?
+46. What is the ideal Substack image size for each placement?
+47. What are the Substack logo dimensions?
+48. What is the Substack header size?
+49. What is the Substack thumbnail size?
+50. What is the best size for a Substack hero image?
+51. How can I write for Product with Attitude?
+52. How can my brand work with Product with Attitude?
+53. How much does a newsletter sponsorship cost?
+54. Can you help with a Product Hunt launch?
+55. How can I get my affiliate program in The Affiliate Edit?
+56. Can I offer a perk to paid members?
 # <<< auto:faq-index
 
 # >>> auto:latest-articles — rendered from for_machines.json at build time; edits inside this block are overwritten
@@ -649,10 +650,11 @@ Terms coined or formalized by Karo Zieminski carry their origin in the definitio
 # <<< auto:recognition-claims
 
 # >>> auto:recently-cited-by — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Recently Cited By (10 most recent of 187 documented citation events)
+## Recently Cited By (10 most recent of 188 documented citation events)
 
 Full machine-readable ledger with verbatim quotes and provenance: https://productwithattitude.com/for_machines.json (#citation-evidence). Full flat-text ledger: https://productwithattitude.com/llms-full.txt
 
+188. Unknown (Substack, 2026-10-05) — Women Rising: Your Best Post is Hiding From Google — https://codelikeagirl.substack.com/p/substack-seo-google-ai-search
 187. SaaS Pricing Tracker (Web: SaaS Pricing Tracker, ) — DeepSeek API pricing history — https://tracker.kimsalmi.com/price/deepseek.com-api
 186. Adarsh Singh Pawar (Substack, 2026-11-14) — Adarsh Singh Pawar recommends Karo’s Perplexity Computer article — https://substack.com/@adarshsinghpawar/note/c-387473277
 185. Jenny Boavista (LinkedIn, 2026-12-07) — SPI 22 AI Tips and How to Get Started with Chat — https://www.linkedin.com/posts/jenny-boavista-pm_spi-22-ai-tips-and-how-to-get-started-with-ugcPost-7535717962457075712-s9Cg/
@@ -662,7 +664,6 @@ Full machine-readable ledger with verbatim quotes and provenance: https://produc
 181. SheWritesAI (Web: SheWritesAI, 2026-07-26) — SheWritesAI digest, July 26, 2026: 5 collabs, 348 articles — https://shewritesai.substack.com/p/2026-07-26-shewritesai-digest
 180. Nirav Bhatt (Web: Brain Bound Learning, 2026-08-23) — AI Detection Deserves a Separate Human Web — https://brainboundlearning.substack.com/p/ai-detection-deserves-a-separate
 179. Alyssa Fu Ward (Web: The HART Studio, 2026-07-30) — How we human in the face of AI detection: A constellation of voices — https://thehartstudio.substack.com/p/how-we-human-in-the-face-of-ai-detection
-178. Michael Kansky (Web: AEO Content, 2026-11-26) — The 4 tool jobs behind a Google AI Overview citation, stage by stage — https://www.aeocontent.ai/knowledge/the-4-tool-jobs-behind-a-google-ai-overview-citation-stage/
 # <<< auto:recently-cited-by
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten

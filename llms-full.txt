@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 137 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-08.
+> 137 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-09.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -5228,7 +5228,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 187 citation events, source-attributed)
+## Documented Citation Ledger (all 188 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6300,6 +6300,11 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    DeepSeek API pricing history
    url: https://tracker.kimsalmi.com/price/deepseek.com-api
    cites: DeepSeek V4 pricing, verified: the 4x discrepancy trackers miss — https://karozieminski.substack.com/p/deepseek-v4-pricing-verified-discrepancy-2026
+
+188. Unknown — Substack — 2026-10-05
+   Women Rising: Your Best Post is Hiding From Google
+   url: https://codelikeagirl.substack.com/p/substack-seo-google-ai-search
+   cites: Get AI Recommended. AI Search Brought Me 51 Subscribers in 60 Days. And It Wasn’t LLMs.txt. — https://karozieminski.substack.com/p/get-cited-ai-search-google-ai-overviews
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten
