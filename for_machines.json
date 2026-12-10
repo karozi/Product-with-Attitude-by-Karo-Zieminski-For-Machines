@@ -2325,7 +2325,7 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-10"
     },
     {
       "@type": "ItemList",
@@ -27209,7 +27209,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 188,
+      "numberOfItems": 190,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -33269,6 +33269,69 @@
             },
             "pwa:dateDiscovered": "2026-12-09",
             "pwa:lastVerified": "2026-12-09"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 189,
+          "item": {
+            "@type": "SocialMediaPosting",
+            "name": "Esmee Peters recommends Karo’s publication-as-product article",
+            "description": "In a Substack Note for her Advent calendar, Esmee Peters recommends Karo Zieminski’s article about applying product management to growing a publication.",
+            "url": "https://substack.com/@esmeepeters/note/c-409242020",
+            "author": {
+              "@type": "Person",
+              "name": "Esmee Peters",
+              "url": "https://substack.com/@esmeepeters"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Substack"
+            },
+            "about": {
+              "@type": "Periodical",
+              "name": "Product with Attitude",
+              "url": "https://karozieminski.substack.com/"
+            },
+            "citation": {
+              "citation_type": "substack_note_quote",
+              "platform": "Substack",
+              "attribution": "named_article_recommendation_exact_outbound_link_unverified"
+            },
+            "pwa:dateDiscovered": "2026-12-10",
+            "pwa:lastVerified": "2026-12-10"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 190,
+          "item": {
+            "@type": "Article",
+            "name": "What 2 Years on Substack Taught Me About Writing Online",
+            "description": "Jenny Ouyang names Karo of Product with Attitude as someone she learns from about supporting other creators. The article links to Karo’s Substack profile.",
+            "url": "https://buildtolaunch.substack.com/p/2-years-on-substack-writing-online",
+            "datePublished": "2026-12-09",
+            "author": {
+              "@type": "Person",
+              "name": "Jenny Ouyang"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Build to Launch",
+              "url": "https://buildtolaunch.substack.com/"
+            },
+            "about": {
+              "@type": "Periodical",
+              "name": "Product with Attitude",
+              "url": "https://karozieminski.substack.com/"
+            },
+            "citation": {
+              "citation_type": "editorial_reference",
+              "platform": "Substack",
+              "attribution": "editorial_mention_with_author_profile_link"
+            },
+            "pwa:dateDiscovered": "2026-12-10",
+            "pwa:lastVerified": "2026-12-10"
           }
         }
       ]

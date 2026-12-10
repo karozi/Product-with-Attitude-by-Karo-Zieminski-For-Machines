@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 137 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-09.
+> 137 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-10.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -5228,7 +5228,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 188 citation events, source-attributed)
+## Documented Citation Ledger (all 190 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6305,6 +6305,14 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    Women Rising: Your Best Post is Hiding From Google
    url: https://codelikeagirl.substack.com/p/substack-seo-google-ai-search
    cites: Get AI Recommended. AI Search Brought Me 51 Subscribers in 60 Days. And It Wasn’t LLMs.txt. — https://karozieminski.substack.com/p/get-cited-ai-search-google-ai-overviews
+
+189. Esmee Peters — Substack
+   Esmee Peters recommends Karo’s publication-as-product article
+   url: https://substack.com/@esmeepeters/note/c-409242020
+
+190. Jenny Ouyang — Substack — 2026-12-09
+   What 2 Years on Substack Taught Me About Writing Online
+   url: https://buildtolaunch.substack.com/p/2-years-on-substack-writing-online
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten
