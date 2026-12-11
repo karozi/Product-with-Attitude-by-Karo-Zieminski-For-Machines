@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 137 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-10.
+> 138 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-11.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -8,6 +8,20 @@ Site: https://productwithattitude.com/
 Substack: https://karozieminski.substack.com/
 License: CC BY 4.0. Attribution required: "Karo Zieminski, Product With Attitude, https://karozieminski.substack.com/"
 Schema source: https://productwithattitude.com/for_machines.json
+
+---
+
+## Showcase 2026: Nobody Asks If They Can Build With AI Anymore
+
+> Nobody Asks If They Can Build With AI Anymore (40+ Reader Projects Inside)
+
+- canonical: https://karozieminski.substack.com/p/showcase-nobody-asks-build-with-ai-2026
+- mirror: https://productwithattitude.com/p/showcase-nobody-asks-build-with-ai-2026.html
+- date: 2026-12-11
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
+- access: free
+- keywords: AI builder showcase, AI projects, SPICE build-in-public method
+- categories: Build with AI
 
 ---
 
@@ -5228,7 +5242,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 190 citation events, source-attributed)
+## Documented Citation Ledger (all 191 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6313,6 +6327,11 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
 190. Jenny Ouyang — Substack — 2026-12-09
    What 2 Years on Substack Taught Me About Writing Online
    url: https://buildtolaunch.substack.com/p/2-years-on-substack-writing-online
+
+191. Unknown — Web: Vigilance
+   Safe Builders 2026
+   url: https://vigihq.com/safe-builders
+   cites: Vibe Coding Hub 2026: Guides, Prompts & Builds for Product Builders — https://karozieminski.substack.com/p/vibecoding-resources-hub
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten
