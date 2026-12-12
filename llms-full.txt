@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 138 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-11.
+> 138 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-12.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -5242,7 +5242,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 191 citation events, source-attributed)
+## Documented Citation Ledger (all 192 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6332,6 +6332,11 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    Safe Builders 2026
    url: https://vigihq.com/safe-builders
    cites: Vibe Coding Hub 2026: Guides, Prompts & Builds for Product Builders — https://karozieminski.substack.com/p/vibecoding-resources-hub
+
+192. Unknown — Web: data-centered — 2026-09-03
+   Daily Scan: September 3, 2026
+   url: https://data-centered.com/journal/daily-briefing.html
+   cites: Claude Fable 5.1: What Chinese Coverage Says and English Doesn't — https://karozieminski.substack.com/p/claude-fable-5-1-chinese-vs-english-coverage
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten

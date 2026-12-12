@@ -2325,7 +2325,7 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-12-11"
+      "dateModified": "2026-12-12"
     },
     {
       "@type": "ItemList",
@@ -27231,7 +27231,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 191,
+      "numberOfItems": 192,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -33381,6 +33381,34 @@
             },
             "pwa:dateDiscovered": "2026-12-11",
             "pwa:lastVerified": "2026-12-11"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 192,
+          "item": {
+            "@type": "Article",
+            "name": "Daily Scan: September 3, 2026",
+            "description": "The data-centered roundup links to Karo Zieminski’s analysis of Chinese-language coverage of Claude Fable 5.1 and highlights its sample of 136 queries.",
+            "url": "https://data-centered.com/journal/daily-briefing.html",
+            "datePublished": "2026-09-03",
+            "publisher": {
+              "@type": "Organization",
+              "name": "data-centered",
+              "url": "https://data-centered.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Claude Fable 5.1: What Chinese Coverage Says and English Doesn't",
+              "url": "https://karozieminski.substack.com/p/claude-fable-5-1-chinese-vs-english-coverage"
+            },
+            "citation": {
+              "citation_type": "editorial_roundup",
+              "platform": "Web: data-centered",
+              "attribution": "named_roundup_with_direct_article_backlink"
+            },
+            "pwa:dateDiscovered": "2026-12-12",
+            "pwa:lastVerified": "2026-12-12"
           }
         }
       ]
