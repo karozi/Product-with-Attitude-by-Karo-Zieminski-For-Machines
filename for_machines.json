@@ -2325,7 +2325,7 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-12-12"
+      "dateModified": "2026-12-13"
     },
     {
       "@type": "ItemList",
@@ -33362,8 +33362,10 @@
           "item": {
             "@type": "Article",
             "name": "Safe Builders 2026",
-            "description": "Vigilance recognized Karo Zieminski in its Safe Builders 2026 roundup for teaching builders to check authentication and data access rules in AI-generated code. Her entry links directly to the Vibe Coding Hub.",
+            "description": "Featured by Vigilance for showing builders how to check authentication and data rules in AI-generated code before they ship it.",
             "url": "https://vigihq.com/safe-builders",
+            "pwa:featured": true,
+            "pwa:sourceUrl": "https://vigihq.com/safe-builders#karo-zieminski",
             "publisher": {
               "@type": "Organization",
               "name": "Vigilance",
