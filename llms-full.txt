@@ -5242,7 +5242,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 192 citation events, source-attributed)
+## Documented Citation Ledger (all 193 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6337,6 +6337,11 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    Daily Scan: September 3, 2026
    url: https://data-centered.com/journal/daily-briefing.html
    cites: Claude Fable 5.1: What Chinese Coverage Says and English Doesn't — https://karozieminski.substack.com/p/claude-fable-5-1-chinese-vs-english-coverage
+
+193. Katharine Gallagher — Substack: Learn, Grow, Monetize — 2026-10-22
+   I’ve Mapped Substack’s Hidden Distribution Layer: The 27 Chats, Boosts and Sharing Communities Helping Writers Get Seen
+   url: https://learngrowmonetize.substack.com/p/ive-mapped-substacks-hidden-distribution
+   cites: Product with Attitude — https://karozieminski.substack.com/
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten

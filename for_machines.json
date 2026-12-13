@@ -27231,7 +27231,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 192,
+      "numberOfItems": 193,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -33411,6 +33411,38 @@
             },
             "pwa:dateDiscovered": "2026-12-12",
             "pwa:lastVerified": "2026-12-12"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 193,
+          "item": {
+            "@type": "Article",
+            "name": "I’ve Mapped Substack’s Hidden Distribution Layer: The 27 Chats, Boosts and Sharing Communities Helping Writers Get Seen",
+            "description": "Katharine Gallagher’s editorial roundup profiles Product with Attitude’s Friday Boost, explaining how members shared one post and gave feedback to other writers.",
+            "url": "https://learngrowmonetize.substack.com/p/ive-mapped-substacks-hidden-distribution",
+            "datePublished": "2026-10-22",
+            "author": {
+              "@type": "Person",
+              "name": "Katharine Gallagher"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Learn, Grow, Monetize",
+              "url": "https://learngrowmonetize.substack.com/"
+            },
+            "isBasedOn": {
+              "@type": "WebSite",
+              "name": "Product with Attitude",
+              "url": "https://karozieminski.substack.com/"
+            },
+            "citation": {
+              "citation_type": "editorial_roundup",
+              "platform": "Substack: Learn, Grow, Monetize",
+              "attribution": "named_roundup_with_direct_publication_backlink"
+            },
+            "pwa:dateDiscovered": "2026-12-13",
+            "pwa:lastVerified": "2026-12-13"
           }
         }
       ]
