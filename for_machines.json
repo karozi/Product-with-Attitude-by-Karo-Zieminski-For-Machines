@@ -1872,7 +1872,7 @@
           "@id": "#learning-paths",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pick the job you want to get better at. The collections have grown beyond the original five-track map: Critical AI Literacy: evaluate AI systems and protect your judgment. Build with AI: build workflows, prototypes, and tools. Design with AI: explore visual work, interfaces, and creative methods. Substack Growth: build a publication and community. For agent-building, Claude, Perplexity, and AI-search collections, use the full Start here guide. You do not have to complete one track before opening another. For a hands-on design project, try the Conceptual Diptych prompt or pick one of the 32 product design skills for ChatGPT Work. Browse more guides by topic."
+            "text": "Pick the job you want to get better at. The collections have grown beyond the original five-track map: Critical AI Literacy: evaluate AI systems and protect your judgment. Build with AI: build workflows, prototypes, and tools. Design with AI: explore visual work, interfaces, and creative methods. Substack Growth: build a publication and community. For agent-building, Claude, Perplexity, and AI-search collections, use the full Start here guide. You do not have to complete one track before opening another. For a hands-on design project, try the Conceptual Diptych prompt, Fine Detail Image Prompts: Coloured Pencil Wildlife on Warm Paper, or one of the 32 product design skills for ChatGPT Work. Browse more guides by topic."
           }
         },
         {
@@ -2325,7 +2325,7 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-12-13"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "ItemList",
@@ -14663,11 +14663,41 @@
       "inLanguage": "en",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "itemListOrder": "https://schema.org/ItemListOrderDescending",
-      "numberOfItems": 2,
+      "numberOfItems": 3,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
+          "item": {
+            "@type": "BlogPosting",
+            "@id": "https://productwithattitude.com/articles/what-is-perplexity-computer",
+            "headline": "What Is Perplexity Computer?",
+            "url": "https://productwithattitude.com/articles/what-is-perplexity-computer",
+            "description": "Perplexity Computer is a cloud-based AI agent that can research, build, and monitor tasks. See what I built with it and what nine months of use taught me.",
+            "datePublished": "2026-12-14",
+            "dateModified": "2026-12-14",
+            "isAccessibleForFree": true,
+            "inLanguage": "en",
+            "license": "https://creativecommons.org/licenses/by/4.0/",
+            "author": {
+              "@type": "Person",
+              "name": "Karo Zieminski",
+              "url": "https://productwithattitude.com/about"
+            },
+            "subjectOf": {
+              "@type": "CreativeWork",
+              "url": "https://productwithattitude.com/articles/what-is-perplexity-computer.json",
+              "encodingFormat": "application/json"
+            },
+            "keywords": [
+              "Perplexity Computer",
+              "AI agents"
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
           "item": {
             "@type": "BlogPosting",
             "@id": "https://productwithattitude.com/articles/claude-fable-5-2-design-motion-tests-prompts",
@@ -14699,7 +14729,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 3,
           "item": {
             "@type": "BlogPosting",
             "@id": "https://productwithattitude.com/articles/jev-pricing-cost-per-token",
@@ -27231,7 +27261,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 193,
+      "numberOfItems": 195,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -33443,6 +33473,70 @@
             },
             "pwa:dateDiscovered": "2026-12-13",
             "pwa:lastVerified": "2026-12-13"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 194,
+          "item": {
+            "@type": "Article",
+            "name": "SheWritesAI digest for Dec. 13, 2026: 315 articles",
+            "description": "Karen Smiley’s SheWritesAI digest lists Product with Attitude’s 2026 Builder Showcase first in its Collaborations section and links directly to the article.",
+            "url": "https://shewritesai.substack.com/p/2026-12-13-shewritesai-digest",
+            "datePublished": "2026-12-13",
+            "author": {
+              "@type": "Person",
+              "name": "Karen Smiley"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SheWritesAI",
+              "url": "https://shewritesai.substack.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Showcase 2026: Nobody Asks If They Can Build With AI Anymore",
+              "url": "https://karozieminski.substack.com/p/showcase-nobody-asks-build-with-ai-2026"
+            },
+            "citation": {
+              "citation_type": "editorial_roundup",
+              "platform": "Substack: SheWritesAI",
+              "attribution": "named_roundup_with_direct_article_backlink"
+            },
+            "pwa:dateDiscovered": "2026-12-14",
+            "pwa:lastVerified": "2026-12-14"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 195,
+          "item": {
+            "@type": "Article",
+            "name": "SheWritesAI digest for Dec. 6, 2026: 334 articles",
+            "description": "Karen Smiley’s SheWritesAI digest highlights Karo Zieminski’s design inspiration bookmarks as one of its ten featured articles and links directly to the guide.",
+            "url": "https://shewritesai.substack.com/p/2026-12-06-shewritesai-digest",
+            "datePublished": "2026-12-06",
+            "author": {
+              "@type": "Person",
+              "name": "Karen Smiley"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SheWritesAI",
+              "url": "https://shewritesai.substack.com/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "The Best Iconic and Niche Websites for Creative Inspiration",
+              "url": "https://karozieminski.substack.com/p/iconic-and-niche-design-inspiration-bookmarks"
+            },
+            "citation": {
+              "citation_type": "editorial_roundup",
+              "platform": "Substack: SheWritesAI",
+              "attribution": "named_roundup_with_direct_article_backlink"
+            },
+            "pwa:dateDiscovered": "2026-12-14",
+            "pwa:lastVerified": "2026-12-14"
           }
         }
       ]

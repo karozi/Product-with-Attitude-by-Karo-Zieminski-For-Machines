@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 138 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-13.
+> 138 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-14.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -4489,12 +4489,34 @@ Schema source: https://productwithattitude.com/for_machines.json
 ---
 
 # >>> auto:articles — rendered from content/articles at build time; edits inside this block are overwritten
-## Articles (2 published pages)
+## Articles (3 published pages)
 
 # AI, product thinking, and things worth building. Original articles by Karo Zieminski that didn't make it to Substack.
 # Section index: https://productwithattitude.com/articles/
 # Original articles use self-canonical URLs and BlogPosting + BreadcrumbList JSON-LD.
 # Articles show publication and update dates. Drafts and design samples are excluded.
+
+### What Is Perplexity Computer?
+
+- url: https://productwithattitude.com/articles/what-is-perplexity-computer
+- summary: Perplexity Computer is a cloud-based AI agent that can research, build, and monitor tasks. See what I built with it and what nine months of use taught me.
+- published: 2026-12-14
+- updated: 2026-12-14
+- topics: Perplexity Computer, AI agents
+
+Perplexity Computer is a cloud-based AI agent that carries out multi-step tasks. Give it an outcome, and it can browse the web, gather information, and turn what it finds into a report or a small app. It can also monitor a task in the background.
+
+On my first night with Computer, I built two small apps and put together four research packets. If you’re looking for something to try, start with those examples. If you’re deciding what it’s worth, start with my nine-month review.
+
+## Read next on Substack
+
+- [Perplexity Computer: What I Built in One Night](https://karozieminski.substack.com/p/perplexity-computer-review-examples-guide): See the apps and research I made on launch night.
+- [Perplexity Computer, Going Into 2027: Worth It or Credit Furnace?](https://karozieminski.substack.com/p/perplexity-computer-review): What it cost me after nine months, what still breaks, and what Teammates changed.
+- [Why Your Perplexity Credits Vanish (and How to Make 10K Last)](https://karozieminski.substack.com/p/perplexity-computer-pricing-credits-2026): How I manage credits in daily use.
+
+[Subscribe to Product with Attitude](https://karozieminski.substack.com/subscribe)
+
+Source: [Perplexity’s product overview](https://www.perplexity.ai/products/computer).
 
 ### Claude Fable 5.2 for Designers: 7 Tests, Every Prompt
 
@@ -4912,6 +4934,10 @@ Run a plate of your own and tell me what broke. The breaks are the interesting p
 
 ## You Might Also Enjoy
 
+- [32 Free Product Design Skills for ChatGPT Work](https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work)
+- [What’s in My Bookmarks? The Obscure and Iconic Design Websites That Make Me Want to Make Beautiful Things as a Builder and Writer](https://karozieminski.substack.com/p/iconic-and-niche-design-inspiration-bookmarks)
+- [How and Why to Build Your Design System With ChatGPT Work](https://karozieminski.substack.com/p/chatgpt-work-design-system)
+
 - **[AI-assisted Craft: A Manifesto](https://karozieminski.substack.com/p/ai-assisted-craft-vs-ai-slop)**
 - **[How to Start Building with AI](https://karozieminski.substack.com/p/how-to-start-building-with-ai-2026)**
 
@@ -5242,7 +5268,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 193 citation events, source-attributed)
+## Documented Citation Ledger (all 195 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6342,6 +6368,16 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    I’ve Mapped Substack’s Hidden Distribution Layer: The 27 Chats, Boosts and Sharing Communities Helping Writers Get Seen
    url: https://learngrowmonetize.substack.com/p/ive-mapped-substacks-hidden-distribution
    cites: Product with Attitude — https://karozieminski.substack.com/
+
+194. Karen Smiley — Substack: SheWritesAI — 2026-12-13
+   SheWritesAI digest for Dec. 13, 2026: 315 articles
+   url: https://shewritesai.substack.com/p/2026-12-13-shewritesai-digest
+   cites: Showcase 2026: Nobody Asks If They Can Build With AI Anymore — https://karozieminski.substack.com/p/showcase-nobody-asks-build-with-ai-2026
+
+195. Karen Smiley — Substack: SheWritesAI — 2026-12-06
+   SheWritesAI digest for Dec. 6, 2026: 334 articles
+   url: https://shewritesai.substack.com/p/2026-12-06-shewritesai-digest
+   cites: The Best Iconic and Niche Websites for Creative Inspiration — https://karozieminski.substack.com/p/iconic-and-niche-design-inspiration-bookmarks
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten

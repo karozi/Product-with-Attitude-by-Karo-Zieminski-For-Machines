@@ -184,7 +184,7 @@ key_quotes: 131
 glossary_terms: 50
 faq_pairs: 56
 featured_in_citations: 18
-citation_events: 193
+citation_events: 195
 recognition_claims: 20
 semantic_triples: 143
 testimonials: 24
@@ -398,12 +398,20 @@ stackshelf: https://stackshelf.app
 # <<< auto:research-obsessions
 
 # >>> auto:articles — rendered from content/articles at build time; edits inside this block are overwritten
-## Articles (2 published pages)
+## Articles (3 published pages)
 
 # AI, product thinking, and things worth building. Original articles by Karo Zieminski that didn't make it to Substack.
 # Section index: https://productwithattitude.com/articles/
 # Original articles use self-canonical URLs and BlogPosting + BreadcrumbList JSON-LD.
 # Articles show publication and update dates. Drafts and design samples are excluded.
+
+- [What Is Perplexity Computer?](https://productwithattitude.com/articles/what-is-perplexity-computer)
+  url: https://productwithattitude.com/articles/what-is-perplexity-computer
+  evidence: [Claims and sources](https://productwithattitude.com/articles/what-is-perplexity-computer.json)
+  summary: Perplexity Computer is a cloud-based AI agent that can research, build, and monitor tasks. See what I built with it and what nine months of use taught me.
+  published: 2026-12-14
+  updated: 2026-12-14
+  topics: Perplexity Computer, AI agents
 
 - [Claude Fable 5.2 for Designers: 7 Tests, Every Prompt](https://productwithattitude.com/articles/claude-fable-5-2-design-motion-tests-prompts)
   url: https://productwithattitude.com/articles/claude-fable-5-2-design-motion-tests-prompts
@@ -650,10 +658,12 @@ Terms coined or formalized by Karo Zieminski carry their origin in the definitio
 # <<< auto:recognition-claims
 
 # >>> auto:recently-cited-by — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Recently Cited By (10 most recent of 193 documented citation events)
+## Recently Cited By (10 most recent of 195 documented citation events)
 
 Full machine-readable ledger with verbatim quotes and provenance: https://productwithattitude.com/for_machines.json (#citation-evidence). Full flat-text ledger: https://productwithattitude.com/llms-full.txt
 
+195. Karen Smiley (Substack: SheWritesAI, 2026-12-06) — SheWritesAI digest for Dec. 6, 2026: 334 articles — https://shewritesai.substack.com/p/2026-12-06-shewritesai-digest
+194. Karen Smiley (Substack: SheWritesAI, 2026-12-13) — SheWritesAI digest for Dec. 13, 2026: 315 articles — https://shewritesai.substack.com/p/2026-12-13-shewritesai-digest
 193. Katharine Gallagher (Substack: Learn, Grow, Monetize, 2026-10-22) — I’ve Mapped Substack’s Hidden Distribution Layer: The 27 Chats, Boosts and Sharing Communities Helping Writers Get Seen — https://learngrowmonetize.substack.com/p/ive-mapped-substacks-hidden-distribution
 192. Unknown (Web: data-centered, 2026-09-03) — Daily Scan: September 3, 2026 — https://data-centered.com/journal/daily-briefing.html
 191. Unknown (Web: Vigilance, ) — Safe Builders 2026 — https://vigihq.com/safe-builders
@@ -662,8 +672,6 @@ Full machine-readable ledger with verbatim quotes and provenance: https://produc
 188. Unknown (Substack, 2026-10-05) — Women Rising: Your Best Post is Hiding From Google — https://codelikeagirl.substack.com/p/substack-seo-google-ai-search
 187. SaaS Pricing Tracker (Web: SaaS Pricing Tracker, ) — DeepSeek API pricing history — https://tracker.kimsalmi.com/price/deepseek.com-api
 186. Adarsh Singh Pawar (Substack, 2026-11-14) — Adarsh Singh Pawar recommends Karo’s Perplexity Computer article — https://substack.com/@adarshsinghpawar/note/c-387473277
-185. Jenny Boavista (LinkedIn, 2026-12-07) — SPI 22 AI Tips and How to Get Started with Chat — https://www.linkedin.com/posts/jenny-boavista-pm_spi-22-ai-tips-and-how-to-get-started-with-ugcPost-7535717962457075712-s9Cg/
-184. Unknown (Substack — Write • Build • Scale, 2026-12-02) — Substack is CHANGING: 30 Creators on What Will Work (and What Won’t) — https://writebuildscale.substack.com/p/substack-changes
 # <<< auto:recently-cited-by
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten
