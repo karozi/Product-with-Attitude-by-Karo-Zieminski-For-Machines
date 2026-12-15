@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 138 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-14.
+> 139 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-15.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -8,6 +8,17 @@ Site: https://productwithattitude.com/
 Substack: https://karozieminski.substack.com/
 License: CC BY 4.0. Attribution required: "Karo Zieminski, Product With Attitude, https://karozieminski.substack.com/"
 Schema source: https://productwithattitude.com/for_machines.json
+
+---
+
+## Your Substack About Page, but Make It a Zine Magazine. You've Got 15 Minutes.
+
+- canonical: https://karozieminski.substack.com/p/substack-about-page-zine-claude
+- mirror: https://productwithattitude.com/p/substack-about-page-zine-claude.html
+- date: 2026-12-15
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
+- access: paid
+- keywords: Substack About page, zine magazine, Claude Artifacts
 
 ---
 
