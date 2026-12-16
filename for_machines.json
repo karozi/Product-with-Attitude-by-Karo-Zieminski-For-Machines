@@ -27281,7 +27281,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 195,
+      "numberOfItems": 196,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -33557,6 +33557,37 @@
             },
             "pwa:dateDiscovered": "2026-12-14",
             "pwa:lastVerified": "2026-12-14"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 196,
+          "item": {
+            "@type": "SocialMediaPosting",
+            "name": "She Writes AI’s LinkedIn announcement for the December 6, 2026 digest",
+            "description": "The She Writes AI LinkedIn announcement names Karo Zieminski and Ileana Marcut in its collaboration list and names Karo again among its featured writers. It links to the digest, not directly to Product with Attitude.",
+            "url": "https://www.linkedin.com/posts/sheleadsai-artificialintelligence-ethicalai-share-7535236310782103553-pQsS/",
+            "datePublished": "2026-12-06",
+            "author": {
+              "@type": "Organization",
+              "name": "She Writes AI"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "LinkedIn"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "SheWritesAI digest for Dec. 6, 2026: 334 articles",
+              "url": "https://shewritesai.substack.com/p/2026-12-06-shewritesai-digest"
+            },
+            "citation": {
+              "citation_type": "linkedin_post",
+              "platform": "LinkedIn",
+              "attribution": "named_mention_in_social_announcement_of_existing_digest"
+            },
+            "pwa:dateDiscovered": "2026-12-15",
+            "pwa:lastVerified": "2026-12-15"
           }
         }
       ]

@@ -5279,7 +5279,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 195 citation events, source-attributed)
+## Documented Citation Ledger (all 196 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6389,6 +6389,11 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    SheWritesAI digest for Dec. 6, 2026: 334 articles
    url: https://shewritesai.substack.com/p/2026-12-06-shewritesai-digest
    cites: The Best Iconic and Niche Websites for Creative Inspiration — https://karozieminski.substack.com/p/iconic-and-niche-design-inspiration-bookmarks
+
+196. She Writes AI — LinkedIn — 2026-12-06
+   She Writes AI’s LinkedIn announcement for the December 6, 2026 digest
+   url: https://www.linkedin.com/posts/sheleadsai-artificialintelligence-ethicalai-share-7535236310782103553-pQsS/
+   cites: SheWritesAI digest for Dec. 6, 2026: 334 articles — https://shewritesai.substack.com/p/2026-12-06-shewritesai-digest
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten
