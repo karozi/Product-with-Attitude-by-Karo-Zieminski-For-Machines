@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 140 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-19.
+> 140 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-20.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -5292,7 +5292,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 196 citation events, source-attributed)
+## Documented Citation Ledger (all 197 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6407,6 +6407,12 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    She Writes AI’s LinkedIn announcement for the December 6, 2026 digest
    url: https://www.linkedin.com/posts/sheleadsai-artificialintelligence-ethicalai-share-7535236310782103553-pQsS/
    cites: SheWritesAI digest for Dec. 6, 2026: 334 articles — https://shewritesai.substack.com/p/2026-12-06-shewritesai-digest
+
+197. Karen Smiley — Substack: SheWritesAI — 2026-12-20
+   SheWritesAI digest for Dec. 20, 2026: 332 articles, 5 collaborations
+   url: https://shewritesai.substack.com/p/2026-12-20-shewritesai-digest
+   cites: OpenAI Skydive for Mac Review — https://karozieminski.substack.com/p/openai-skydive-for-mac-review
+   cites: Your Substack About Page, but Make It a Zine Magazine — https://karozieminski.substack.com/p/substack-about-page-zine-claude
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten
