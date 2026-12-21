@@ -2325,7 +2325,7 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-12-20"
+      "dateModified": "2026-12-21"
     },
     {
       "@type": "ItemList",
@@ -27304,7 +27304,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 198,
+      "numberOfItems": 200,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -33681,6 +33681,71 @@
             },
             "pwa:dateDiscovered": "2026-12-20",
             "pwa:lastVerified": "2026-12-20"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 199,
+          "item": {
+            "@type": "Article",
+            "name": "Perplexity Kosten 2026: Pro, Max, Credits und MwSt.",
+            "description": "In its guide to Perplexity pricing in Germany, GEO Toolbox cites Product with Attitude’s credit-saving guide for a reader-reported example of a high-credit task and distinguishes the anecdote from a measured benchmark.",
+            "url": "https://geotoolbox.ai/de/blog/perplexity-kosten",
+            "datePublished": "2026-10-24",
+            "dateModified": "2026-12-09",
+            "author": {
+              "@type": "Person",
+              "name": "Samy Ben Sadok"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "GEO Toolbox",
+              "url": "https://geotoolbox.ai/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "How to Save Credits in Perplexity Computer (2026 Guide)",
+              "url": "https://karozieminski.substack.com/p/save-credits-perplexity-computer"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: GEO Toolbox",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:lastVerified": "2026-12-17"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 200,
+          "item": {
+            "@type": "Article",
+            "name": "How to Build Your First Agent. One That Works.",
+            "description": "Roger Wong credits Karo Zieminski and Dheeraj Sharma for starting with a critic agent, and applies their PRD example to creative work. The write-up links directly to their guide and discusses explicit rubrics, retry limits and human review.",
+            "url": "https://rogerwong.me/2026/07/your-first-agent-should-be-a-critic",
+            "datePublished": "2026-07-17",
+            "author": {
+              "@type": "Person",
+              "name": "Roger Wong",
+              "url": "https://rogerwong.me/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Roger Wong’s design blog",
+              "url": "https://rogerwong.me/"
+            },
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "How to Build Your First Agent. One That Works.",
+              "url": "https://karozieminski.substack.com/p/how-to-build-your-first-ai-agent"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: Roger Wong’s design blog",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:dateDiscovered": "2026-12-19",
+            "pwa:lastVerified": "2026-12-19"
           }
         }
       ]

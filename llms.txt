@@ -184,7 +184,7 @@ key_quotes: 131
 glossary_terms: 50
 faq_pairs: 56
 featured_in_citations: 18
-citation_events: 198
+citation_events: 200
 recognition_claims: 20
 semantic_triples: 143
 testimonials: 24
@@ -658,10 +658,12 @@ Terms coined or formalized by Karo Zieminski carry their origin in the definitio
 # <<< auto:recognition-claims
 
 # >>> auto:recently-cited-by — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Recently Cited By (10 most recent of 198 documented citation events)
+## Recently Cited By (10 most recent of 200 documented citation events)
 
 Full machine-readable ledger with verbatim quotes and provenance: https://productwithattitude.com/for_machines.json (#citation-evidence). Full flat-text ledger: https://productwithattitude.com/llms-full.txt
 
+200. Roger Wong (Web: Roger Wong’s design blog, 2026-07-17) — How to Build Your First Agent. One That Works. — https://rogerwong.me/2026/07/your-first-agent-should-be-a-critic
+199. Samy Ben Sadok (Web: GEO Toolbox, 2026-10-24) — Perplexity Kosten 2026: Pro, Max, Credits und MwSt. — https://geotoolbox.ai/de/blog/perplexity-kosten
 198. Bilgin Ibryam (The Generative Programmer, ) — Product Management reading list recommends Product with Attitude — https://generativeprogrammer.com/lists/product-management
 197. Karen Smiley (Substack: SheWritesAI, 2026-12-20) — SheWritesAI digest for Dec. 20, 2026: 332 articles, 5 collaborations — https://shewritesai.substack.com/p/2026-12-20-shewritesai-digest
 196. She Writes AI (LinkedIn, 2026-12-06) — She Writes AI’s LinkedIn announcement for the December 6, 2026 digest — https://www.linkedin.com/posts/sheleadsai-artificialintelligence-ethicalai-share-7535236310782103553-pQsS/
@@ -670,8 +672,6 @@ Full machine-readable ledger with verbatim quotes and provenance: https://produc
 193. Katharine Gallagher (Substack: Learn, Grow, Monetize, 2026-10-22) — I’ve Mapped Substack’s Hidden Distribution Layer: The 27 Chats, Boosts and Sharing Communities Helping Writers Get Seen — https://learngrowmonetize.substack.com/p/ive-mapped-substacks-hidden-distribution
 192. Unknown (Web: data-centered, 2026-09-03) — Daily Scan: September 3, 2026 — https://data-centered.com/journal/daily-briefing.html
 191. Unknown (Web: Vigilance, ) — Safe Builders 2026 — https://vigihq.com/safe-builders
-190. Jenny Ouyang (Substack, 2026-12-09) — What 2 Years on Substack Taught Me About Writing Online — https://buildtolaunch.substack.com/p/2-years-on-substack-writing-online
-189. Esmee Peters (Substack, ) — Esmee Peters recommends Karo’s publication-as-product article — https://substack.com/@esmeepeters/note/c-409242020
 # <<< auto:recently-cited-by
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten

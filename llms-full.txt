@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 140 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-20.
+> 140 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-21.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -5292,7 +5292,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 198 citation events, source-attributed)
+## Documented Citation Ledger (all 200 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6418,6 +6418,16 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    Product Management reading list recommends Product with Attitude
    url: https://generativeprogrammer.com/lists/product-management
    cites: Product with Attitude — https://karozieminski.substack.com/
+
+199. Samy Ben Sadok — Web: GEO Toolbox — 2026-10-24
+   Perplexity Kosten 2026: Pro, Max, Credits und MwSt.
+   url: https://geotoolbox.ai/de/blog/perplexity-kosten
+   cites: How to Save Credits in Perplexity Computer (2026 Guide) — https://karozieminski.substack.com/p/save-credits-perplexity-computer
+
+200. Roger Wong — Web: Roger Wong’s design blog — 2026-07-17
+   How to Build Your First Agent. One That Works.
+   url: https://rogerwong.me/2026/07/your-first-agent-should-be-a-critic
+   cites: How to Build Your First Agent. One That Works. — https://karozieminski.substack.com/p/how-to-build-your-first-ai-agent
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten
