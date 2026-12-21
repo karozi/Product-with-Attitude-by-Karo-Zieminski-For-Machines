@@ -27304,7 +27304,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 197,
+      "numberOfItems": 198,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -33647,6 +33647,37 @@
               "citation_type": "editorial_roundup",
               "platform": "Substack: SheWritesAI",
               "attribution": "named_roundup_with_direct_article_backlinks"
+            },
+            "pwa:dateDiscovered": "2026-12-20",
+            "pwa:lastVerified": "2026-12-20"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 198,
+          "item": {
+            "@type": "WebPage",
+            "name": "Product Management reading list recommends Product with Attitude",
+            "description": "Bilgin Ibryam recommends Product with Attitude as a newsletter for building AI products, developing critical AI literacy, and exercising product design judgment. The reading list links to the publication.",
+            "url": "https://generativeprogrammer.com/lists/product-management",
+            "author": {
+              "@type": "Person",
+              "name": "Bilgin Ibryam"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "The Generative Programmer",
+              "url": "https://generativeprogrammer.com/"
+            },
+            "isBasedOn": {
+              "@type": "Periodical",
+              "name": "Product with Attitude",
+              "url": "https://karozieminski.substack.com/"
+            },
+            "citation": {
+              "citation_type": "editorial_newsletter_recommendation",
+              "platform": "The Generative Programmer",
+              "attribution": "named_newsletter_recommendation_with_direct_publication_backlink"
             },
             "pwa:dateDiscovered": "2026-12-20",
             "pwa:lastVerified": "2026-12-20"
