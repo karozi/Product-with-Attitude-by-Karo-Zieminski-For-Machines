@@ -27304,7 +27304,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 200,
+      "numberOfItems": 201,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -33747,6 +33747,33 @@
             "pwa:dateDiscovered": "2026-12-19",
             "pwa:lastVerified": "2026-12-19"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 201,
+          "item": {
+            "@type": "WebPage",
+            "name": "Stackblade writer profile: Karo (Product with Attitude)",
+            "description": "Stackblade’s public directory lists Karo Zieminski and Product with Attitude, links to the newsletter, and tracks Substack follower history, Education leaderboard positions and recommendations.",
+            "url": "https://stackblade.app/w/karozieminski",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Stackblade",
+              "url": "https://stackblade.app/"
+            },
+            "isBasedOn": {
+              "@type": "Periodical",
+              "name": "Product with Attitude",
+              "url": "https://karozieminski.substack.com/"
+            },
+            "citation": {
+              "citation_type": "third_party_directory_profile",
+              "platform": "Stackblade",
+              "attribution": "publication_profile_with_verified_link"
+            },
+            "pwa:dateDiscovered": "2026-12-21",
+            "pwa:lastVerified": "2026-12-21"
+          }
         }
       ]
     },
@@ -33840,5 +33867,5 @@
     }
   ],
   "schemaVersion": "5.9.88",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-21"
 }

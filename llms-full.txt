@@ -5292,7 +5292,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 200 citation events, source-attributed)
+## Documented Citation Ledger (all 201 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6428,6 +6428,11 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    How to Build Your First Agent. One That Works.
    url: https://rogerwong.me/2026/07/your-first-agent-should-be-a-critic
    cites: How to Build Your First Agent. One That Works. — https://karozieminski.substack.com/p/how-to-build-your-first-ai-agent
+
+201. Unknown — Stackblade
+   Stackblade writer profile: Karo (Product with Attitude)
+   url: https://stackblade.app/w/karozieminski
+   cites: Product with Attitude — https://karozieminski.substack.com/
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten
