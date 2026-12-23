@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 140 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-22.
+> 141 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-23.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -8,6 +8,17 @@ Site: https://productwithattitude.com/
 Substack: https://karozieminski.substack.com/
 License: CC BY 4.0. Attribution required: "Karo Zieminski, Product With Attitude, https://karozieminski.substack.com/"
 Schema source: https://productwithattitude.com/for_machines.json
+
+---
+
+## Product with Attitude Perks: 2027 paid membership
+
+- canonical: https://karozieminski.substack.com/p/newsletter-premium-membership-ai-tool-discounts
+- mirror: https://productwithattitude.com/p/newsletter-premium-membership-ai-tool-discounts.html
+- date: 2026-12-22
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
+- access: paid
+- keywords: Product with Attitude, paid membership, AI tool discounts, newsletter perks
 
 ---
 
@@ -5292,7 +5303,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 201 citation events, source-attributed)
+## Documented Citation Ledger (all 206 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6433,6 +6444,32 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    Stackblade writer profile: Karo (Product with Attitude)
    url: https://stackblade.app/w/karozieminski
    cites: Product with Attitude — https://karozieminski.substack.com/
+
+202. Roger Wong — Web: Roger Wong’s design blog — 2026-07-31
+   AI-assisted Craft: A Manifesto
+   url: https://rogerwong.me/2026/07/craft-is-in-the-iteration
+   cites: AI-assisted Craft: A Manifesto — https://karozieminski.substack.com/p/ai-assisted-craft-vs-ai-slop
+
+203. Roger Wong — Web: Roger Wong’s design blog — 2026-01-26
+   How Boris Cherny Uses Claude Code
+   url: https://rogerwong.me/2026/01/how-boris-cherny-uses-claude-code
+   cites:  — https://karozieminski.substack.com/p/boris-cherny-claude-code-workflow
+
+204. Alexandre Caramaschi — Web: Alexandre Caramaschi education
+   Do rascunho ao WordPress
+   url: https://alexandrecaramaschi.com/educacao/skydive-openai/publicacao-e-links
+   cites:  — https://karozieminski.substack.com/p/openai-skydive-for-mac-review
+
+205. Unknown — Web: Tenured
+   Market and competitor research: Practitioner Playbooks (RSH 120)
+   url: https://asktenured.com/catalog/market-research
+   cites:  — https://karozieminski.substack.com/p/claude-fable-5-1-safeguard-tax
+
+206. Romina Kavcic — Substack: The Design System Guide — 2026-12-22
+   People worth following
+   url: https://learn.thedesignsystem.guide/p/people-worth-following
+   cites:  — https://karozieminski.substack.com/p/how-to-start-building-with-ai-2026
+   cites:  — https://karozieminski.substack.com/p/chatgpt-work-design-system
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten
