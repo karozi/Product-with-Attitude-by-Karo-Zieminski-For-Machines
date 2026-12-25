@@ -2333,7 +2333,7 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "ItemList",
@@ -27333,7 +27333,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 206,
+      "numberOfItems": 207,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -33960,6 +33960,38 @@
             "pwa:dateDiscovered": "2026-12-23",
             "pwa:lastVerified": "2026-12-23"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 207,
+          "item": {
+            "@type": "Article",
+            "name": "Figma vs Supabase vs Netlify: Which Is Best for Marketing Automation in 2026?",
+            "url": "https://adtools.org/buyers-guide/figma-vs-supabase-vs-netlify-which-is-best-for-marketing-automation-in-2026",
+            "datePublished": "2026-12-23",
+            "author": {
+              "@type": "Person",
+              "name": "Ian Sherk"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "AdTools.org",
+              "url": "https://adtools.org/"
+            },
+            "description": "Ian Sherk’s buyer’s guide cites Karo Zieminski’s deployment comparison three times, including its decision tree distinguishing frontend hosting from backend logic, authentication and data storage.",
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Where to Deploy in 2026: Netlify, Vercel, Railway, Supabase",
+              "url": "https://karozieminski.substack.com/p/deploy-project-netlify-vercel-railway-supabase"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: AdTools.org",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:dateDiscovered": "2026-12-25",
+            "pwa:lastVerified": "2026-12-25"
+          }
         }
       ]
     },
@@ -34053,5 +34085,5 @@
     }
   ],
   "schemaVersion": "5.9.88",
-  "dateModified": "2026-12-23"
+  "dateModified": "2026-12-25"
 }

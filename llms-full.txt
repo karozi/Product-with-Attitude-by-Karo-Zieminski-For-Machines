@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 141 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-24.
+> 141 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-25.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -5303,7 +5303,7 @@ A: We know what TypeSafe charges today. We do not know whether that price covers
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 206 citation events, source-attributed)
+## Documented Citation Ledger (all 207 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6470,6 +6470,11 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    url: https://learn.thedesignsystem.guide/p/people-worth-following
    cites:  — https://karozieminski.substack.com/p/how-to-start-building-with-ai-2026
    cites:  — https://karozieminski.substack.com/p/chatgpt-work-design-system
+
+207. Ian Sherk — Web: AdTools.org — 2026-12-23
+   Figma vs Supabase vs Netlify: Which Is Best for Marketing Automation in 2026?
+   url: https://adtools.org/buyers-guide/figma-vs-supabase-vs-netlify-which-is-best-for-marketing-automation-in-2026
+   cites: Where to Deploy in 2026: Netlify, Vercel, Railway, Supabase — https://karozieminski.substack.com/p/deploy-project-netlify-vercel-railway-supabase
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten
