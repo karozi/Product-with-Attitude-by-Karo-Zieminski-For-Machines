@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 141 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-25.
+> 141 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-26.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -4536,12 +4536,24 @@ Schema source: https://productwithattitude.com/for_machines.json
 - url: https://productwithattitude.com/articles/what-is-perplexity-computer
 - summary: Perplexity Computer is a cloud-based AI agent that can research, build, and monitor tasks. See what I built with it and what nine months of use taught me.
 - published: 2026-12-14
-- updated: 2026-12-14
+- updated: 2026-12-26
 - topics: Perplexity Computer, AI agents
 
 Perplexity Computer is a cloud-based AI agent that carries out multi-step tasks. Give it an outcome, and it can browse the web, gather information, and turn what it finds into a report or a small app. It can also monitor a task in the background.
 
 On my first night with Computer, I built two small apps and put together four research packets. If you’re looking for something to try, start with those examples. If you’re deciding what it’s worth, start with my nine-month review.
+
+## When to use Perplexity Computer instead of search
+
+Perplexity Computer starts with a desired outcome rather than a search question. It can plan several steps, work with connected tools and files, and produce a finished document, analysis or application for you to review. Perplexity also offers Personal Computer, Hybrid Compute and Portable Computer for different desktop and on-device workflows; this page focuses on the cloud agent.
+
+Use ordinary search when you need one answer or a reliable source. Use Computer when the result needs several linked steps, such as researching a decision, checking the evidence and producing a brief. Start with a small task whose result you can verify. Ask for a plan, source links and a checkable output; review the result and any proposed actions before approving changes or spending credits.
+
+A practical first test: ask it to compare three publicly documented services against two criteria and deliver a short table with source links. Check those links yourself and repeat the same task if the result is incomplete. This is a suggested first test rather than a measured result.
+
+## Does Perplexity Computer cost extra?
+
+Computer usage depends on your plan. Some free accounts get a limited one-time allowance; paid consumer Pro has included weekly usage, while Max includes a monthly credit allocation. Check current terms and costs before starting a long task. See [how credits work](https://www.perplexity.ai/help-center/en/articles/13838041-how-credits-work-on-perplexity) and the [official Computer guide](https://www.perplexity.ai/help-center/en/articles/13837784-what-is-computer).
 
 ## Read next on Substack
 
@@ -5005,19 +5017,19 @@ A: For a single SVG or CSS animation, start with Opus 5.5 and move to Fable 5.2 
 Q: What is the best prompt for SVG design with Fable 5.2?
 A: Format and viewBox, grid and margins in numbers, a type stack, a color count, a banned list, a construction layer, and a self-audit. Then one screenshot back for one correction pass.
 
-### Jev AI pricing explained: $0.042 per million, free output
+### Jev pricing explained: $0.042 per million input tokens, free output
 
 - url: https://productwithattitude.com/articles/jev-pricing-cost-per-token
-- summary: Jev costs $0.042 per million input tokens. See real bills, what AI providers pay for, and why System One models can cost less.
+- summary: Jev direct API pricing is $0.042 per million input tokens, with free output. Jev 1.16 is $0.021 through 31 Dec 2026 UTC. See a measured request and cost formula.
 - published: 2026-09-25
-- updated: 2026-09-25
+- updated: 2026-12-26
 - topics: Jev pricing, System One models, AI costs
 
 What Jev charges, where AI providers spend their money, and why System One models can cost less.
 
-Pricing checked 25 September 2026.
+Pricing and API terms checked 26 December 2026. The original measured request dates to September 2026.
 
-TL;DR: TypeSafe AI lists Jev at [$0.042 per million input tokens](https://docs.typesafe.ai/models), the small pieces of text it reads. Output tokens are free. Jev cost for a 3,000-token request is $0.000126. Run that same request 100,000 times and the bill is $12.60, before other services. Jev’s design can reduce running costs by avoiding step-by-step text generation and sharing input across questions.
+TL;DR: On the direct TypeSafe API, the standard Jev price is [$0.042 per million input tokens](https://docs.typesafe.ai/models), with output tokens free. Only `jev-1.16.0` has an introductory price of $0.021 per million input tokens through 31 December 2026 (UTC); its standard rate starts 1 January 2027 at 00:00 UTC. The US-only endpoint costs 10% more. At the standard rate, my September four-question request used 2,994 input tokens and cost about $0.000126; 1,000 requests of that size would cost about $0.126. The introductory-rate equivalent is about $0.063 for 1,000 requests, calculated from the measured input, not a new bill.
 
 [I asked Jev to check a 2,000-word article against four sets of scoring rules. The whole request cost about $0.000126.](https://karozieminski.substack.com/p/what-is-jev-cost)
 
@@ -5031,7 +5043,7 @@ Use the tables below to estimate your bill. Then follow the money behind it: wha
 
 A token can be a word or part of a word. Jev charges for **input tokens**: the text you send, including your questions and instructions. Its **output** is the answer it sends back.
 
-These prices use [TypeSafe’s published Jev rate](https://docs.typesafe.ai/models). All prices in this article are in US dollars.
+These tables use [TypeSafe’s published standard Jev rate](https://docs.typesafe.ai/models) for the default direct API endpoint, not a third-party gateway. All prices are US dollars. The standard rate applies to Jev 1.13, 1.14 and 1.16; the temporary introductory rate is specific to `jev-1.16.0`. The [official pricing and limits help page](https://help.typesafe.ai/articles/5187202169-how-much-does-jev-cost) confirms that output is free, the standard API uses prepaid credits, and the US-only endpoint charges 1.1 times the applicable model rate. There are no free or trial credits. The starting organisation limits are 100,000 tokens per second and 80 requests per second; higher limits can require additional arrangements. Do not assume that a third-party gateway or custom enterprise arrangement uses these terms.
 
 | Text sent to Jev | Cost |
 |---|---|
@@ -5052,7 +5064,7 @@ Count everything you send to Jev, including the text to check and the rules for 
 
 A **request** is one job you send to Jev. It can contain several questions about the same text.
 
-This table shows what you would pay at different levels of use. Each row assumes the same number of input tokens for every request, with no repeat attempts.
+This table estimates what you would pay at the standard direct API rate. Each row assumes the same number of input tokens for every successful request, with no repeats or additional services. For the eligible Jev 1.16 introductory period, divide these amounts by two; budget the full standard rate after 31 December 2026 UTC.
 
 | Input tokens in each request | One request | 10,000 requests | 100,000 requests | One million requests |
 |---|---|---|---|---|
@@ -5084,7 +5096,7 @@ Rounded to six decimal places, that is $0.000126 for the whole request.
 
 The request returned four judgments. Divide the cost by four and each judgment cost about $0.0000314. Sending four separate requests could cost a different amount because Jev may need to read the article each time.
 
-The $5 credit I received would cover roughly 39,000 requests of this size.
+To reproduce the arithmetic, multiply your returned `usage.input_tokens` by the applicable per-million rate and divide by 1,000,000. In this historical September request, $0.000125748 is the calculated standard-rate cost, consistent with the approximately $0.000126 I measured. Using the same 2,994 tokens at the temporary Jev 1.16 rate gives $0.000062874; no new API request or bill is claimed. $5 of paid usage at the standard rate would cover roughly 39,000 requests of this size. The $5 launch credit I received is no longer offered.
 
 This test shows what I paid for those scores. It does not show that the scores were accurate or that a higher score would bring more readers. My [AI search checklist explains what I measure beyond a content score](https://karozieminski.substack.com/p/get-cited-ai-search-google-ai-overviews).
 
@@ -5148,11 +5160,13 @@ Providers already reduce this work by reusing earlier calculations and handling 
 
 TypeSafe says Jev’s outputs are [“too cheap to meter”](https://typesafe.ai/blog/introducing-system-one-models-and-jev), so it charges only for input. The answer still takes work to produce; free output is the company’s pricing choice.
 
-Jev gives answers in a format you choose in advance. [TypeSafe offers three answer types](https://docs.typesafe.ai/api):
+Jev gives answers in a format you choose in advance. [TypeSafe's current API](https://docs.typesafe.ai/api/system-one) documents four answer types, with Box available on Jev 1.14 and later:
 
 - **Choice:** pick from a list of options.
 - **Score:** give a score using rules you provide.
 - **Noul:** estimate how likely a yes-or-no answer is to be “yes.”
+
+- **Box:** return a bounding box for an image (Jev 1.14 or later).
 
 ### Why System One models can reduce running costs
 
@@ -5240,7 +5254,7 @@ These are possible uses. Each still needs work around Jev’s answer.
 | Reply to customers | Identify the request or check a draft reply | Write the reply and get approval for sensitive actions |
 | Check invoices | Flag items that may need investigation | Calculate totals and check exact rules with software |
 
-Jev reads text. It [does not directly accept images, audio, or video](https://docs.typesafe.ai/concepts/state). To check a scanned invoice, another tool must first read the words in the image.
+Jev accepts text and PNG or JPEG images, according to the [current model reference](https://docs.typesafe.ai/models). Image input requires the documented opt-in header. Audio and video are not natively supported. For a scanned invoice, verify extracted numbers with deterministic software or human review rather than treating an image judgment as exact arithmetic.
 
 Use ordinary software for exact calculations. TypeSafe [lists problems with counting, dates, distracting text, and instructions designed to mislead Jev](https://docs.typesafe.ai/model-jaggedness/jev-1.13). An answer can arrive in the correct format and still be wrong.
 
@@ -5250,7 +5264,7 @@ Start with one task you repeat often. Save the rules you gave Jev and which mode
 
 ### Is there a free Jev plan?
 
-I received a $5 sign-up credit for the test in my Substack post. That was the offer I received at the time. Check your [TypeSafe account](https://console.typesafe.ai/) for the terms available to you.
+No. As checked 26 December 2026, [TypeSafe's help centre](https://help.typesafe.ai/articles/5187202169-how-much-does-jev-cost) says it does not offer free or trial credits. I received a $5 sign-up credit for my September test, but that launch offer is no longer current.
 
 A credit pays for usage until it runs out. It does not remove the usage charge. Free output also leaves you paying for the text Jev reads.
 
@@ -5276,7 +5290,7 @@ Record how many answers pass without review and how many of those answers are wr
 
 ### Is Jev’s low price sustainable?
 
-We know what TypeSafe charges today. We do not know whether that price covers its costs and leaves a profit. The company [says it needs time to show that the price can last](https://typesafe.ai/blog/introducing-system-one-models-and-jev).
+We know its published standard rate and the time-limited Jev 1.16 introductory rate as checked 26 December 2026. We do not know whether that price covers its costs and leaves a profit. The company [says it needs time to show that the price can last](https://typesafe.ai/blog/introducing-system-one-models-and-jev).
 
 I would keep the price easy to change in my cost estimate. I would also check what a higher rate would mean. That helps me plan; it does not mean I expect a rise. First, test whether Jev gives useful answers at the current price.
 
@@ -5290,7 +5304,7 @@ You might also enjoy: [What Jev Means for AI Agent Security](https://karoziemins
 
 #### Questions and answers (5)
 Q: Is there a free Jev plan?
-A: I received a $5 sign-up credit for the test in my Substack post. That was the offer I received at the time. Check your TypeSafe account for the terms available to you. A credit pays for usage until it runs out. It does not remove the usage charge. Free output also leaves you paying for the text Jev reads.
+A: No. As checked 26 December 2026, TypeSafe's help centre says it does not offer free or trial credits. I received a $5 sign-up credit for my September test, but that launch offer is no longer current. A credit pays for usage until it runs out. It does not remove the usage charge. Free output also leaves you paying for the text Jev reads.
 Q: Does Jev charge separately for every question?
 A: TypeSafe lists a price for input tokens, with no separate price per question. You can ask several questions in one request, as I did when scoring an article. Extra questions add text, so they can increase the input charge. Use the token count Jev reports to check the bill. When several questions use the same document, sending them together can avoid paying to send that document repeatedly.
 Q: Can several questions share the same input?
@@ -5298,12 +5312,12 @@ A: Yes. TypeSafe lets you send one set of text with several questions. For examp
 Q: Can confidence scores eliminate review costs?
 A: A confidence score shows how sure Jev is about an answer. I would test how well that score matches correct answers before removing human review. TypeSafe recommends testing on your own examples. You choose a cutoff: answers above it can pass through, while answers below it need another check. The right cutoff depends on what happens when Jev is wrong. Record how many answers pass without review and how many of those answers are wrong. Changing the cutoff changes both numbers. Saving on checks may create more work fixing mistakes later.
 Q: Is Jev’s low price sustainable?
-A: We know what TypeSafe charges today. We do not know whether that price covers its costs and leaves a profit. The company says it needs time to show that the price can last. I would keep the price easy to change in my cost estimate. I would also check what a higher rate would mean. That helps me plan; it does not mean I expect a rise. First, test whether Jev gives useful answers at the current price.
+A: We know its published standard rate and the time-limited Jev 1.16 introductory rate as checked 26 December 2026. We do not know whether that price covers its costs and leaves a profit. The company says it needs time to show that the price can last. I would keep the price easy to change in my cost estimate. I would also check what a higher rate would mean. That helps me plan; it does not mean I expect a rise. First, test whether Jev gives useful answers at the current price.
 
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 207 citation events, source-attributed)
+## Documented Citation Ledger (all 214 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6475,6 +6489,41 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    Figma vs Supabase vs Netlify: Which Is Best for Marketing Automation in 2026?
    url: https://adtools.org/buyers-guide/figma-vs-supabase-vs-netlify-which-is-best-for-marketing-automation-in-2026
    cites: Where to Deploy in 2026: Netlify, Vercel, Railway, Supabase — https://karozieminski.substack.com/p/deploy-project-netlify-vercel-railway-supabase
+
+208. Finn Tropy — Web: Finn’sights — 2026-12-15
+   I Put 104,327 Substack Publications on One Map. My Neighbours Weren't Who I Expected.
+   url: https://finntropy.substack.com/p/i-put-104327-substack-publications
+   cites: Product with Attitude — https://karozieminski.substack.com/
+
+209. Dalia Khirfan — Web: Digital Boom — 2026-12-14
+   ChatGPT Skydive: Who Gets It Free, Cost and How to Use It
+   url: https://adigitalboom.com/tech/chatgpt-skydive/
+   cites: I Let OpenAI Skydive Run My Mac for 4 Days. We're Making This a Regular Thing. — https://karozieminski.substack.com/p/openai-skydive-for-mac-review
+
+210. Haiyang Wang — Web: AI Frontier Notes
+   Skydive：边看、边听、边操作电脑
+   url: https://haiyang-w.github.io/ai-frontier-notes/llm-basics/
+   cites: I Let OpenAI Skydive Run My Mac for 4 Days. We're Making This a Regular Thing. — https://karozieminski.substack.com/p/openai-skydive-for-mac-review
+
+211. Stefano Galloni — Web: NetContentSEO — 2026-12-20
+   OpenAI Skydive: Real-Time Computer Control, the True Cost of AI Automation and the Future of SEO
+   url: https://netcontentseo.com/article/openai-skydive-real-time-computer-control-the-true-cost-of-ai-automation-and-the-future-of-seo-1711
+   cites: I Let OpenAI Skydive Run My Mac for 4 Days. We're Making This a Regular Thing. — https://karozieminski.substack.com/p/openai-skydive-for-mac-review
+
+212. Unknown — Web: AI Wiki
+   Skydive
+   url: https://aiwiki.ai/wiki/skydive
+   cites: I Let OpenAI Skydive Run My Mac for 4 Days. We're Making This a Regular Thing. — https://karozieminski.substack.com/p/openai-skydive-for-mac-review
+
+213. Casey Hemingway — Substack
+   Designed Ambition recommendations includes Product with Attitude
+   url: https://caseyhemingway.substack.com/recommendations
+   cites: Product with Attitude — https://karozieminski.substack.com/
+
+214. Petros Bountis — Substack
+   The Socratic Leadership Product Management reading list includes Product with Attitude
+   url: https://thesocraticleadership.substack.com/lists/product-management
+   cites: Product with Attitude — https://karozieminski.substack.com/
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten
