@@ -2226,6 +2226,16 @@
         },
         {
           "@type": "Question",
+          "name": "How do I create a media kit for my Substack newsletter?",
+          "@id": "#faq-how-do-i-create-a-media-kit-for-my-substack-newsletter",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with your audience, subscriber count, sending frequency, open and click rates, available sponsorship formats, prices and examples of past results. Date your figures and leave missing evidence clearly marked rather than inventing it. My Claude Skill: Sponsor Media Kit writes copy from those inputs for Passionfroot, Substack Creator Kit, Paved, Book a Sponsor or your own sponsor page. The overview and FAQ are public. The skill itself is a paid-member resource.",
+            "citation": "https://karozieminski.substack.com/p/claude-skill-sponsor-media-kit"
+          }
+        },
+        {
+          "@type": "Question",
           "name": "What size should a Substack cover image be?",
           "@id": "#faq-what-size-should-a-substack-cover-image-be",
           "acceptedAnswer": {
@@ -27585,7 +27595,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 214,
+      "numberOfItems": 216,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -34460,6 +34470,64 @@
               "citation_type": "peer_reading_list",
               "platform": "Substack",
               "attribution": "curated_list_inclusion_with_publication_link"
+            },
+            "pwa:dateDiscovered": "2026-12-26",
+            "pwa:lastVerified": "2026-12-26"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 215,
+          "item": {
+            "@type": "WebPage",
+            "name": "Business writing | Tenured",
+            "url": "https://asktenured.com/catalog/writing",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Tenured",
+              "url": "https://asktenured.com/"
+            },
+            "description": "Tenured’s Business writing course lists Karo Zieminski among practitioners and directly cites her 159,002-word Pangram detector experiment. This documents use of her published work, not a teaching appointment, endorsement or replication.",
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Does Pangram Work on Substack? I Ran a 159,002-Word Experiment During Its First Month",
+              "url": "https://karozieminski.substack.com/p/substack-pangram-ai-detector-experiment-results"
+            },
+            "citation": {
+              "citation_type": "research_reference",
+              "platform": "Web: Tenured",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:dateDiscovered": "2026-12-26",
+            "pwa:lastVerified": "2026-12-26"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 216,
+          "item": {
+            "@type": "WebPage",
+            "name": "Product Growth recommendations: Product with Attitude",
+            "url": "https://www.news.aakashg.com/recommendations",
+            "author": {
+              "@type": "Person",
+              "name": "Aakash Gupta"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Product Growth",
+              "url": "https://www.news.aakashg.com/"
+            },
+            "description": "Aakash Gupta recommends Product with Attitude on Product Growth’s public recommendations page, describing Karo Zieminski’s substantive deep dives on AI product management topics. The recommendation links directly to the newsletter.",
+            "isBasedOn": {
+              "@type": "Periodical",
+              "name": "Product with Attitude",
+              "url": "https://karozieminski.substack.com/"
+            },
+            "citation": {
+              "citation_type": "editorial_newsletter_recommendation",
+              "platform": "Product Growth",
+              "attribution": "named_newsletter_recommendation_with_direct_publication_backlink"
             },
             "pwa:dateDiscovered": "2026-12-26",
             "pwa:lastVerified": "2026-12-26"

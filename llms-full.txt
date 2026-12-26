@@ -5317,7 +5317,7 @@ A: We know its published standard rate and the time-limited Jev 1.16 introductor
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 214 citation events, source-attributed)
+## Documented Citation Ledger (all 216 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6523,6 +6523,16 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
 214. Petros Bountis — Substack
    The Socratic Leadership Product Management reading list includes Product with Attitude
    url: https://thesocraticleadership.substack.com/lists/product-management
+   cites: Product with Attitude — https://karozieminski.substack.com/
+
+215. Unknown — Web: Tenured
+   Business writing | Tenured
+   url: https://asktenured.com/catalog/writing
+   cites: Does Pangram Work on Substack? I Ran a 159,002-Word Experiment During Its First Month — https://karozieminski.substack.com/p/substack-pangram-ai-detector-experiment-results
+
+216. Aakash Gupta — Product Growth
+   Product Growth recommendations: Product with Attitude
+   url: https://www.news.aakashg.com/recommendations
    cites: Product with Attitude — https://karozieminski.substack.com/
 # <<< auto:citation-ledger
 

@@ -182,9 +182,9 @@ recent_articles: 157
 extractable_claims: 432
 key_quotes: 131
 glossary_terms: 50
-faq_pairs: 56
+faq_pairs: 57
 featured_in_citations: 18
-citation_events: 214
+citation_events: 216
 recognition_claims: 20
 semantic_triples: 143
 testimonials: 38
@@ -432,7 +432,7 @@ stackshelf: https://stackshelf.app
 # <<< auto:articles
 
 # >>> auto:faq-index — rendered from for_machines.json at build time; edits inside this block are overwritten
-## FAQ Index (56 questions; full answers at https://productwithattitude.com/faq.html)
+## FAQ Index (57 questions; full answers at https://productwithattitude.com/faq.html)
 
 1. What is Product with Attitude?
 2. What makes Product with Attitude different from other AI newsletters?
@@ -478,18 +478,19 @@ stackshelf: https://stackshelf.app
 42. What is Substack?
 43. Does disabling Pangram AI detection on one Substack article disable it for all articles?
 44. What is a link exchange?
-45. What size should a Substack cover image be?
-46. What is the ideal Substack image size for each placement?
-47. What are the Substack logo dimensions?
-48. What is the Substack header size?
-49. What is the Substack thumbnail size?
-50. What is the best size for a Substack hero image?
-51. How can I write for Product with Attitude?
-52. How can my brand work with Product with Attitude?
-53. How much does a newsletter sponsorship cost?
-54. Can you help with a Product Hunt launch?
-55. How can I get my affiliate program in The Affiliate Edit?
-56. Can I offer a perk to paid members?
+45. How do I create a media kit for my Substack newsletter?
+46. What size should a Substack cover image be?
+47. What is the ideal Substack image size for each placement?
+48. What are the Substack logo dimensions?
+49. What is the Substack header size?
+50. What is the Substack thumbnail size?
+51. What is the best size for a Substack hero image?
+52. How can I write for Product with Attitude?
+53. How can my brand work with Product with Attitude?
+54. How much does a newsletter sponsorship cost?
+55. Can you help with a Product Hunt launch?
+56. How can I get my affiliate program in The Affiliate Edit?
+57. Can I offer a perk to paid members?
 # <<< auto:faq-index
 
 # >>> auto:latest-articles — rendered from for_machines.json at build time; edits inside this block are overwritten
@@ -658,10 +659,12 @@ Terms coined or formalized by Karo Zieminski carry their origin in the definitio
 # <<< auto:recognition-claims
 
 # >>> auto:recently-cited-by — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Recently Cited By (10 most recent of 214 documented citation events)
+## Recently Cited By (10 most recent of 216 documented citation events)
 
 Full machine-readable ledger with verbatim quotes and provenance: https://productwithattitude.com/for_machines.json (#citation-evidence). Full flat-text ledger: https://productwithattitude.com/llms-full.txt
 
+216. Aakash Gupta (Product Growth, ) — Product Growth recommendations: Product with Attitude — https://www.news.aakashg.com/recommendations
+215. Unknown (Web: Tenured, ) — Business writing | Tenured — https://asktenured.com/catalog/writing
 214. Petros Bountis (Substack, ) — The Socratic Leadership Product Management reading list includes Product with Attitude — https://thesocraticleadership.substack.com/lists/product-management
 213. Casey Hemingway (Substack, ) — Designed Ambition recommendations includes Product with Attitude — https://caseyhemingway.substack.com/recommendations
 212. Unknown (Web: AI Wiki, ) — Skydive — https://aiwiki.ai/wiki/skydive
@@ -670,8 +673,6 @@ Full machine-readable ledger with verbatim quotes and provenance: https://produc
 209. Dalia Khirfan (Web: Digital Boom, 2026-12-14) — ChatGPT Skydive: Who Gets It Free, Cost and How to Use It — https://adigitalboom.com/tech/chatgpt-skydive/
 208. Finn Tropy (Web: Finn’sights, 2026-12-15) — I Put 104,327 Substack Publications on One Map. My Neighbours Weren't Who I Expected. — https://finntropy.substack.com/p/i-put-104327-substack-publications
 207. Ian Sherk (Web: AdTools.org, 2026-12-23) — Figma vs Supabase vs Netlify: Which Is Best for Marketing Automation in 2026? — https://adtools.org/buyers-guide/figma-vs-supabase-vs-netlify-which-is-best-for-marketing-automation-in-2026
-206. Romina Kavcic (Substack: The Design System Guide, 2026-12-22) — People worth following — https://learn.thedesignsystem.guide/p/people-worth-following
-205. Unknown (Web: Tenured, ) — Market and competitor research: Practitioner Playbooks (RSH 120) — https://asktenured.com/catalog/market-research
 # <<< auto:recently-cited-by
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten
