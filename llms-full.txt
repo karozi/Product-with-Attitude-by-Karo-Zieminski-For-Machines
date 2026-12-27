@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 141 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-26.
+> 141 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-27.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -5317,7 +5317,7 @@ A: We know its published standard rate and the time-limited Jev 1.16 introductor
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 216 citation events, source-attributed)
+## Documented Citation Ledger (all 218 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6533,6 +6533,16 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
 216. Aakash Gupta — Product Growth
    Product Growth recommendations: Product with Attitude
    url: https://www.news.aakashg.com/recommendations
+   cites: Product with Attitude — https://karozieminski.substack.com/
+
+217. Anurag Kumar — Web: AI Good Call — 2026-12-02
+   Is Perplexity Pro worth it, or do you need Max?
+   url: https://aigoodcall.com/perplexity-pro-worth-it/
+   cites: Perplexity Computer Pricing: Plans, Credits & Real Costs (2026) — https://karozieminski.substack.com/p/perplexity-computer-pricing-credits-2026
+
+218. Raghav Mehra — Cash & Cache
+   Cash & Cache recommendations: Product with Attitude
+   url: https://cashandcache.substack.com/recommendations
    cites: Product with Attitude — https://karozieminski.substack.com/
 # <<< auto:citation-ledger
 

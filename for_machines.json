@@ -2350,7 +2350,7 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-12-26"
+      "dateModified": "2026-12-27"
     },
     {
       "@type": "ItemList",
@@ -27595,7 +27595,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 216,
+      "numberOfItems": 218,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -34532,6 +34532,70 @@
             "pwa:dateDiscovered": "2026-12-26",
             "pwa:lastVerified": "2026-12-26"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 217,
+          "item": {
+            "@type": "Article",
+            "name": "Is Perplexity Pro worth it, or do you need Max?",
+            "url": "https://aigoodcall.com/perplexity-pro-worth-it/",
+            "datePublished": "2026-12-02",
+            "dateModified": "2026-12-22",
+            "author": {
+              "@type": "Person",
+              "name": "Anurag Kumar"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "AI Good Call",
+              "url": "https://aigoodcall.com/"
+            },
+            "description": "Anurag Kumar cites Karo Zieminski’s Perplexity Computer pricing and credits guide in a comparison of Pro and Max, acknowledging her framing of the credit value and the lack of recurring Pro credits while treating her task measurements as account-specific observations.",
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Perplexity Computer Pricing: Plans, Credits & Real Costs (2026)",
+              "url": "https://karozieminski.substack.com/p/perplexity-computer-pricing-credits-2026"
+            },
+            "citation": {
+              "citation_type": "editorial_web_article",
+              "platform": "Web: AI Good Call",
+              "attribution": "explicit_article_citation_with_verified_link"
+            },
+            "pwa:dateDiscovered": "2026-12-27",
+            "pwa:lastVerified": "2026-12-27"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 218,
+          "item": {
+            "@type": "WebPage",
+            "name": "Cash & Cache recommendations: Product with Attitude",
+            "url": "https://cashandcache.substack.com/recommendations",
+            "author": {
+              "@type": "Person",
+              "name": "Raghav Mehra"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Cash & Cache",
+              "url": "https://cashandcache.substack.com/"
+            },
+            "description": "Raghav Mehra recommends Product with Attitude for its AI tool guides, product-building examples and community of builders; the named recommendation links directly to the newsletter.",
+            "isBasedOn": {
+              "@type": "Periodical",
+              "name": "Product with Attitude",
+              "url": "https://karozieminski.substack.com/"
+            },
+            "citation": {
+              "citation_type": "editorial_newsletter_recommendation",
+              "platform": "Cash & Cache",
+              "attribution": "named_newsletter_recommendation_with_direct_publication_backlink"
+            },
+            "pwa:dateDiscovered": "2026-12-27",
+            "pwa:lastVerified": "2026-12-27"
+          }
         }
       ]
     },
@@ -34625,5 +34689,5 @@
     }
   ],
   "schemaVersion": "5.9.88",
-  "dateModified": "2026-12-26"
+  "dateModified": "2026-12-27"
 }
