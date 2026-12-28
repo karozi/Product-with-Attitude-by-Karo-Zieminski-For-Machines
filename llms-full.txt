@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 141 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-27.
+> 142 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-28.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -8,6 +8,17 @@ Site: https://productwithattitude.com/
 Substack: https://karozieminski.substack.com/
 License: CC BY 4.0. Attribution required: "Karo Zieminski, Product With Attitude, https://karozieminski.substack.com/"
 Schema source: https://productwithattitude.com/for_machines.json
+
+---
+
+## The 2027 Substack Growth Calendar
+
+- canonical: https://karozieminski.substack.com/p/2027-substack-growth-seasonality-calendar
+- mirror: https://productwithattitude.com/p/2027-substack-growth-seasonality-calendar.html
+- date: 2026-12-28
+- authors: Karo Zieminski (https://karozieminski.substack.com/#author)
+- access: paid
+- keywords: Substack growth, newsletter growth calendar, newsletter campaign planning, 2027
 
 ---
 
@@ -5317,7 +5328,7 @@ A: We know its published standard rate and the time-limited Jev 1.16 introductor
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 218 citation events, source-attributed)
+## Documented Citation Ledger (all 220 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6544,6 +6555,16 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    Cash & Cache recommendations: Product with Attitude
    url: https://cashandcache.substack.com/recommendations
    cites: Product with Attitude — https://karozieminski.substack.com/
+
+219. Unknown — DX8
+   DX8 recommendations: Product with Attitude
+   url: https://dx8ai.substack.com/recommendations
+   cites: Product with Attitude — https://karozieminski.substack.com/
+
+220. AI Meets Girlboss — Substack Notes — 2026-12-23
+   AI Meets Girlboss recommends Product with Attitude’s community and membership
+   url: https://substack.com/profile/415027717-ai-meets-girlboss/note/c-420370306
+   cites: $73 in, $1,744 out: Product with Attitude Perks — https://karozieminski.substack.com/p/newsletter-premium-membership-ai-tool-discounts
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten
