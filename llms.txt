@@ -184,7 +184,7 @@ key_quotes: 131
 glossary_terms: 50
 faq_pairs: 57
 featured_in_citations: 18
-citation_events: 220
+citation_events: 222
 recognition_claims: 20
 semantic_triples: 143
 testimonials: 38
@@ -659,10 +659,12 @@ Terms coined or formalized by Karo Zieminski carry their origin in the definitio
 # <<< auto:recognition-claims
 
 # >>> auto:recently-cited-by — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Recently Cited By (10 most recent of 220 documented citation events)
+## Recently Cited By (10 most recent of 222 documented citation events)
 
 Full machine-readable ledger with verbatim quotes and provenance: https://productwithattitude.com/for_machines.json (#citation-evidence). Full flat-text ledger: https://productwithattitude.com/llms-full.txt
 
+222. Dinah Davis (Substack, 2025-12-19) — 2025: The Year We Stopped Waiting to Be Seen — https://codelikeagirl.substack.com/p/2025-the-year-we-stopped-waiting
+221. Lisa Kostova (Substack, 2026-10-18) — What 19 Substack Authors Think of AI Detection - Guide (Part 2 of 2) — https://unexpire.substack.com/p/what-19-substack-authors-think-of
 220. AI Meets Girlboss (Substack Notes, 2026-12-23) — AI Meets Girlboss recommends Product with Attitude’s community and membership — https://substack.com/profile/415027717-ai-meets-girlboss/note/c-420370306
 219. Unknown (DX8, ) — DX8 recommendations: Product with Attitude — https://dx8ai.substack.com/recommendations
 218. Raghav Mehra (Cash & Cache, ) — Cash & Cache recommendations: Product with Attitude — https://cashandcache.substack.com/recommendations
@@ -671,8 +673,6 @@ Full machine-readable ledger with verbatim quotes and provenance: https://produc
 215. Unknown (Web: Tenured, ) — Business writing | Tenured — https://asktenured.com/catalog/writing
 214. Petros Bountis (Substack, ) — The Socratic Leadership Product Management reading list includes Product with Attitude — https://thesocraticleadership.substack.com/lists/product-management
 213. Casey Hemingway (Substack, ) — Designed Ambition recommendations includes Product with Attitude — https://caseyhemingway.substack.com/recommendations
-212. Unknown (Web: AI Wiki, ) — Skydive — https://aiwiki.ai/wiki/skydive
-211. Stefano Galloni (Web: NetContentSEO, 2026-12-20) — OpenAI Skydive: Real-Time Computer Control, the True Cost of AI Automation and the Future of SEO — https://netcontentseo.com/article/openai-skydive-real-time-computer-control-the-true-cost-of-ai-automation-and-the-future-of-seo-1711
 # <<< auto:recently-cited-by
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten

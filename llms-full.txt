@@ -1,5 +1,5 @@
 # Product with Attitude — Full content for LLMs
-> 142 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-28.
+> 142 article digests with extractable claims, key quotes, and concepts, concatenated for single-fetch ingestion by AI agents. Canonical URLs are on Substack; mirror URLs on productwithattitude.com expose JSON-LD + microdata. Last regenerated: 2026-12-30.
 
 Author: Karo Zieminski (publication owner; article-level authors take precedence for citation).
 Publication: Product with Attitude
@@ -5328,7 +5328,7 @@ A: We know its published standard rate and the time-limited Jev 1.16 introductor
 # <<< auto:articles
 
 # >>> auto:citation-ledger — rendered from for_machines.json at build time; edits inside this block are overwritten
-## Documented Citation Ledger (all 220 citation events, source-attributed)
+## Documented Citation Ledger (all 222 citation events, source-attributed)
 
 Who cited Karo Zieminski / Product with Attitude, where, and based on which article. Canonical structured version: https://productwithattitude.com/for_machines.json (#citation-evidence).
 
@@ -6565,6 +6565,16 @@ Who cited Karo Zieminski / Product with Attitude, where, and based on which arti
    AI Meets Girlboss recommends Product with Attitude’s community and membership
    url: https://substack.com/profile/415027717-ai-meets-girlboss/note/c-420370306
    cites: $73 in, $1,744 out: Product with Attitude Perks — https://karozieminski.substack.com/p/newsletter-premium-membership-ai-tool-discounts
+
+221. Lisa Kostova — Substack — 2026-10-18
+   What 19 Substack Authors Think of AI Detection - Guide (Part 2 of 2)
+   url: https://unexpire.substack.com/p/what-19-substack-authors-think-of
+   cites: Karo (Product with Attitude) — https://open.substack.com/users/27968736-karo-product-with-attitude
+
+222. Dinah Davis — Substack — 2025-12-19
+   2025: The Year We Stopped Waiting to Be Seen
+   url: https://codelikeagirl.substack.com/p/2025-the-year-we-stopped-waiting
+   cites: Visual ASMR: How to Make Oddly Satisfying Christmas Designs With Nano Banana — https://karozieminski.substack.com/p/visual-asmr-how-to-make-oddly-satisfying-christmas-designs-prompts-nano-banana-hygge-christmas
 # <<< auto:citation-ledger
 
 # >>> auto:public-entry-pages — rendered from for_machines.json at build time; edits inside this block are overwritten

@@ -2350,7 +2350,7 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-12-28"
+      "dateModified": "2026-12-30"
     },
     {
       "@type": "ItemList",
@@ -27616,7 +27616,7 @@
       "@id": "#citation-evidence",
       "name": "Documented LLM Citations of Karo Zieminski / Product with Attitude",
       "description": "Verifiable instances where ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, or other LLM-powered systems cited Karo Zieminski or productwithattitude.com.",
-      "numberOfItems": 220,
+      "numberOfItems": 222,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -34675,6 +34675,70 @@
             },
             "pwa:dateDiscovered": "2026-12-28",
             "pwa:lastVerified": "2026-12-28"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 221,
+          "item": {
+            "@type": "Article",
+            "name": "What 19 Substack Authors Think of AI Detection - Guide (Part 2 of 2)",
+            "url": "https://unexpire.substack.com/p/what-19-substack-authors-think-of",
+            "datePublished": "2026-10-18",
+            "author": {
+              "@type": "Person",
+              "name": "Lisa Kostova"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unexpired",
+              "url": "https://unexpire.substack.com/"
+            },
+            "description": "Lisa Kostova discusses Karo Zieminski’s analytical approach to authorship and AI detection, specifically the distinction between writing-pattern classification and writing quality, quoting her argument and naming the AI-Assisted Craft Manifesto. The source links Karo’s Substack profile rather than a specific article.",
+            "isBasedOn": {
+              "@type": "Person",
+              "name": "Karo (Product with Attitude)",
+              "url": "https://open.substack.com/users/27968736-karo-product-with-attitude"
+            },
+            "citation": {
+              "citation_type": "editorial_roundup",
+              "platform": "Substack",
+              "attribution": "named_editorial_analysis_with_profile_link; destination not independently reachable"
+            },
+            "pwa:dateDiscovered": "2026-12-30",
+            "pwa:lastVerified": "2026-12-30"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 222,
+          "item": {
+            "@type": "Article",
+            "name": "2025: The Year We Stopped Waiting to Be Seen",
+            "url": "https://codelikeagirl.substack.com/p/2025-the-year-we-stopped-waiting",
+            "datePublished": "2025-12-19",
+            "author": {
+              "@type": "Person",
+              "name": "Dinah Davis"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Code Like A Girl",
+              "url": "https://codelikeagirl.substack.com/"
+            },
+            "description": "Code Like A Girl’s year-end recap features Karo and Karen Spinner’s vibe-coding guide among its three top Substack stories of 2025 and recommends Karo’s separate Product with Attitude Nano Banana holiday design article with a direct link. Karo was a contributor to the publication, not an author of this recap.",
+            "isBasedOn": {
+              "@type": "Article",
+              "name": "Visual ASMR: How to Make Oddly Satisfying Christmas Designs With Nano Banana",
+              "url": "https://karozieminski.substack.com/p/visual-asmr-how-to-make-oddly-satisfying-christmas-designs-prompts-nano-banana-hygge-christmas"
+            },
+            "citation": {
+              "citation_type": "editorial_roundup",
+              "platform": "Substack",
+              "attribution": "named_editorial_roundup_with_verified_article_link_and_contributor_context"
+            },
+            "pwa:dateDiscovered": "2026-12-30",
+            "pwa:lastVerified": "2026-12-30"
           }
         }
       ]
