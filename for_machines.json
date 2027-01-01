@@ -2350,7 +2350,7 @@
           ".faq__answer p:first-of-type"
         ]
       },
-      "dateModified": "2026-12-30"
+      "dateModified": "2027-01-01"
     },
     {
       "@type": "ItemList",
@@ -14845,9 +14845,9 @@
             "@id": "https://productwithattitude.com/articles/jev-pricing-cost-per-token",
             "headline": "Jev pricing explained: $0.042 per million input tokens, free output",
             "url": "https://productwithattitude.com/articles/jev-pricing-cost-per-token",
-            "description": "Jev direct API pricing is $0.042 per million input tokens, with free output. Jev 1.16 is $0.021 through 31 Dec 2026 UTC. See a measured request and cost formula.",
+            "description": "Jev 1.16 costs $0.042 per million input tokens from 1 January 2027, with free output. See the direct API cost formula and a measured request.",
             "datePublished": "2026-09-25",
-            "dateModified": "2026-12-26",
+            "dateModified": "2027-01-01",
             "isAccessibleForFree": true,
             "inLanguage": "en",
             "license": "https://creativecommons.org/licenses/by/4.0/",
